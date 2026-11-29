@@ -1,0 +1,45 @@
+name: Build natives.json
+
+# Every push to main rebuilds natives.json from natives/<NAMESPACE>/<Name>.md and publishes it, alone, on the
+# dist branch, where tools such as rage.tools read it:
+# https://raw.githubusercontent.com/ragetools/vi-natives/dist/natives.json
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "natives/**"
+      - "scripts/**"
+      - ".github/workflows/build-natives-json.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-natives-json
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate
+        run: python scripts/validate_natives.py natives
+      - name: Build natives.json
+        run: |
+          mkdir -p "$RUNNER_TEMP/dist"
+          python -c "import sys; sys.path.insert(0, 'scripts'); import natives_json as n; n.save(sys.argv[2], n.load(sys.argv[1]))" natives "$RUNNER_TEMP/dist/natives.json"
+      - name: Publish on the dist branch
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/dist"
+          git init -q -b dist
+          git add natives.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "natives.json built from main ${GITHUB_SHA::8}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" dist

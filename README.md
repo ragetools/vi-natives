@@ -10,6 +10,10 @@ measured: the handler's address in the executable, how many times the scripts ca
 cells, and the evidence or estimate behind its name. [CONTRIBUTING](.github/CONTRIBUTING.md) says how to name or
 correct one.
 
+Every push to `main` also publishes them as one JSON file, `{NAMESPACE: {hash: {name, aliases, confidence,
+return_type, params, description, return_description, examples, research}}}`, on the `dist` branch:
+[natives.json](https://raw.githubusercontent.com/ragetools/vi-natives/dist/natives.json).
+
 ## Structs
 
 [structs/structs.json](structs/structs.json): the game's parser structures and enums, keyed by hash, as the
