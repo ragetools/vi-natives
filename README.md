@@ -14,11 +14,14 @@ Every push to `main` also publishes them as one JSON file, `{NAMESPACE: {hash: {
 return_type, params, description, return_description, examples, research}}}`, on the `dist` branch:
 [natives.json](https://raw.githubusercontent.com/ragetools/vi-natives/dist/natives.json).
 
-## Structs
+## Structs and enums
 
-[structs/structs.json](structs/structs.json): the game's parser structures and enums, keyed by hash, as the
+The game's parser structures and enums, keyed by hash, as the
 [rage::par dump](https://cfx.su/ragepar.html?game=gta6&build=1.0.2.1) states them, with every name recovered so
-far.
+far. Each game build has its own file, named by its number: [structs/b930.json](structs/b930.json) and
+[enums/b930.json](enums/b930.json) for `xboxsx-930`. [structs/latest.json](structs/latest.json) and
+[enums/latest.json](enums/latest.json) are symlinks to the latest build's files. Read through
+raw.githubusercontent.com, a symlink's body is its target's file name (`b930.json`), not the data.
 
 ```json
 {
@@ -27,7 +30,13 @@ far.
   "0x453AC8FD": {"name": "rage__fwEntityDef", "size": 128, "align": 16, "base": null, "fields": [
    {"name": "id", "hash": "0x1B60404D", "offset": 8, "size": 8, "align": 8, "type": "guid", "kind": "GUID", "subtype": "_0xDF7EBE85"}
   ]}
- },
+ }
+}
+```
+
+```json
+{
+ "build": "xboxsx-930",
  "enums": {
   "0x...": {"name": "...", "values": [{"name": "...", "hash": "0x...", "value": 0}]}
  }
@@ -46,6 +55,6 @@ far.
 
 ```sh
 python scripts/update_natives.py <natives-gta6-merged.json> natives
-python scripts/build_structs.py <par-tree.json> <names.tsv> structs/structs.json
+python scripts/build_structs.py <par-tree.json> <names.tsv> xboxsx-930   # writes b930.json, repoints the symlinks
 python scripts/validate_natives.py natives
 ```

@@ -8,7 +8,7 @@ Contributions are welcome. Useful things to work on:
 - Refining parameter and return types
 - Describing what a native does
 - Raising the confidence of a native once you have verified it
-- Naming structs, fields and enum values in `structs/structs.json`
+- Naming structs, fields, enums and values in `structs/` and `enums/`
 - Reviewing open pull requests
 
 Every pull request is checked automatically by `scripts/validate_natives.py`. Run it locally before you push:
@@ -120,7 +120,7 @@ When you verify a native, set it to `verified-high`, `verified-medium` or `verif
 Structs
 -------
 
-`structs/structs.json` is generated from the game's parser schema and must not be edited by hand. To name a struct, field, enum or value, check that `joaat("YourName")` equals its hash exactly as spelled (this build keeps case), and open an issue or pull request with `0xHASH YourName`.
+`structs/` and `enums/` are generated from the game's parser schema and must not be edited by hand. To name a struct, field, enum or value, check that `joaat("YourName")` equals its hash exactly as spelled (this build keeps case), and open an issue or pull request with `0xHASH YourName`.
 
 Pull requests
 -------------

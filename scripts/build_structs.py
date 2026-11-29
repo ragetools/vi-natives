@@ -1,17 +1,19 @@
-"""Builds structs/structs.json from a rage::par dump of the game's parser schema and a table of recovered names.
+"""Builds structs/b<N>.json and enums/b<N>.json from a rage::par dump of the game's parser schema and a table of
+recovered names, and points the structs/latest.json and enums/latest.json symlinks at them.
 
-    python scripts/build_structs.py <par-tree.json> <names.tsv> structs/structs.json
+    python scripts/build_structs.py <par-tree.json> <names.tsv> xboxsx-930
 
 <par-tree.json> is the JSON object the cfx.su rage::par page embeds (its xz blob, decompressed).
 <names.tsv> holds `0xHHHHHHHH<TAB>name` rows; a row names a hash only when joaat(name) == hash,
 spelled as is (this build hashes parser names case-kept).
+The build's number after its last `-` names the files: xboxsx-930 writes b930.json.
 """
 import json
 import re
 import sys
 from pathlib import Path
 
-BUILD = "xboxsx-930"
+ROOT = Path(__file__).resolve().parent.parent
 RE_HASHED = re.compile(r"_0x([0-9A-Fa-f]{8})")
 RE_IDENT = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
 RE_MEMBER = re.compile(r"\t(.*) (\S+);")
@@ -44,7 +46,9 @@ def load_names(oPath):
 
 def main():
     if (len(sys.argv) != 4):
-        sys.exit("usage: build_structs.py <par-tree.json> <names.tsv> <structs.json>")
+        sys.exit("usage: build_structs.py <par-tree.json> <names.tsv> <build>")
+    sBuild = sys.argv[3]
+    sFile = "b" + sBuild.rsplit("-", 1)[-1] + ".json"
     tTree = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     tNames = load_names(Path(sys.argv[2]))
 
@@ -119,11 +123,20 @@ def main():
             tOut.append(f'  "{sHash}": {sHead}, "{sList}": [' + (f"\n{sRows}\n  ]}}" if sRows else "]}"))
         return "{\n" + ",\n".join(tOut) + "\n }"
 
-    Path(sys.argv[3]).parent.mkdir(parents=True, exist_ok=True)
-    Path(sys.argv[3]).write_text(
-        f'{{\n "build": "{BUILD}",\n "structs": {block(tStructs, "fields")},\n "enums": {block(tEnums, "values")}\n}}\n',
-        encoding="utf-8", newline="\n")
-    json.loads(Path(sys.argv[3]).read_text(encoding="utf-8"))
+    for sKind, tItems, sList in (("structs", tStructs, "fields"), ("enums", tEnums, "values")):
+        oDir = ROOT / sKind
+        oDir.mkdir(exist_ok=True)
+        (oDir / sFile).write_text(f'{{\n "build": "{sBuild}",\n "{sKind}": {block(tItems, sList)}\n}}\n',
+                                  encoding="utf-8", newline="\n")
+        json.loads((oDir / sFile).read_text(encoding="utf-8"))
+        oLink = oDir / "latest.json"
+        oLink.unlink(missing_ok=True)
+        try:
+            oLink.symlink_to(sFile)
+        except OSError:
+            # Without symlink rights (Windows), git checks a link out as a file holding its target; writing the
+            # target there keeps it a link in the commit.
+            oLink.write_text(sFile, encoding="utf-8", newline="")
 
     tFields = [f for t in tStructs.values() for f in t["fields"]]
     tValues = [v for t in tEnums.values() for v in t["values"]]
