@@ -160,15 +160,19 @@ def load_texts(tTexts):
     return tNatives, tErrors
 
 
+def native_files(oDir):
+    return [oFile for oFile in oDir.glob("*/*.md") if oFile.parent.name.isupper()]
+
+
 def load_dir(oDir):
     oDir = Path(oDir)
-    return load_texts({oFile.relative_to(oDir).as_posix(): oFile.read_text(encoding="utf-8") for oFile in oDir.glob("*/*.md")})
+    return load_texts({oFile.relative_to(oDir).as_posix(): oFile.read_text(encoding="utf-8") for oFile in native_files(oDir)})
 
 
 def save_dir(oDir, tNatives):
     oDir = Path(oDir)
     tWrites = {(sNs, file_name(t["name"])): render(sNs, sHash, t) for sNs, tGroup in tNatives.items() for sHash, t in tGroup.items()}
-    for oFile in oDir.glob("*/*.md"):
+    for oFile in native_files(oDir):
         if ((oFile.parent.name, oFile.name) not in tWrites):
             oFile.unlink()
     for (sNs, sFile), sText in tWrites.items():
