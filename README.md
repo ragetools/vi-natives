@@ -1,1 +1,47 @@
 # vi-natives-structs
+
+GTA VI script natives and parser structs, for the Xbox Series build 1.0.2.1.
+
+## Natives
+
+[natives/natives.json](natives/natives.json): every native the game's scripts call, by namespace and hash, with
+its name, aliases, confidence, signature and descriptions. Each native's `research` holds what rage.tools
+measured: the handler's address in the executable, how many times the scripts call it, its argument and return
+cells, and the evidence or estimate behind its name. [CONTRIBUTING](.github/CONTRIBUTING.md) says how to name or
+correct one.
+
+## Structs
+
+[structs/structs.json](structs/structs.json): the game's parser structures and enums, keyed by hash, as the
+[rage::par dump](https://cfx.su/ragepar.html?game=gta6&build=1.0.2.1) states them, with every name recovered so
+far.
+
+```json
+{
+ "build": "GTA VI Xbox 1.0.2.1",
+ "structs": {
+  "0x453AC8FD": {"name": "rage__fwEntityDef", "size": 128, "align": 16, "base": null, "fields": [
+   {"name": "id", "hash": "0x1B60404D", "offset": 8, "size": 8, "align": 8, "type": "guid", "kind": "GUID", "subtype": "_0xDF7EBE85"}
+  ]}
+ },
+ "enums": {
+  "0x...": {"name": "...", "values": [{"name": "...", "hash": "0x...", "value": 0}]}
+ }
+}
+```
+
+- The game stores most names as 32-bit joaat hashes of the name as spelled (case kept). A name is either one the
+  executable carries in clear or one whose hash matches; the rest stay `null`.
+- `__` in a name is the C++ `::` scope: `rage__fwEntityDef` is `rage::fwEntityDef`, `CTaskCombat__Tunables` the
+  `Tunables` nested in `CTaskCombat`.
+- `base` is the struct it derives from (a name, or a hash when unnamed). A field's `type` is the dump's
+  declaration with referenced structs and enums named where known; `kind` and `subtype` are the parser's member
+  type.
+
+## Rebuilding
+
+```sh
+python scripts/update_natives.py <natives-gta6-merged.json> natives/natives.json
+python scripts/build_structs.py <par-tree.json> <names.tsv> structs/structs.json
+python scripts/validate_natives.py natives/natives.json
+```

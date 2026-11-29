@@ -1,113 +1,127 @@
 import argparse
+import json
 import os
 import subprocess
 import sys
 from pathlib import Path
 
-from natives_md import RE_NAMED, RE_PARAM_BULLET, RE_UNNAMED, file_name, load_tree, parse_text
+from natives_json import FIELDS, PARAM_FIELDS, RE_HASH, RE_NAMED, RE_NAMESPACE, RE_PARAM, RE_UNNAMED, entries, load
 
 
-def check_doc(tDoc):
+def check_native(sHash, tNative):
     tErrors = []
-    oPath = tDoc["path"]
-    if (tDoc.get("ns") and tDoc["ns"] != oPath.parent.name):
-        tErrors.append(f"ns '{tDoc['ns']}' does not match folder '{oPath.parent.name}'")
+    if (not RE_HASH.fullmatch(sHash)):
+        tErrors.append("hash must be 0x followed by 16 uppercase hex digits")
+    if (not isinstance(tNative, dict)):
+        return tErrors + ["a native must be an object"]
+    tUnknown = set(tNative) - set(FIELDS)
+    if (tUnknown):
+        tErrors.append(f"unknown keys {sorted(tUnknown)}")
+    tMissing = [s for s in FIELDS if s != "research" and s not in tNative]
+    if (tMissing):
+        return tErrors + [f"missing keys {tMissing}"]
 
-    sName = tDoc.get("name")
-    if (sName is None):
-        return tErrors
+    sName = tNative["name"]
+    if (not isinstance(sName, str)):
+        return tErrors + ["name must be a string"]
     if (RE_UNNAMED.fullmatch(sName)):
-        if (tDoc.get("hash") and sName != "_" + tDoc["hash"]):
-            tErrors.append(f"unnamed native must be called _{tDoc['hash']}")
+        if (sName != "_" + sHash):
+            tErrors.append(f"unnamed native must be called _{sHash}")
     elif (not RE_NAMED.fullmatch(sName)):
         tErrors.append(f"name '{sName}' must be UPPER_SNAKE_CASE (with a leading _ for community names)")
-    if (file_name(sName) != oPath.name):
-        tErrors.append(f"file must be named {file_name(sName)}")
-    if (sName in tDoc["aliases"]):
-        tErrors.append("aliases must not contain the current name")
+    tAliases = tNative["aliases"]
+    if (not isinstance(tAliases, list) or not all(isinstance(s, str) for s in tAliases)):
+        tErrors.append("aliases must be an array of strings")
+    elif (sName in tAliases or len(set(tAliases)) != len(tAliases)):
+        tErrors.append("aliases must be unique and must not contain the current name")
+    if (not isinstance(tNative["confidence"], str) or not tNative["confidence"]):
+        tErrors.append("confidence must be a non-empty string")
+    for sKey in ("return_type", "description", "return_description", "examples"):
+        if (not isinstance(tNative[sKey], str)):
+            return tErrors + [f"{sKey} must be a string"]
+    if (not tNative["return_type"]):
+        tErrors.append("return_type must not be empty")
+    if (tNative["return_type"] == "void" and tNative["return_description"]):
+        tErrors.append("return_description on a void native")
+    if ("research" in tNative and not isinstance(tNative["research"], dict)):
+        tErrors.append("research must be an object")
 
-    if ("params" not in tDoc):
-        return tErrors
-    tNames = [sParam for _, sParam in tDoc["params"]]
+    tParams = tNative["params"]
+    if (not isinstance(tParams, list)):
+        return tErrors + ["params must be an array"]
+    for i, tParam in enumerate(tParams):
+        if (not isinstance(tParam, dict) or set(tParam) != set(PARAM_FIELDS) or not all(isinstance(v, str) for v in tParam.values())):
+            tErrors.append(f"parameter {i} must hold exactly the strings {list(PARAM_FIELDS)}")
+        elif (not tParam["type"] or not RE_PARAM.fullmatch(tParam["name"])):
+            tErrors.append(f"parameter {i} needs a type and a name that is an identifier")
+    tNames = [p.get("name") for p in tParams if isinstance(p, dict)]
     if (len(set(tNames)) != len(tNames)):
         tErrors.append("parameter names must be unique")
-    tSections = tDoc["sections"]
-    if (tNames and "Parameters" not in tSections):
-        tErrors.append("missing '## Parameters' section")
-    if (not tNames and "Parameters" in tSections):
-        tErrors.append("'## Parameters' section on a native without parameters")
-    if ("Parameters" in tSections):
-        tBullets = [oMatch["name"] for oMatch in map(RE_PARAM_BULLET.match, tSections["Parameters"]) if oMatch]
-        if (tBullets != tNames):
-            tErrors.append(f"'## Parameters' lists {tBullets} but the signature has {tNames}")
-    if (tDoc["ret"] == "void" and "Return value" in tSections):
-        tErrors.append("'## Return value' section on a void native")
     return tErrors
 
 
-def check_tree(tDocs):
+def check_tree(tNatives):
+    if (not isinstance(tNatives, dict) or not all(isinstance(t, dict) for t in tNatives.values())):
+        return [("", "natives.json must map namespaces to objects of natives keyed by hash")], {}, {}
+    tErrors = [(sNs, "namespace must be UPPER_SNAKE_CASE") for sNs in tNatives if not RE_NAMESPACE.fullmatch(sNs)]
+    tByHash, tByName, tValid = {}, {}, []
+    for sNs, sHash, tNative in entries(tNatives):
+        sWhere = f"{sNs}/{sHash}"
+        tNativeErrors = check_native(sHash, tNative)
+        tErrors += [(sWhere, s) for s in tNativeErrors]
+        if (sHash in tByHash):
+            tErrors.append((sWhere, f"hash is already documented in {tByHash[sHash][0]}"))
+        tByHash.setdefault(sHash, (sWhere, tNative))
+        if (isinstance(tNative, dict) and isinstance(tNative.get("name"), str)):
+            if (tNative["name"] in tByName):
+                tErrors.append((sWhere, f"name {tNative['name']} is already used by {tByName[tNative['name']]}"))
+            tByName.setdefault(tNative["name"], sWhere)
+        if (not tNativeErrors):
+            tValid.append((sWhere, tNative))
+    for sWhere, tNative in tValid:
+        for sAlias in tNative["aliases"]:
+            if (sAlias in tByName):
+                tErrors.append((sWhere, f"alias {sAlias} is the current name of {tByName[sAlias]}"))
+    return tErrors, {sHash: t for sHash, (_, t) in tByHash.items()}, tByName
+
+
+def check_base(sBase, oFile, tByHash, tByName):
+    sTop = subprocess.run(["git", "rev-parse", "--show-toplevel"], check=True, capture_output=True, text=True).stdout.strip()
+    sPath = Path(os.path.relpath(oFile.resolve(), sTop)).as_posix()
+    oOld = subprocess.run(["git", "-C", sTop, "show", f"{sBase}:{sPath}"], capture_output=True, text=True, encoding="utf-8")
+    if (oOld.returncode != 0):
+        return []
     tErrors = []
-    tByHash = {}
-    tByName = {}
-    for tDoc, _ in tDocs:
-        if (tDoc.get("hash")):
-            tByHash.setdefault(tDoc["hash"], []).append(tDoc)
-        if (tDoc.get("name")):
-            tByName.setdefault(tDoc["name"], []).append(tDoc)
-    for sHash, tSame in tByHash.items():
-        for tDoc in tSame[1:]:
-            tErrors.append((tDoc["path"], f"hash {sHash} is already documented in {tSame[0]['path'].as_posix()}"))
-    for sName, tSame in tByName.items():
-        for tDoc in tSame[1:]:
-            tErrors.append((tDoc["path"], f"name {sName} is already used by {tSame[0]['path'].as_posix()}"))
-    for tDoc, _ in tDocs:
-        for sAlias in tDoc["aliases"]:
-            for tOther in tByName.get(sAlias, []):
-                tErrors.append((tDoc["path"], f"alias {sAlias} is the current name of {tOther['path'].as_posix()}"))
-    return tErrors, {sHash: tSame[0] for sHash, tSame in tByHash.items()}
-
-
-def git(*tArgs):
-    return subprocess.run(["git", *tArgs], check=True, capture_output=True, text=True, encoding="utf-8").stdout
-
-
-def check_base(sBase, oRoot, tByHash):
-    tErrors = []
-    sTop = git("rev-parse", "--show-toplevel").strip()
-    sDiff = git("-C", sTop, "diff", "--name-status", "--no-renames", f"{sBase}...HEAD", "--", str(oRoot.resolve()))
-    for sLine in sDiff.splitlines():
-        sStatus, sPath = sLine.split("\t", 1)
-        if (sStatus not in ("D", "M") or not sPath.endswith(".md")):
-            continue
-        tOld, _ = parse_text(git("-C", sTop, "show", f"{sBase}:{sPath}"))
-        if (not tOld.get("hash") or not tOld.get("name")):
-            continue
-        tNew = tByHash.get(tOld["hash"])
-        if (tNew is None):
-            tErrors.append((Path(sTop) / sPath, f"{tOld['name']} ({tOld['hash']}) was removed; natives are renamed, never deleted"))
-        elif (tNew["name"] != tOld["name"] and tOld["name"] not in tNew["aliases"]):
-            tErrors.append((tNew["path"], f"renamed from {tOld['name']}: add \"{tOld['name']}\" to aliases"))
+    for sNs, sHash, tOld in entries(json.loads(oOld.stdout)):
+        tNew = tByHash.get(sHash)
+        if (not isinstance(tNew, dict) or not isinstance(tNew.get("aliases"), list)):
+            if (tNew is None):
+                tErrors.append((f"{sNs}/{sHash}", f"{tOld['name']} was removed; natives are renamed, never deleted"))
+        elif (tNew["name"] != tOld["name"] and tOld["name"] not in tNew["aliases"] and tOld["name"] not in tByName):
+            # An old name another native now carries cannot be an alias: that is a swap, and it passes.
+            tErrors.append((f"{sNs}/{sHash}", f"renamed from {tOld['name']}: add \"{tOld['name']}\" to aliases"))
     return tErrors
 
 
 def main():
-    oParser = argparse.ArgumentParser(description="Validate native documentation files.")
-    oParser.add_argument("root", type=Path)
+    oParser = argparse.ArgumentParser(description="Validate natives/natives.json.")
+    oParser.add_argument("file", type=Path)
     oParser.add_argument("--base", help="git ref to compare against, to check renames and removals")
     oArgs = oParser.parse_args()
 
-    tDocs = load_tree(oArgs.root)
-    tErrors = [(tDoc["path"], sError) for tDoc, tParseErrors in tDocs for sError in tParseErrors + check_doc(tDoc)]
-    tTreeErrors, tByHash = check_tree(tDocs)
-    tErrors += tTreeErrors
+    try:
+        tNatives = load(oArgs.file)
+    except ValueError as oError:
+        sys.exit(f"{oArgs.file}: not valid JSON: {oError}")
+    tErrors, tByHash, tByName = check_tree(tNatives)
     if (oArgs.base):
-        tErrors += check_base(oArgs.base, oArgs.root, tByHash)
+        tErrors += check_base(oArgs.base, oArgs.file, tByHash, tByName)
 
     bActions = os.environ.get("GITHUB_ACTIONS") == "true"
-    for oPath, sError in tErrors:
-        sPath = Path(os.path.relpath(oPath)).as_posix()
-        print(f"::error file={sPath}::{sError}" if bActions else f"{sPath}: {sError}")
-    print(f"{len(tDocs)} natives checked, {len(tErrors)} errors")
+    sFile = Path(os.path.relpath(oArgs.file)).as_posix()
+    for sWhere, sError in tErrors:
+        print(f"::error file={sFile}::{sWhere}: {sError}" if bActions else f"{sFile}: {sWhere}: {sError}")
+    print(f"{len(tByHash)} natives checked, {len(tErrors)} errors")
     sys.exit(1 if tErrors else 0)
 
 
