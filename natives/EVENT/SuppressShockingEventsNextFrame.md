@@ -1,0 +1,10 @@
+---
+ns: EVENT
+confidence: corroborated
+---
+## SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME
+
+```c
+// 0xB1B1B1967B66B052
+void SUPPRESS_SHOCKING_EVENTS_NEXT_FRAME();
+```

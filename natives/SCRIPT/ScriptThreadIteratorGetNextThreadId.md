@@ -1,0 +1,12 @@
+---
+ns: SCRIPT
+confidence: corroborated
+---
+## SCRIPT_THREAD_ITERATOR_GET_NEXT_THREAD_ID
+
+```c
+// 0x817C8283C31C04E9
+int SCRIPT_THREAD_ITERATOR_GET_NEXT_THREAD_ID();
+```
+
+## Return value

@@ -1,0 +1,16 @@
+---
+ns: ENTITY
+confidence: guide
+---
+## _SET_ENTITY_ROTATION_PARALLEL_TO_LINE
+
+```c
+// 0xAC03F3022BA44764
+void _SET_ENTITY_ROTATION_PARALLEL_TO_LINE(Entity p0, Vector3 p1, Vector3 p2, BOOL p3);
+```
+
+## Parameters
+* **p0**: 
+* **p1**: 
+* **p2**: 
+* **p3**: 

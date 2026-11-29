@@ -1,0 +1,10 @@
+---
+ns: VEHICLE
+confidence: rage.tools estimate low
+---
+## _CLEAR_MAX_VEHICLE_DENSITY_MULTIPLIER
+
+```c
+// 0xEDDCDDDD92A5C845
+void _CLEAR_MAX_VEHICLE_DENSITY_MULTIPLIER();
+```

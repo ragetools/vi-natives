@@ -1,0 +1,12 @@
+---
+ns: SCRIPT
+confidence: corroborated
+---
+## IS_THREAD_EXIT_REQUESTED
+
+```c
+// 0x1CF8044161B109EA
+BOOL IS_THREAD_EXIT_REQUESTED();
+```
+
+## Return value

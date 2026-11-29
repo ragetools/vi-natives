@@ -1,0 +1,10 @@
+---
+ns: POPULATION
+confidence: rage.tools estimate low
+---
+## _POPULATION_CLEAR_PLACED_PERSCHARS
+
+```c
+// 0x5CC0CC02DE7DCDBB
+void _POPULATION_CLEAR_PLACED_PERSCHARS();
+```

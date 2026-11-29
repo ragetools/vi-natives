@@ -1,0 +1,12 @@
+---
+ns: PED
+confidence: guide
+---
+## _ARE_ALL_AMBIENT_PED_RESERVATIONS_READY
+
+```c
+// 0x6C11AB8DA1BDF00D
+BOOL _ARE_ALL_AMBIENT_PED_RESERVATIONS_READY();
+```
+
+## Return value

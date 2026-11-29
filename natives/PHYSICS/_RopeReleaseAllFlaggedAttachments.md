@@ -1,0 +1,10 @@
+---
+ns: PHYSICS
+confidence: rage.tools estimate low
+---
+## _ROPE_RELEASE_ALL_FLAGGED_ATTACHMENTS
+
+```c
+// 0x32B070CDF4841B3F
+void _ROPE_RELEASE_ALL_FLAGGED_ATTACHMENTS();
+```

@@ -1,0 +1,15 @@
+---
+ns: PED
+confidence: corroborated
+---
+## GET_SEAT_PED_IS_USING
+
+```c
+// 0xDDD5FF1AB18934A8
+int GET_SEAT_PED_IS_USING(Entity p0);
+```
+
+## Parameters
+* **p0**: 
+
+## Return value

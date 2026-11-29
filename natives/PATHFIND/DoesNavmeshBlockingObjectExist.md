@@ -1,0 +1,15 @@
+---
+ns: PATHFIND
+confidence: corroborated
+---
+## DOES_NAVMESH_BLOCKING_OBJECT_EXIST
+
+```c
+// 0xB4ECDC66F1514F24
+BOOL DOES_NAVMESH_BLOCKING_OBJECT_EXIST(int p0);
+```
+
+## Parameters
+* **p0**: 
+
+## Return value

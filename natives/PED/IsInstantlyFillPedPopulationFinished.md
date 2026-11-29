@@ -1,0 +1,12 @@
+---
+ns: PED
+confidence: corroborated
+---
+## IS_INSTANTLY_FILL_PED_POPULATION_FINISHED
+
+```c
+// 0x01333AB0F11C0F28
+BOOL IS_INSTANTLY_FILL_PED_POPULATION_FINISHED();
+```
+
+## Return value

@@ -1,0 +1,10 @@
+---
+ns: VEHICLE
+confidence: rage.tools estimate low
+---
+## _SUPPRESS_AMBIENT_VEHICLES_THIS_FRAME
+
+```c
+// 0xAA022C2DAAC91D0E
+void _SUPPRESS_AMBIENT_VEHICLES_THIS_FRAME();
+```

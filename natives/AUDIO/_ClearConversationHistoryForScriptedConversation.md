@@ -1,0 +1,13 @@
+---
+ns: AUDIO
+confidence: guide
+---
+## _CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION
+
+```c
+// 0xCADBD4B810AEDBD1
+void _CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION(int p0);
+```
+
+## Parameters
+* **p0**: 

@@ -1,0 +1,15 @@
+---
+ns: VEHICLE
+confidence: inferred-high
+---
+## IS_VEHICLE_STUCK_ON_ROOF
+
+```c
+// 0x7A7FC329F4A12926
+BOOL IS_VEHICLE_STUCK_ON_ROOF(Entity p0);
+```
+
+## Parameters
+* **p0**: 
+
+## Return value

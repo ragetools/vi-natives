@@ -1,0 +1,18 @@
+---
+ns: COLLECTABLE
+confidence: rage.tools estimate low
+---
+## _COLLECTABLE_CATEGORY_GET_DATA_TEXT_LABEL
+
+```c
+// 0xE1799D7D31B0497C
+BOOL _COLLECTABLE_CATEGORY_GET_DATA_TEXT_LABEL(int p0, int p1, int p2, Any* p3);
+```
+
+## Parameters
+* **p0**: 
+* **p1**: 
+* **p2**: 
+* **p3**: 
+
+## Return value

@@ -1,0 +1,12 @@
+---
+ns: VEHICLE
+confidence: corroborated
+---
+## HAS_INSTANT_FILL_VEHICLE_POPULATION_FINISHED
+
+```c
+// 0xA1E703CED8FE2FE2
+BOOL HAS_INSTANT_FILL_VEHICLE_POPULATION_FINISHED();
+```
+
+## Return value

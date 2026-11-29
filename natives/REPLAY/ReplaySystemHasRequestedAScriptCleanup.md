@@ -1,0 +1,12 @@
+---
+ns: REPLAY
+confidence: rage.tools estimate low
+---
+## REPLAY_SYSTEM_HAS_REQUESTED_A_SCRIPT_CLEANUP
+
+```c
+// 0x84760FFBBA83E5AF
+BOOL REPLAY_SYSTEM_HAS_REQUESTED_A_SCRIPT_CLEANUP();
+```
+
+## Return value

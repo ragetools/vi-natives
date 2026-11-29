@@ -1,0 +1,10 @@
+---
+ns: PERSCHAR
+confidence: rage.tools estimate low
+---
+## _PAUSE_PERSISTENT_CHARACTER_SPAWNING
+
+```c
+// 0xF1F46645103A3998
+void _PAUSE_PERSISTENT_CHARACTER_SPAWNING();
+```

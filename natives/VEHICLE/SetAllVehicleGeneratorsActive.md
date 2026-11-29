@@ -1,0 +1,10 @@
+---
+ns: VEHICLE
+confidence: corroborated
+---
+## SET_ALL_VEHICLE_GENERATORS_ACTIVE
+
+```c
+// 0x775FD3DBC2A69191
+void SET_ALL_VEHICLE_GENERATORS_ACTIVE();
+```

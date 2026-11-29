@@ -1,0 +1,10 @@
+---
+ns: PLAYER
+confidence: rage.tools estimate low
+---
+## _SET_PLAYER_BEHAVIOUR_OVERRIDE_CAMERA_THIS_FRAME
+
+```c
+// 0x6BE770A989A03770
+void _SET_PLAYER_BEHAVIOUR_OVERRIDE_CAMERA_THIS_FRAME();
+```

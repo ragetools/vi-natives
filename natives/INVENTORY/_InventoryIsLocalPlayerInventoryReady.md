@@ -1,0 +1,12 @@
+---
+ns: INVENTORY
+confidence: rage.tools estimate low
+---
+## _INVENTORY_IS_LOCAL_PLAYER_INVENTORY_READY
+
+```c
+// 0x5D62B2105F6B4819
+BOOL _INVENTORY_IS_LOCAL_PLAYER_INVENTORY_READY();
+```
+
+## Return value

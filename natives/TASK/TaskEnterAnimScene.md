@@ -1,0 +1,16 @@
+---
+ns: TASK
+confidence: corroborated
+---
+## TASK_ENTER_ANIM_SCENE
+
+```c
+// 0xF9BD99BB3DCD64FD
+Any TASK_ENTER_ANIM_SCENE(Entity p0, Any* p1);
+```
+
+## Parameters
+* **p0**: 
+* **p1**: 
+
+## Return value

@@ -1,0 +1,15 @@
+---
+ns: PED
+confidence: corroborated
+---
+## GET_PEDS_JACKER
+
+```c
+// 0x93E1FB3064ED723C
+Entity GET_PEDS_JACKER(Entity p0);
+```
+
+## Parameters
+* **p0**: 
+
+## Return value

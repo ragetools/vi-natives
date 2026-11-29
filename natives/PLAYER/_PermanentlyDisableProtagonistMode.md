@@ -1,0 +1,10 @@
+---
+ns: PLAYER
+confidence: rage.tools estimate low
+---
+## _PERMANENTLY_DISABLE_PROTAGONIST_MODE
+
+```c
+// 0x5D4685E6C5EFEE4F
+void _PERMANENTLY_DISABLE_PROTAGONIST_MODE();
+```

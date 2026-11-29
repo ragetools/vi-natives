@@ -1,0 +1,12 @@
+---
+ns: POPULATION
+confidence: rage.tools estimate low
+---
+## _POPULATION_UPDATE_PERSCHAR_PLACEMENT
+
+```c
+// 0xCD6103EB2469194B
+BOOL _POPULATION_UPDATE_PERSCHAR_PLACEMENT();
+```
+
+## Return value

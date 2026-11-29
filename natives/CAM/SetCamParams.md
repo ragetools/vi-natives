@@ -1,0 +1,22 @@
+---
+ns: CAM
+confidence: corroborated
+---
+## SET_CAM_PARAMS
+
+```c
+// 0x47C2B2F55B844000
+void SET_CAM_PARAMS(int p0, Vector3 p1, Vector3 p2, float p3, int p4, int p5, int p6, int p7, BOOL p8, BOOL p9);
+```
+
+## Parameters
+* **p0**: 
+* **p1**: 
+* **p2**: 
+* **p3**: 
+* **p4**: 
+* **p5**: 
+* **p6**: 
+* **p7**: 
+* **p8**: 
+* **p9**: 

@@ -1,0 +1,10 @@
+---
+ns: SCRIPT
+confidence: corroborated
+---
+## SCRIPT_THREAD_ITERATOR_RESET
+
+```c
+// 0x232797B2C6C7D147
+void SCRIPT_THREAD_ITERATOR_RESET();
+```

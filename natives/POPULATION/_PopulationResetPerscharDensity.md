@@ -1,0 +1,10 @@
+---
+ns: POPULATION
+confidence: rage.tools estimate low
+---
+## _POPULATION_RESET_PERSCHAR_DENSITY
+
+```c
+// 0xC5F52DB2A1AC9E26
+void _POPULATION_RESET_PERSCHAR_DENSITY();
+```
