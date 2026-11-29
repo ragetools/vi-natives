@@ -11,7 +11,7 @@ import re
 import sys
 from pathlib import Path
 
-BUILD = "GTA VI Xbox 1.0.2.1"
+BUILD = "xboxsx-930"
 RE_HASHED = re.compile(r"_0x([0-9A-Fa-f]{8})")
 RE_IDENT = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
 RE_MEMBER = re.compile(r"\t(.*) (\S+);")

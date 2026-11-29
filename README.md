@@ -1,6 +1,6 @@
 # vi-natives-structs
 
-GTA VI script natives and parser structs, for the Xbox Series build 1.0.2.1.
+GTA VI script natives and parser structs, for build `xboxsx-930` (Xbox Series 1.0.2.1).
 
 ## Natives
 
@@ -18,7 +18,7 @@ far.
 
 ```json
 {
- "build": "GTA VI Xbox 1.0.2.1",
+ "build": "xboxsx-930",
  "structs": {
   "0x453AC8FD": {"name": "rage__fwEntityDef", "size": 128, "align": 16, "base": null, "fields": [
    {"name": "id", "hash": "0x1B60404D", "offset": 8, "size": 8, "align": 8, "type": "guid", "kind": "GUID", "subtype": "_0xDF7EBE85"}

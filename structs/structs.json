@@ -1,5 +1,5 @@
 {
- "build": "GTA VI Xbox 1.0.2.1",
+ "build": "xboxsx-930",
  "structs": {
   "0x00052437": {"name": null, "size": 64, "align": 4, "base": null, "fields": [
    {"name": null, "hash": "0x280964C5", "offset": 0, "size": 16, "align": 4, "type": "struct CAISpeed", "kind": "STRUCT", "subtype": "STRUCTURE"},
