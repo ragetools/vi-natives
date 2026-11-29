@@ -4,8 +4,8 @@ GTA VI script natives and parser structs, for build `xboxsx-930` (Xbox Series 1.
 
 ## Natives
 
-[natives/natives.json](natives/natives.json): every native the game's scripts call, by namespace and hash, with
-its name, aliases, confidence, signature and descriptions. Each native's `research` holds what rage.tools
+[natives/](natives): one Markdown file per native, in a folder per namespace (`natives/ENTITY/GetEntityCoords.md`),
+with its hash, name, aliases, confidence, signature and descriptions. Each native's `## Research` holds what rage.tools
 measured: the handler's address in the executable, how many times the scripts call it, its argument and return
 cells, and the evidence or estimate behind its name. [CONTRIBUTING](.github/CONTRIBUTING.md) says how to name or
 correct one.
@@ -41,7 +41,7 @@ far.
 ## Rebuilding
 
 ```sh
-python scripts/update_natives.py <natives-gta6-merged.json> natives/natives.json
+python scripts/update_natives.py <natives-gta6-merged.json> natives
 python scripts/build_structs.py <par-tree.json> <names.tsv> structs/structs.json
-python scripts/validate_natives.py natives/natives.json
+python scripts/validate_natives.py natives
 ```

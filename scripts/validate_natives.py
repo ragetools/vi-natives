@@ -5,6 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import natives_md
 from natives_json import FIELDS, PARAM_FIELDS, RE_HASH, RE_NAMED, RE_NAMESPACE, RE_PARAM, RE_UNNAMED, entries, load
 
 
@@ -88,11 +89,29 @@ def check_tree(tNatives):
 def check_base(sBase, oFile, tByHash, tByName):
     sTop = subprocess.run(["git", "rev-parse", "--show-toplevel"], check=True, capture_output=True, text=True).stdout.strip()
     sPath = Path(os.path.relpath(oFile.resolve(), sTop)).as_posix()
-    oOld = subprocess.run(["git", "-C", sTop, "show", f"{sBase}:{sPath}"], capture_output=True, text=True, encoding="utf-8")
-    if (oOld.returncode != 0):
-        return []
+    sDir = sPath if oFile.is_dir() else os.path.dirname(sPath)
+    show = lambda s: subprocess.run(["git", "-C", sTop, "show", f"{sBase}:{s}"], capture_output=True, text=True, encoding="utf-8")
+    # The base holds the natives as one natives.json, or as one <NAMESPACE>/<Name>.md file per native.
+    oJson = show(f"{sDir}/natives.json")
+    if (oJson.returncode == 0):
+        tOldNatives = json.loads(oJson.stdout)
+    else:
+        sList = subprocess.run(["git", "-C", sTop, "ls-tree", "-r", "--name-only", sBase, "--", sDir], capture_output=True, text=True, encoding="utf-8").stdout
+        tPaths = [s for s in sList.splitlines() if s.endswith(".md") and s.count("/") == sDir.count("/") + 2]
+        if (not tPaths):
+            return []
+        # One git process reads every file: `<sha> blob <size>\n<bytes>\n` per path.
+        bBlob = subprocess.run(["git", "-C", sTop, "cat-file", "--batch"], input="".join(f"{sBase}:{s}\n" for s in tPaths).encode("utf-8"),
+                               capture_output=True).stdout
+        tTexts, iAt = {}, 0
+        for s in tPaths:
+            iEol = bBlob.index(b"\n", iAt)
+            iSize = int(bBlob[iAt:iEol].split()[2])
+            tTexts[s[len(sDir) + 1:]] = bBlob[iEol + 1:iEol + 1 + iSize].decode("utf-8")
+            iAt = iEol + 1 + iSize + 1
+        tOldNatives, _ = natives_md.load_texts(tTexts)
     tErrors = []
-    for sNs, sHash, tOld in entries(json.loads(oOld.stdout)):
+    for sNs, sHash, tOld in entries(tOldNatives):
         tNew = tByHash.get(sHash)
         if (not isinstance(tNew, dict) or not isinstance(tNew.get("aliases"), list)):
             if (tNew is None):
@@ -104,16 +123,21 @@ def check_base(sBase, oFile, tByHash, tByName):
 
 
 def main():
-    oParser = argparse.ArgumentParser(description="Validate natives/natives.json.")
+    oParser = argparse.ArgumentParser(description="Validate the natives: the natives/ folder of <NAMESPACE>/<Name>.md files, or a natives.json.")
     oParser.add_argument("file", type=Path)
     oParser.add_argument("--base", help="git ref to compare against, to check renames and removals")
     oArgs = oParser.parse_args()
 
-    try:
-        tNatives = load(oArgs.file)
-    except ValueError as oError:
-        sys.exit(f"{oArgs.file}: not valid JSON: {oError}")
+    tReadErrors = []
+    if (oArgs.file.is_dir()):
+        tNatives, tReadErrors = natives_md.load_dir(oArgs.file)
+    else:
+        try:
+            tNatives = load(oArgs.file)
+        except ValueError as oError:
+            sys.exit(f"{oArgs.file}: not valid JSON: {oError}")
     tErrors, tByHash, tByName = check_tree(tNatives)
+    tErrors = tReadErrors + tErrors
     if (oArgs.base):
         tErrors += check_base(oArgs.base, oArgs.file, tByHash, tByName)
 

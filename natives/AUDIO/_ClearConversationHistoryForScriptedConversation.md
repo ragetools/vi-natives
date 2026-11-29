@@ -1,0 +1,26 @@
+---
+ns: AUDIO
+confidence: rage.tools estimate medium
+---
+## _CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION
+
+```c
+// 0xCADBD4B810AEDBD1
+void _CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION(int p0);
+```
+
+## Parameters
+* **p0**:
+
+## Research
+```json
+{
+ "rva": "0x04BF2940",
+ "calls": 738,
+ "arg_cells": 1,
+ "return_cells": 0,
+ "estimate": "AUDIO::_CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION",
+ "estimate_confidence": "medium",
+ "estimate_evidence": "order-audit: local: odd one out among CANCEL_ALL_POLICE_REPORTS < CANCEL_MUSIC_EVENT < CLEAR_ALL_SEAT_PREFERENCE_SLOTS < CLEAR_CONVERSATION_HISTORY < CLEAR_CONVERSATION_HISTORY_FOR_SCRIPTED_CONVERSATION < CLEAR_DIALOGUE_HISTORY < FREEZE_MICROPHONE < PLAY_PAIN < PLAY_AMBIENT_SPEECH_FROM_POSITION_NATIVE; "
+}
+```

@@ -1,6 +1,6 @@
-"""Updates natives/natives.json from rage.tools' natives list (openrage's assets/gta6_script_names/natives-gta6-merged.json).
+"""Updates natives/ (one <NAMESPACE>/<Name>.md per native, or a natives.json) from rage.tools' natives list (openrage's assets/gta6_script_names/natives-gta6-merged.json).
 
-    python scripts/update_natives.py <natives-gta6-merged.json> natives/natives.json
+    python scripts/update_natives.py <natives-gta6-merged.json> natives
 
 The list's name wins, its estimate stands in for a name it lacks, and the old name goes to aliases. An estimate
 never replaces a name checked against the game (verified-*, corroborated, inferred-high); a name another native
@@ -18,7 +18,7 @@ RESEARCH = ("rva", "calls", "arg_cells", "return_cells", "evidence", "estimate",
 
 def main():
     if (len(sys.argv) != 3):
-        sys.exit("usage: update_natives.py <natives-gta6-merged.json> <natives.json>")
+        sys.exit("usage: update_natives.py <natives-gta6-merged.json> <natives folder or natives.json>")
     tList = load(sys.argv[1])
     tEntries = {sHash: (sNs, tEntry) for sNs, tGroup in tList.items() if isinstance(tGroup, dict) for sHash, tEntry in tGroup.items()}
     tNatives = load(sys.argv[2])

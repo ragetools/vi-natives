@@ -1,6 +1,6 @@
 ### Natives changed
 
-<!-- e.g. ENTITY 0x6C660BB25792A0F9 GET_ENTITY_COORDS: named parameters, added description -->
+<!-- e.g. ENTITY/GetEntityCoords.md: named parameters, added description -->
 
 ### Evidence
 
@@ -9,5 +9,5 @@
 ### Checklist
 
 - [ ] I have read `.github/CONTRIBUTING.md`
-- [ ] `python scripts/validate_natives.py natives/natives.json` passes
+- [ ] `python scripts/validate_natives.py natives` passes
 - [ ] Renamed natives keep their old name in `aliases`

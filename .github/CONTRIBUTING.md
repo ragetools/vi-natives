@@ -14,64 +14,90 @@ Contributions are welcome. Useful things to work on:
 Every pull request is checked automatically by `scripts/validate_natives.py`. Run it locally before you push:
 
 ```sh
-python scripts/validate_natives.py natives/natives.json
+python scripts/validate_natives.py natives
 ```
 
-Natives
+File layout
+-----------
+
+One native per file, in `natives/<NAMESPACE>/<FileName>.md`.
+
+- Namespaces and native names are in UPPER_SNAKE_CASE, e.g. `ENTITY` and `GET_ENTITY_COORDS`.
+- File names are the name in PascalCase, e.g. `GetEntityCoords.md`.
+- Community names (names that do not come from the game) start with an underscore, e.g. `_SET_HELI_WAYPOINT_SPEED_MULTIPLIER` in `_SetHeliWaypointSpeedMultiplier.md`.
+- Unnamed natives are called `_0x<HASH>` and live in `N_0x<hash in lowercase>.md`.
+
+Example
 -------
 
-Every native is in `natives/natives.json`, under its namespace and keyed by its hash:
+~~~
+---
+ns: ENTITY
+aliases: ["_OLD_NAME"]
+confidence: verified-medium
+---
+## GET_ENTITY_COORDS
 
-```json
-{
- "ENTITY": {
-  "0x6C660BB25792A0F9": {
-   "name": "GET_ENTITY_COORDS",
-   "aliases": ["_OLD_NAME"],
-   "confidence": "verified-medium",
-   "return_type": "Vector3",
-   "params": [
-    {"type": "Entity", "name": "entity", "description": "The entity to read."},
-    {"type": "BOOL", "name": "alive", "description": ""}
-   ],
-   "description": "Returns the world position of an entity.",
-   "return_description": "The entity coordinates.",
-   "examples": "local coords = GetEntityCoords(PlayerPedId(), false)",
-   "research": {"rva": "0x03C09D00", "calls": 31227, "arg_cells": 3, "return_cells": 2}
-  }
- }
-}
+```c
+// 0x6C660BB25792A0F9
+Vector3 GET_ENTITY_COORDS(Entity entity, BOOL alive);
 ```
 
-- Namespaces and names are in UPPER_SNAKE_CASE, e.g. `GET_ENTITY_COORDS`.
-- Community names (names that do not come from the game) start with an underscore, e.g. `_SET_HELI_WAYPOINT_SPEED_MULTIPLIER`.
-- Unnamed natives are called `_0x<HASH>`.
-- Every key above is required except `research`. `description`, `return_description` and `examples` may be empty strings; `return_description` stays empty when `return_type` is `void`.
-- Never change a hash.
-- `research` is generated from rage.tools' natives list: the handler's address in the executable, how many times the game's scripts call it, the argument and return cells, and the evidence or estimate behind the name. Do not edit it by hand.
-- Keep the file as the scripts write it (one-space indent, sorted by namespace and hash).
+Returns the world position of an entity.
+
+## Parameters
+* **entity**: The entity to read.
+* **alive**:
+
+## Return value
+The entity coordinates.
+
+## Examples
+```lua
+local coords = GetEntityCoords(PlayerPedId(), false)
+```
+
+## Research
+```json
+{
+ "rva": "0x03C09D00",
+ "calls": 31227,
+ "arg_cells": 3,
+ "return_cells": 2
+}
+```
+~~~
+
+- The front matter holds `ns` (the folder name), `confidence`, and optionally `aliases`. No other keys.
+- The ```` ```c ```` block holds exactly two lines: `// <hash>` and the signature. Never change the hash.
+- The description goes between the code block and the sections. Use `###` for headings inside it.
+- Allowed sections, in this order: `## Parameters`, `## Return value`, `## Examples`, `## Research`.
+- `## Parameters` lists every parameter of the signature, in the same order, with the same names. Leave it out when the native takes no parameter.
+- Leave `## Return value` empty when the native returns `void`.
+- `## Research` is generated from rage.tools' natives list: the handler's address in the executable, how many times the game's scripts call it, the argument and return cells, and the evidence or estimate behind the name. Do not edit it by hand.
 
 Renaming a native
 -----------------
 
-1. Change `name`.
-2. Add the old name to `aliases`, so existing scripts keep working.
+1. Rename the heading and the name in the signature.
+2. Rename the file to match.
+3. Add the old name to `aliases`, so existing scripts keep working.
 
 A native is never deleted, only renamed. The check fails if a hash disappears, or if a rename does not keep the old name in `aliases`. An alias may not be another native's current name: when two natives swap names, neither keeps the other's as an alias.
 
-Moving a native to another namespace means moving its entry; the hash stays the same.
+To move a native to another namespace, move its file to that folder and change `ns`; the hash stays the same.
 
 Renaming parameters
 -------------------
 
-Rename the parameter in `params`. Generated names (`p0`, `p1`...) are placeholders: replace them as soon as you know what the parameter is.
+Rename the parameter in the signature and in `## Parameters`. Generated names (`p0`, `p1`...) are placeholders: replace them as soon as you know what the parameter is.
 
 Changing types
 --------------
 
 Types are in C syntax: `int`, `unsigned int`, `float`, `BOOL`, `Any`, `Any*`, `Entity`, `Vector3`, `char*`, `Hash`... You may narrow a type (`Entity` to `Ped`, `int` to `Hash`) when you have checked it.
 
-Do not add or remove parameters without proof from the game code. Argument slots follow this build's VM layout, where an `Entity` and a `Vector3` take two cells each (16 bytes); every other type takes one cell. The parameters must fill `research.arg_cells`.
+Do not add or remove parameters without proof from the game code. Argument slots follow this build's VM layout, where an `Entity` and a `Vector3` take two cells each (16 bytes); every other type takes one cell. The parameters must fill the `arg_cells` of `## Research`.
 
 Confidence
 ----------

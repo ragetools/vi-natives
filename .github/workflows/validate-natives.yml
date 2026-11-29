@@ -29,7 +29,7 @@ jobs:
         if: github.event_name == 'pull_request'
         env:
           BASE_REF: ${{ github.base_ref }}
-        run: python scripts/validate_natives.py natives/natives.json --base "origin/$BASE_REF"
+        run: python scripts/validate_natives.py natives --base "origin/$BASE_REF"
       - name: Validate tree
         if: github.event_name == 'push'
-        run: python scripts/validate_natives.py natives/natives.json
+        run: python scripts/validate_natives.py natives

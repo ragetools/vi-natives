@@ -1,0 +1,28 @@
+---
+ns: STATS
+confidence: rage.tools estimate low
+---
+## _STAT_FISH_WEIGHED
+
+```c
+// 0xF43F1E4BF0A2108C
+void _STAT_FISH_WEIGHED(int p0, int p1, float p2);
+```
+
+## Parameters
+* **p0**:
+* **p1**:
+* **p2**:
+
+## Research
+```json
+{
+ "rva": "0x04463790",
+ "calls": 1,
+ "arg_cells": 3,
+ "return_cells": 0,
+ "estimate": "STATS::_STAT_FISH_WEIGHED",
+ "estimate_confidence": "low",
+ "estimate_evidence": "confidence:low: (hash, int, float) -> 143335110 posts message 0xc3 (two ints + float); the one caller (shared.story000) passes weight / 0.45359236 (kg to lb); species word a guess"
+}
+```
