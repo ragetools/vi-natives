@@ -39,3 +39,5 @@ $RECYCLE.BIN/
 .env
 .env.*
 *.log
+
+__pycache__/
