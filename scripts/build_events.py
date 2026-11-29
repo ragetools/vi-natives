@@ -1,16 +1,18 @@
-"""Builds natives/events/<Event>.md and natives/events/README.md from natives/events/latest.json, which points at the
-newest b<N>.json.
+"""Builds game-events/<Event>.md and game-events/README.md from game-events/latest.json, which points at the newest
+b<N>.json.
 
     python scripts/build_events.py
 
 An event id is the joaat of its name, so ids and names carry over from build to build; kinds, groups and data sizes
-belong to one build. For a new build, add natives/events/b<N>.json, point latest.json at it, then run this script.
+belong to one build. For a new build, add game-events/b<N>.json, point latest.json at it, then run this script.
 """
 import json
 import sys
+from collections import defaultdict
 from pathlib import Path
 
-DIR = Path(__file__).resolve().parent.parent / "natives" / "events"
+DIR = Path(__file__).resolve().parent.parent / "game-events"
+UNNAMED_COLUMNS = 6
 MATCH = {
     "phrase": "matched as a whole phrase (a native name, a parser enum value name or a dictionary word)",
     "word": "matched as `EVENT_` plus one word",
@@ -61,23 +63,62 @@ def render(tEvent, tByKind, sBuild):
     return "\n".join(tLines) + "\n"
 
 
+def family(tEvent, tCounts):
+    tParts = tEvent["name"].split("_")
+    sFamily = tParts[1] if (len(tParts) > 2) else "OTHER"
+    return sFamily if (tCounts.get(sFamily, 0) >= 3) else "OTHER"
+
+
+def seen_mark(tEvent):
+    return "✓ " if tEvent["seen"] else ""
+
+
 def render_index(tEvents, sBuild):
-    iNamed = sum(1 for t in tEvents if t["name"])
+    tNamed = [t for t in tEvents if t["name"]]
+    tUnnamed = [t for t in tEvents if not t["name"] and t["group"] == 0]
+    tOther = [t for t in tEvents if not t["name"] and t["group"] != 0]
+    tCounts = defaultdict(int)
+    for t in tNamed:
+        tParts = t["name"].split("_")
+        tCounts[tParts[1] if (len(tParts) > 2) else "OTHER"] += 1
+    tFamilies = defaultdict(list)
+    for t in tNamed:
+        tFamilies[family(t, tCounts)].append(t)
+    tOrder = sorted(s for s in tFamilies if s != "OTHER") + (["OTHER"] if "OTHER" in tFamilies else [])
+    iSeen = sum(1 for t in tEvents if t["seen"])
+    tJump = [f"[{s}](#{s.lower()}) {len(tFamilies[s])}" for s in tOrder]
+    tJump.append(f"[unnamed](#unnamed) {len(tUnnamed)}")
+    if (tOther):
+        tJump.append(f"[other groups](#other-groups) {len(tOther)}")
     tLines = ["# Game events", "",
-              f"One page per event the game posts for scripts, the GTA VI counterpart of GTA V's `gameEventTriggered`. "
-              f"Build {sBuild}; the data is in [latest.json](latest.json).", "",
-              "- An event id is the joaat hash of its name (case-insensitive), the same in every build.",
-              "- Group 0 lists every event of the engine table; groups 1 to 8 list only the events seen while the game ran.",
-              "- Names marked ≈ were matched from two words and a few may be coincidences; `_0x…` pages have no name yet.",
-              "- Scripts read an event with `GET_EVENT_DATA(group, index, buffer, size)`.", "",
-              f"{iNamed} of {len(tEvents)} events are named.", "",
-              "| Group | Kind | Id | Event | Seen | Data size |", "|---|---|---|---|---|---|"]
-    for t in tEvents:
-        sMark = " ≈" if t["name_match"] == "two words" else ""
-        sKind = "" if t["kind"] is None else str(t["kind"])
-        tLines.append(f"| {t['group']} | {sKind} | `{t['id']}` | {link(t)}{sMark} | {'yes' if t['seen'] else ''} | "
-                      f"{t['data_size'] or ''} |")
-    return "\n".join(tLines) + "\n"
+              f"**{len(tEvents)} events · {len(tNamed)} named · {iSeen} seen live** · build {sBuild} · "
+              f"data in [latest.json](latest.json)", "",
+              "What the game posts for scripts, GTA V's `gameEventTriggered`. An id is the joaat of the event name; a script "
+              "reads an event with `GET_EVENT_DATA(group, index, buffer, size)`. Every event links to its page.", "",
+              "✓ seen while the game ran · ≈ name matched from two words, may be a coincidence · Data: most bytes "
+              "`GET_EVENT_DATA` copies", "",
+              " · ".join(tJump), ""]
+    for sFamily in tOrder:
+        tLines += [f"## {sFamily}", "", "| Event | Id | Kind | Data |", "|---|---|---|---|"]
+        for t in sorted(tFamilies[sFamily], key=lambda t: t["name"]):
+            sMark = " ≈" if (t["name_match"] == "two words") else ""
+            sKind = "" if (t["kind"] is None) else str(t["kind"])
+            tLines.append(f"| {seen_mark(t)}{link(t)}{sMark} | `{t['id']}` | {sKind} | {t['data_size'] or ''} |")
+        tLines.append("")
+    tLines += ["## Unnamed", "", "Group 0 events whose name is not found yet: id, then kind.", "",
+               "|" + " |" * UNNAMED_COLUMNS, "|" + "---|" * UNNAMED_COLUMNS]
+    tCells = [f"{seen_mark(t)}[`{t['id']}`](_{t['id']}.md) {t['kind']}" for t in sorted(tUnnamed, key=lambda t: t["kind"])]
+    for i in range(0, len(tCells), UNNAMED_COLUMNS):
+        tRow = tCells[i:i + UNNAMED_COLUMNS] + [""] * (UNNAMED_COLUMNS - len(tCells[i:i + UNNAMED_COLUMNS]))
+        tLines.append("| " + " | ".join(tRow) + " |")
+    tLines.append("")
+    if (tOther):
+        tLines += ["## Other groups", "", "Events of groups 1 to 8, listed when seen while the game ran.", "",
+                   "| Group | Id | Data |", "|---|---|---|"]
+        for t in sorted(tOther, key=lambda t: (t["group"], t["id"])):
+            tLines.append(f"| {t['group']} | {seen_mark(t)}[`{t['id']}`](_{t['id']}.md) | {t['data_size'] or ''} |")
+        tLines.append("")
+    return "\n".join(tLines)
 
 
 def main():
