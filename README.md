@@ -1,4 +1,4 @@
-# vi-natives-structs
+# vi-natives
 
 GTA VI script natives and parser structs, for build `xboxsx-930` (Xbox Series 1.0.2.1).
 
