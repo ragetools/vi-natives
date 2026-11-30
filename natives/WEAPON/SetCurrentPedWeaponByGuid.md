@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC2A86DC7ED046A01
-void SET_CURRENT_PED_WEAPON_BY_GUID(Entity p0, Any* p1, BOOL p2, int p3, BOOL p4, BOOL p5, int p6);
+void SET_CURRENT_PED_WEAPON_BY_GUID(Ped p0, Any* p1, BOOL p2, int p3, BOOL p4, BOOL p5, int p6);
 ```
 
 ## Parameters

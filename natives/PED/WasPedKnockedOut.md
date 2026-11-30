@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x153112DE9E89808C
-BOOL WAS_PED_KNOCKED_OUT(Entity p0);
+BOOL WAS_PED_KNOCKED_OUT(Ped p0);
 ```
 
 ## Parameters

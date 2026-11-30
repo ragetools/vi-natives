@@ -1,18 +1,18 @@
 ---
 ns: SOCIALCLUB
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SC_INBOX_MARK_MESSAGES
 
 ```c
 // 0xC324BB1B5ACEEFBB
-void _SC_INBOX_MARK_MESSAGES(int p0, int p1, Any* p2);
+void _SC_INBOX_MARK_MESSAGES(Hash feed, int count, Any messageGuids);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
+* **feed**:
+* **count**:
+* **messageGuids**:
 
 ## Research
 ```json
@@ -21,8 +21,6 @@ void _SC_INBOX_MARK_MESSAGES(int p0, int p1, Any* p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "SOCIALCLUB::_SC_INBOX_MARK_MESSAGES",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (feed hash, int status, System.Guid[]) -> 14323ea80(feed, array+0x28, status) when the array is non-empty; the script passes status 1 and the Guids it showed"
+ "evidence": "For each Guid in the array calls 14323eae0(mgr, guid, index < count, 5000) (the per-message routine 0x48F4 uses), then sets the feed's byte +0x58 = 1; the script passes 1 and the Guids it showed. | blind second reading: _SC_INBOX_PUSH_MESSAGES"
 }
 ```

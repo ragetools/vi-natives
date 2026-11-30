@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6943D1B100141A55
-void _BLOCK_PED_CRIME_TYPE(Entity p0, unsigned int p1, BOOL p2);
+void _BLOCK_PED_CRIME_TYPE(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

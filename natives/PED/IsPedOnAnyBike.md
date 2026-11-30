@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x94C74948338D2A83
-BOOL IS_PED_ON_ANY_BIKE(Entity p0);
+BOOL IS_PED_ON_ANY_BIKE(Ped p0);
 ```
 
 ## Parameters

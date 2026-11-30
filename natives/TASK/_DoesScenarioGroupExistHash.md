@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC965D763891674AD
-BOOL _DOES_SCENARIO_GROUP_EXIST_HASH(unsigned int p0);
+BOOL _DOES_SCENARIO_GROUP_EXIST_HASH(Hash p0);
 ```
 
 ## Parameters

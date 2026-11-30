@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBE922981C1D5DA4D
-Vector3 GET_VOLUME_SCALE(int p0);
+Vector3 GET_VOLUME_SCALE(Volume p0);
 ```
 
 ## Parameters

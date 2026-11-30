@@ -21,6 +21,6 @@ void _REMOVE_TASK_CARRIABLE(Entity p0);
  "return_cells": 0,
  "estimate": "TASK::_REMOVE_TASK_CARRIABLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f1f30(entity): CDynamicEntity (FUN_1407ba630) -> FUN_145d27df0(e, 0) sets +0x7fa bits and aborts a task (FUN_140481d80); scripts call it when GET_CARRIABLE_ENTITY_STATE != 0, after DETACH_ENTITY; must sort in (_REMOVE_PROP_FROM_MINIMAP, _REQUEST_CARRIABLE_CONFIG)"
+ "estimate_evidence": "FUN_1444f1f30(entity): CDynamicEntity -> FUN_145d27df0(e,0) sets +0x7fa bits and aborts a task; reaches the function MAKE_OBJECT_NOT_CARRIABLE/DETACH_CARRIABLE_ENTITY use; scripts call it on props not attached"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE7EF47199C103381
-BOOL IS_CAM_ACTIVE(int p0);
+BOOL IS_CAM_ACTIVE(Cam p0);
 ```
 
 ## Parameters

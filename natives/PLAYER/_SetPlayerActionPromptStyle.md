@@ -23,6 +23,6 @@ void _SET_PLAYER_ACTION_PROMPT_STYLE(int p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_STYLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (action,int,hash) -> FUN_144511010: FUN_1436cfe30(CPlayerAction, int, hash) directly; one call (4, 0x4310E805) before 0x15233839(action,1)"
+ "estimate_evidence": "FUN_144511010 calls FUN_1436cfe30(action, int, hash) directly; one call (4, 0x4310E805) before 0x15233839FD942F2F(action, 1)"
 }
 ```

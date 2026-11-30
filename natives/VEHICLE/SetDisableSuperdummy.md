@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2646BDFDE8E92878
-void SET_DISABLE_SUPERDUMMY(Entity p0, BOOL p1);
+void SET_DISABLE_SUPERDUMMY(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

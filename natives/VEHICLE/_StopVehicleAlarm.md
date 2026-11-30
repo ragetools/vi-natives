@@ -1,18 +1,18 @@
 ---
 ns: VEHICLE
 aliases: ["SUPPRESS_NEONS_ON_VEHICLE"]
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _STOP_VEHICLE_ALARM
 
 ```c
 // 0x2D3301DFFC5A2B99
-void _STOP_VEHICLE_ALARM(Entity p0, BOOL p1);
+void _STOP_VEHICLE_ALARM(Vehicle p0, BOOL stopHorn);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **stopHorn**:
 
 ## Research
 ```json
@@ -21,9 +21,7 @@ void _STOP_VEHICLE_ALARM(Entity p0, BOOL p1);
  "calls": 12,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_STOP_VEHICLE_ALARM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> FUN_141a57870: if bool posts vehicle signal \"HORN\" (0x3E34681F) value 3 via FUN_14158b360, then FUN_14004b3f0 writes 0 to dword slot 0 at component FUN_144ec34b0 +0x48 (START_VEHICLE_ALARM sets bit 0 of +0x18 of the same component); called on locked mission vehicles; sorts after the ped native 0x16CF and before STOP_VEHICLE_HORN",
+ "evidence": "If bool, posts the vehicle signal HORN stop (shared with _STOP_VEHICLE_HORN), then zeroes the horn component +0x48; scripts call it beside SET_VEHICLE_ALARM(v,0) and after EXPLODE_VEHICLE. | third blind reading agrees: _STOP_VEHICLE_ALARM",
  "scripthook_vi_guess": "SUPPRESS_NEONS_ON_VEHICLE",
  "scripthook_vi_confidence": "inferred-medium"
 }

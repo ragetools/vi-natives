@@ -1,17 +1,17 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _HAS_PED_ROBBERY_SITE_ROLE_FLAG_ANY_SITE
 
 ```c
 // 0x6935E212F470F8EE
-BOOL _HAS_PED_ROBBERY_SITE_ROLE_FLAG_ANY_SITE(Entity p0, int p1);
+BOOL _HAS_PED_ROBBERY_SITE_ROLE_FLAG_ANY_SITE(Ped p0, int flagMask);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **flagMask**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _HAS_PED_ROBBERY_SITE_ROLE_FLAG_ANY_SITE(Entity p0, int p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "SCRIPT::_HAS_PED_ROBBERY_SITE_ROLE_FLAG_ANY_SITE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, flag mask) -> bool; 142e00840 loops every loaded robbery site DAT_14ab767f0, finds the ped in the site entity list (+0xf0/+0xf8, 1406e5ea0) and tests entry +0x18 & mask; sorts after _HAS_PED_ROBBERY_SITE_FLAG (the per-site variant at 0x44696a0)"
+ "evidence": "142e00840 loops every loaded robbery site DAT_14ab767f0, finds the ped in the site entity list (+0xf0/+0xf8, 1406e5ea0) and tests entry +0x18 & mask; scripts suppress a conversation when true for the player | third blind reading agrees: _HAS_PED_ROBBERY_STATUS_IN_ANY_SITE"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x42763C27BC6E8FF3
-void TASK_PERSISTENT_CHARACTER(Entity p0);
+void TASK_PERSISTENT_CHARACTER(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x994D249873256FCA
-void _TAG_SET_LIST_PED_STATE(unsigned int p0, int p1);
+void _TAG_SET_LIST_PED_STATE(Hash p0, int p1);
 ```
 
 ## Parameters

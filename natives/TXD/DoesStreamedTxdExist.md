@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x883D2D2F45FE9C4D
-BOOL DOES_STREAMED_TXD_EXIST(unsigned int p0);
+BOOL DOES_STREAMED_TXD_EXIST(Hash p0);
 ```
 
 ## Parameters

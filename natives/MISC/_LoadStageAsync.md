@@ -25,6 +25,6 @@ Any _LOAD_STAGE_ASYNC(int p0, Any p1, int p2);
  "return_cells": 1,
  "estimate": "MISC::_LOAD_STAGE_ASYNC",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (stage 1..4, 64-bit token, flags 0x8000002E) -> System.Threading.Tasks.Task: 143c2af30 returns a completed Task when 142d0f6c0(stage) (state +0x38 == 2 of singleton 142d0f590) else registers a waiter for the current thread (thread record +0x348) via 142d0f6e0; dronerace awaits stages 2, 3, 4 in turn; what the stages are is unread"
+ "estimate_evidence": "returns a Task: completed when 142d0f6c0(stage) already holds, else registers an async request (142d0f6e0); scripts await it for stages 1..4 with typeof(Task)"
 }
 ```

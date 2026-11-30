@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x17EEABE3B407ECE5
-void SET_VEHICLE_CAN_BE_VISIBLY_DAMAGED(Entity p0, BOOL p1);
+void SET_VEHICLE_CAN_BE_VISIBLY_DAMAGED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

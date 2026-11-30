@@ -23,6 +23,6 @@ void _TELEMETRY_EVENT_SET_INT64(int p0, int p1, Any p2);
  "return_cells": 0,
  "estimate": "MISC::_TELEMETRY_EVENT_SET_INT64",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id, fieldIndex, int64) -> 141730ba0: same instance lookup, field type must be 3; scripts set field 4 to 0 or to the 64-bit value of 0x7BF1; siblings 0xC654 (type 2) and 0x8BEF (type 4) follow"
+ "estimate_evidence": "141730b90: event instance via 143dda010, field descriptor stride 0x50 must have type byte 3 (else assert), writes an 8-byte value; scripts set field 4 on an id from 0x4B19 (event create) after 0x7530 sets field 0"
 }
 ```

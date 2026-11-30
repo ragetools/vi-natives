@@ -23,6 +23,6 @@ void _SET_LOCATION_RESTRICTED_UNTIL(int p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "MISC::_SET_LOCATION_RESTRICTED_UNTIL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id, bool, time) -> 141224220(id, 1, bool, time, 1, 1): twin of 0x2FD5 with kind 1, always called right after it with flag +0x68; words guessed"
+ "estimate_evidence": "(id, bool, time) -> 141224220(id, kind 1, bool, time, 1, 1): twin of 0x2FD5 with kind 1, always called right after it with the same expiry; words guessed"
 }
 ```

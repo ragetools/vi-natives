@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x293DE5FCF74F740B
-void SET_PED_INFINITE_AMMO(Entity p0, BOOL p1, unsigned int p2);
+void SET_PED_INFINITE_AMMO(Ped p0, BOOL p1, Hash p2);
 ```
 
 ## Parameters

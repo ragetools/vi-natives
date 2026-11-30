@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8D57FCA15522B1C4
-Any _SHOW_WARNING_MESSAGE_WITH_OPTIONS(int p0, int p1, Any* p2, int p3);
+Any _SHOW_WARNING_MESSAGE_WITH_OPTIONS(int p0, int p1, Any p2, int p3);
 ```
 
 ## Parameters
@@ -26,6 +26,6 @@ Any _SHOW_WARNING_MESSAGE_WITH_OPTIONS(int p0, int p1, Any* p2, int p3);
  "return_cells": 1,
  "estimate": "HUD::_SHOW_WARNING_MESSAGE_WITH_OPTIONS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash a, hash b, options*, style hash) -> int64 key: FUN_1444cee80 packs up to five (hash,bool) items into a struct with a mask, maps the style hash (0x5F9E8F30, 0x750CBA04, 0x6F1DB6BC, ...; default 0x9E2894F1) and calls FUN_142359940 on manager FUN_14131c0b0, returning (b<<32)|a; native.cs wraps it with a one-shot delegate (registered once through 0x2FF1727E1E30FCCF) that receives"
+ "estimate_evidence": "packs up to five (hash,bool) option pairs into a struct with a mask, validates the style hash against six values (default -0x61d76b0f), queues it on UI manager DAT_149e24df8 and returns a 64-bit key"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3D3C62558A3AA67C
-BOOL SET_CURRENT_PED_VEHICLE_WEAPON(Entity p0, unsigned int p1);
+BOOL SET_CURRENT_PED_VEHICLE_WEAPON(Ped p0, Hash p1);
 ```
 
 ## Parameters

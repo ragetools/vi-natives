@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _IS_PED_MELEE_FLAG_SET
 
 ```c
 // 0x103436A0113B31BA
-BOOL _IS_PED_MELEE_FLAG_SET(Entity p0, int p1);
+BOOL _IS_PED_MELEE_FLAG_SET(Ped p0, int flag);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **flag**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _IS_PED_MELEE_FLAG_SET(Entity p0, int p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_MELEE_FLAG_SET",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, index) -> component FUN_144eda700 bitset +0x628, bit index; script passes 18 in a grapple fight; sorts between IS_PED_MALE and IS_PED_MODEL"
+ "evidence": "(ped, n) tests bit n of the bitset +0x628 in the melee/brawling component; the clear twin 0xCF589DFC76C97EBE clears the same bitset, and introboatchase tests bit 18 then clears 18 with it. | adjudicated (A)"
 }
 ```

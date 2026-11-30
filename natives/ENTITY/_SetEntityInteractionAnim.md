@@ -1,18 +1,18 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_ENTITY_INTERACTION_ANIM
 
 ```c
 // 0x8414D42F14B206A7
-void _SET_ENTITY_INTERACTION_ANIM(Entity p0, int p1, unsigned int p2);
+void _SET_ENTITY_INTERACTION_ANIM(Entity p0, int slot, Hash animHash);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
-* **p2**:
+* **slot**:
+* **animHash**:
 
 ## Research
 ```json
@@ -21,8 +21,6 @@ void _SET_ENTITY_INTERACTION_ANIM(Entity p0, int p1, unsigned int p2);
  "calls": 11,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_INTERACTION_ANIM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (dynamic entity, slot<4, hash): hash != 0 -> FUN_142f7f190 stores it per slot on component 0x22 (FUN_1440cbc50), 0 -> FUN_141430060 clears +0x8c8+slot*4; script config field f_44 next to f_40 (B814) and f_78 (C04F); member of the 18-setter family on components 0x21/0x22 whose noun the first pass called INTERACTION; ANIM is a guess"
+ "evidence": "(entity, slot<4, hash): nonzero stores the hash per slot on component 0x22 (queued if missing), 0 clears +0x8C8+slot*4; scripts set slot 1/2 after the carrying flag and beside 0xB814/0xC04F hash setters. | blind second reading: _SET_ENTITY_INTERACTION_GRIP_ANIM"
 }
 ```

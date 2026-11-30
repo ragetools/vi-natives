@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4BFA2EE339598764
-Entity GET_WEAPON_OBJECT_FROM_PED(Entity p0);
+Object GET_WEAPON_OBJECT_FROM_PED(Ped p0);
 ```
 
 ## Parameters

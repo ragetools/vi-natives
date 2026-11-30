@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x91D6BFDC6D5104A0
-void PREVENT_COLLECTION_OF_PORTABLE_PICKUP(Entity p0, BOOL p1, BOOL p2);
+void PREVENT_COLLECTION_OF_PORTABLE_PICKUP(Object p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

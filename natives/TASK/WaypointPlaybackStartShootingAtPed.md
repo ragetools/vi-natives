@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF07C6F2318F45846
-void WAYPOINT_PLAYBACK_START_SHOOTING_AT_PED(Entity p0, Entity p1, BOOL p2, unsigned int p3, float p4);
+void WAYPOINT_PLAYBACK_START_SHOOTING_AT_PED(Ped p0, Ped p1, BOOL p2, Hash p3, float p4);
 ```
 
 ## Parameters

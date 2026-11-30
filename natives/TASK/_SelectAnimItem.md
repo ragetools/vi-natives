@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x3CF3A8C6822394F8
-int _SELECT_ANIM_ITEM(int p0, Vector3 p1, int p2, int p3, int p4, int p5, float p6, Any p7, int p8, int p9, int p10, int p11, int p12, int p13, int p14, int p15, Any p16, int p17, Any p18, BOOL p19);
+int _SELECT_ANIM_ITEM(int p0, Vector3 p1, int p2, int p3, int p4, int p5, float p6, Any p7, int p8, int p9, int p10, int p11, int p12, int p13, int p14, int p15, Any* p16, int p17, Any p18, BOOL p19);
 ```
 
 ## Parameters

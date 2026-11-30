@@ -20,6 +20,6 @@ Any _CREATE_CAMERA_DATA_REQUEST();
  "return_cells": 1,
  "estimate": "CAMERA::_CREATE_CAMERA_DATA_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: unchanged from the first pass: 0-arg factory of script class 0xAAA7E6EBA356DC53 in the unsorted 0x3212 block, used with _IS_CAM_DATA_DICT_LOADED / _UNLOAD_CAMERA_DATA_DICT; class hash not in the text table; no new evidence"
+ "estimate_evidence": "Zero-arg factory of script class 0xAAA7E6EBA356DC53. 449 sites: after _LOAD_CAMERA_DATA_DICT/_IS_CAM_DATA_DICT_LOADED they store it, call .Load(&{dict,name}) and poll .IsLoaded(); a camera data load request."
 }
 ```

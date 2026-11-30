@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xF912E34CC5C474BD
-void SET_VEHICLE_WILL_TELL_OTHERS_TO_HURRY(Entity p0, BOOL p1);
+void SET_VEHICLE_WILL_TELL_OTHERS_TO_HURRY(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

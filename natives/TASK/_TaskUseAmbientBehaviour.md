@@ -1,6 +1,6 @@
 ---
 ns: TASK
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _TASK_USE_AMBIENT_BEHAVIOUR
 
@@ -19,8 +19,6 @@ void _TASK_USE_AMBIENT_BEHAVIOUR(Entity p0);
  "calls": 26,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "TASK::_TASK_USE_AMBIENT_BEHAVIOUR",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> FUN_1444dd300: script task 4 (just below TASK_ANIMAL_ALERTED's 5, so an A-named engine task); scripts call it after CLEAR_PED_TASKS and SET_PED_CAN_RAGDOLL on story peds; the anchor before it, TASK_ANIMAL_UNALERTED at 0x44c88d0, uses script task 0xbe and is misnamed (it sorts in TASK_TURN..TASK_USE)"
+ "evidence": "FUN_1444dd300: script task 4, reaches callees of TASK_USE_SCENARIO_POINT and TASK_WANDER_IN_AREA; scripts call it after CLEAR_PED_TASKS on story peds to release them to ambient behaviour | third blind reading agrees: _TASK_USE_AMBIENT_SCENARIOS"
 }
 ```

@@ -1,6 +1,6 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _RELEASE_SCRIPT_ENTITY
 
@@ -19,8 +19,6 @@ void _RELEASE_SCRIPT_ENTITY(Entity p0);
  "calls": 778,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "ENTITY::_RELEASE_SCRIPT_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: unchanged: entity vfunc +0x1C8(entity, 0); sorts after F73E (list-1 event register) and before REMOVE_ALL_SHOCKING_EVENTS_OF_TYPE"
+ "evidence": "Resolves the entity and calls its vfunc +0x1C8(entity, 0); 784 calls, run over lists of held entities at cleanup and on tracked peds no longer visible. | blind second reading: _RELEASE_SCRIPT_ENTITY"
 }
 ```

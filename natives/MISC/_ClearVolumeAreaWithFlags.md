@@ -1,17 +1,17 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _CLEAR_VOLUME_AREA_WITH_FLAGS
 
 ```c
 // 0xCE775B6F898FBB90
-void _CLEAR_VOLUME_AREA_WITH_FLAGS(int p0, int p1);
+void _CLEAR_VOLUME_AREA_WITH_FLAGS(int volume, Any flags);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **volume**:
+* **flags**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _CLEAR_VOLUME_AREA_WITH_FLAGS(int p0, int p1);
  "calls": 23,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_VOLUME_AREA_WITH_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int, uint flags): FUN_145972bf0 decodes bit fields of the flags (bextr 0x10b, 0x20c, bit 22) into a request for FUN_145972c40; scripts pass volume handles with 19456, 0xb5c0583...; sits just before _CLEAR_VOLUME_AREA (_WITH_ sorts before the bare name)"
+ "evidence": "queues a request (0x145972c40) holding the volume handle and a flags value under lock 0x147c1ccd0; scripts call it right after _CLEAR_VOLUME_AREA(volume, ...) with flags 0x18C00 or 8 | third blind reading agrees: _CLEAR_VOLUME_AREA_DEFERRED"
 }
 ```

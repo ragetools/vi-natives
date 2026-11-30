@@ -6,7 +6,7 @@ confidence: rage.tools context+layout+scripthook-vi
 
 ```c
 // 0xDAE82BAE3137EEBD
-BOOL IS_VEHICLE_EXTRA_TURNED_ON(Entity p0, int p1);
+BOOL IS_VEHICLE_EXTRA_TURNED_ON(Vehicle p0, int p1);
 ```
 
 ## Parameters

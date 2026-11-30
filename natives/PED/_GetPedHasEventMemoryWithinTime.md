@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x8576510E08CD8533
-BOOL _GET_PED_HAS_EVENT_MEMORY_WITHIN_TIME(Entity p0, int p1, int p2);
+BOOL _GET_PED_HAS_EVENT_MEMORY_WITHIN_TIME(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

@@ -18,6 +18,6 @@ void _RESET_TRANSPORT_FLAG_OVERRIDES();
  "return_cells": 0,
  "estimate": "PLAYER::_RESET_TRANSPORT_FLAG_OVERRIDES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> FUN_1408906f0 zeroes the 160-bit mask DAT_149e25670 that 0x6A9862855B3B2CB4 (0x4509010, FUN_14450f8e0) builds from a script int list and FUN_140950480 ORs into an object +0x1330 flag set every update; robbergetvehicle/introprologue pair the two around a script bit; what the flags mean is unknown"
+ "estimate_evidence": "(): zeroes the 160-bit mask global 0x149e25670 that 0x6A98 builds from a script int list; scripts call it when clearing their own override bit, followed by 0xBEF1(1,0)"
 }
 ```

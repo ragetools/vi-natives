@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x44BEF7812CAA1D0E
-BOOL _SET_SENSES_RANGE_MULTIPLIER(Entity p0, float p1);
+BOOL _SET_SENSES_RANGE_MULTIPLIER(Ped p0, float p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _SET_SENSES_RANGE_MULTIPLIER(Entity p0, float p1);
  "return_cells": 1,
  "estimate": "PED::_SET_SENSES_RANGE_MULTIPLIER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,float)->bool: FUN_144bdf510: when value <= DAT_14a9b3fc8, ped component FUN_144fa1860 +0x1574 and +0x1578 = value, returns true; values 3.0 (most), 1, 0.5, 0.1 beside config flags, SET_PED_FLEE_ATTRIBUTES and _SUPPRESS_PED_EVENT_TYPE; sorts in the SET_SC..SET_ST run before _SET_STAMINA_*; noun is a guess"
+ "estimate_evidence": "FUN_144bdf510: when value <= a global maximum, writes it to both +0x1574 and +0x1578 of ped component 0x25 and returns true. Scripts pass 3.0, 1, 0.5 or 0.1 while setting up combat/flee config flags."
 }
 ```

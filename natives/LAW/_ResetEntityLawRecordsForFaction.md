@@ -22,6 +22,6 @@ void _RESET_ENTITY_LAW_RECORDS_FOR_FACTION(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "LAW::_RESET_ENTITY_LAW_RECORDS_FOR_FACTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, faction hash): 143c1b820 -> 142af59c0(entity type byte +0x30, ECS id +0x9c, hash), beside the absolve helpers 142af4e00/142af4f50; one call with law 0x11CA4541 before state 2; exact effect not traced"
+ "estimate_evidence": "143c1b820 resolves a non-type-3 entity, takes its law record map (lock 1492c73e8) and runs 142af0c70 for the faction and each child faction (_IS_FACTION_OF_TYPE table +0x40/+0x48); one call passes \"law\"."
 }
 ```

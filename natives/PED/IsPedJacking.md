@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE2049E25B51B006E
-BOOL IS_PED_JACKING(Entity p0);
+BOOL IS_PED_JACKING(Ped p0);
 ```
 
 ## Parameters

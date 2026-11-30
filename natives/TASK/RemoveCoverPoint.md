@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC276E8EA51D7836D
-void REMOVE_COVER_POINT(int p0);
+void REMOVE_COVER_POINT(ScrHandle p0);
 ```
 
 ## Parameters

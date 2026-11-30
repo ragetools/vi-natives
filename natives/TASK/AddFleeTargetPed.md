@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x7DB69A82C6DC136A
-void ADD_FLEE_TARGET_PED(Entity p0, Entity p1, float p2);
+void ADD_FLEE_TARGET_PED(Ped p0, Ped p1, float p2);
 ```
 
 ## Parameters

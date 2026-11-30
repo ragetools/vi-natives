@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0825515C26104924
-BOOL DOES_PICKUP_OBJECT_EXIST(Entity p0);
+BOOL DOES_PICKUP_OBJECT_EXIST(Object p0);
 ```
 
 ## Parameters

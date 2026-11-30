@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x6816C417B7191100
-int _GET_PED_BLACKBOARD_SCRIPT_HASH(Entity p0, int p1);
+int _GET_PED_BLACKBOARD_SCRIPT_HASH(Ped p0, int p1);
 ```
 
 ## Parameters

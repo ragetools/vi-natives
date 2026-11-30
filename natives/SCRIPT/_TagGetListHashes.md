@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x131BB29DFA1DB33C
-Any _TAG_GET_LIST_HASHES(unsigned int p0);
+Any _TAG_GET_LIST_HASHES(Hash p0);
 ```
 
 ## Parameters

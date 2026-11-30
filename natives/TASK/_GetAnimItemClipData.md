@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xA811ABDA63DACBFC
-BOOL _GET_ANIM_ITEM_CLIP_DATA(int p0, Any* p1, Any* p2, Any* p3, Entity p4, Any* p5);
+BOOL _GET_ANIM_ITEM_CLIP_DATA(int p0, Any* p1, Any* p2, Vector3* p3, Entity p4, Any* p5);
 ```
 
 ## Parameters

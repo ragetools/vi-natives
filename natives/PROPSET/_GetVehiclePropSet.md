@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9FD7FC1A31D53290
-Entity _GET_VEHICLE_PROP_SET(Entity p0, int p1);
+Entity _GET_VEHICLE_PROP_SET(Vehicle p0, int p1);
 ```
 
 ## Parameters

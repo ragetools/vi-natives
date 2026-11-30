@@ -1,16 +1,16 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_CURRENT_GAME_CONFIG_ID
 
 ```c
 // 0x90AF79FF69428A0E
-void _GET_CURRENT_GAME_CONFIG_ID(Any* p0);
+void _GET_CURRENT_GAME_CONFIG_ID(Any* outId);
 ```
 
 ## Parameters
-* **p0**:
+* **outId**:
 
 ## Research
 ```json
@@ -19,8 +19,6 @@ void _GET_CURRENT_GAME_CONFIG_ID(Any* p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_GET_CURRENT_GAME_CONFIG_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (&out) -> 143c31410 writes the dword at *(DAT_14aae3b70)+0xd0 (FUN_1401b3bf0), a singleton read by 133 functions; one shared caller uses it as a key with 0xBE40DF04; meaning unknown, placeholder sorting before _GET_CURRENT_GAME_MODE_HASH"
+ "evidence": "143c31410 writes the dword at singleton 0x14aae3b70 +0xd0 to *out. One shared.cs caller uses it next to key 0xBE40DF04 when building header data; meaning of the field is unknown. | third blind reading agrees: _GET_CURRENT_GAME_ID"
 }
 ```

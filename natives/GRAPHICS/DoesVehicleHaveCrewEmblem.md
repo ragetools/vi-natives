@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x08659E40A09AAA6C
-int DOES_VEHICLE_HAVE_CREW_EMBLEM(Entity p0, Any p1);
+int DOES_VEHICLE_HAVE_CREW_EMBLEM(Vehicle p0, Any p1);
 ```
 
 ## Parameters

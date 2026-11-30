@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x5FA523DCFF45CCC2
-void _SET_SPECIAL_ABILITY_TYPE(Entity p0, int p1, int p2);
+void _SET_SPECIAL_ABILITY_TYPE(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

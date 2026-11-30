@@ -23,6 +23,6 @@ BOOL _IS_HASH_REQUEST_ACTIVE(int p0);
  "return_cells": 1,
  "estimate": "MISC::_IS_HASH_REQUEST_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> bool: looks the hash up in the hash map of singleton 0x14856e340 (1417f9690, 1433481a0); scripts test it before calling 0x3CFD (release) on the same hash, 0x5F1FCCF0AE7A57DB (in the REQUEST_ range) requests it; subsystem unknown"
+ "estimate_evidence": "(hash) -> entry found in the hash map of the singleton shared with SET_SNOW and its +0x48 pointer set; scripts wait on it, then release the same hash with 0x3CFD in cleanup (introcs anim scene)"
 }
 ```

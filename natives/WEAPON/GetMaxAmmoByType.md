@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x8CB2BC12796D1755
-BOOL GET_MAX_AMMO_BY_TYPE(Entity p0, Any* p1, int p2);
+BOOL GET_MAX_AMMO_BY_TYPE(Ped p0, Any* p1, int p2);
 ```
 
 ## Parameters

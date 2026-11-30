@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xD7A983AE08CAD2D6
-unsigned int _GET_PED_PERSONALITY(Entity p0);
+Hash _GET_PED_PERSONALITY(Ped p0);
 ```
 
 ## Parameters

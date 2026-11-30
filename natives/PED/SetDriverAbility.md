@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFBD03A3C4E6A0057
-void SET_DRIVER_ABILITY(Entity p0, float p1);
+void SET_DRIVER_ABILITY(Ped p0, float p1);
 ```
 
 ## Parameters

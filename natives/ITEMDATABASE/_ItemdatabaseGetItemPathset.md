@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xCEE738C70BBAD317
-int _ITEMDATABASE_GET_ITEM_PATHSET(int p0, unsigned int p1, unsigned int p2);
+int _ITEMDATABASE_GET_ITEM_PATHSET(int p0, Hash p1, Hash p2);
 ```
 
 ## Parameters

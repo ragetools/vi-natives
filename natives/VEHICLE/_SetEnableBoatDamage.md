@@ -1,17 +1,17 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_ENABLE_BOAT_DAMAGE
 
 ```c
 // 0xFA465116B7A4FA10
-void _SET_ENABLE_BOAT_DAMAGE(Entity p0, BOOL p1);
+void _SET_ENABLE_BOAT_DAMAGE(Vehicle p0, BOOL toggle);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **toggle**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_ENABLE_BOAT_DAMAGE(Entity p0, BOOL p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_ENABLE_BOAT_DAMAGE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> boat component 144f80af0 +0x669 bit 0 = !bool; coastguardcargoship calls it with 1 among damage settings (SET_VEHICLE_EXPLODES_ON_HIGH_EXPLOSION_DAMAGE); between 0x23E8 (_SET_EMERGENCY_LIGHTS_STATE) and SET_ENABLE_VEHICLE_SLIPSTREAMING; meaning guessed"
+ "evidence": "(vehicle,bool): boat component (TASK_BOAT_MISSION-shared) +0x669 bit 0 = !bool (a disable flag); one call with 1 among damage settings (EXPLODES_ON_HIGH_EXPLOSION_DAMAGE, part parameters) on a cargo ship boat. | third blind reading agrees: _SET_ENABLE_BOAT_BUOYANCY_DAMAGE"
 }
 ```

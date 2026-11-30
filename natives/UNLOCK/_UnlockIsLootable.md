@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xF99FAF219940E681
-BOOL _UNLOCK_IS_LOOTABLE(int p0, unsigned int p1);
+BOOL _UNLOCK_IS_LOOTABLE(int p0, Hash p1);
 ```
 
 ## Parameters

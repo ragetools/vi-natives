@@ -21,6 +21,6 @@ void _RESET_RADAR_GPS_FLAG(int p0);
  "return_cells": 0,
  "estimate": "HUD::_RESET_RADAR_GPS_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (0 or 1) -> 143c28a90: GPS manager 140936f40 +0x198 object: 1 clears its byte +8, 0 clears byte +0; one call (1) before blip work; meaning guessed"
+ "estimate_evidence": "(0 or 1): manager 147bc7e88 sub-object: 1 clears its byte +8, 0 clears byte +0, other values do nothing. One call with 1 before blip work; sits before _RESET_ROUTE_IN_GPS_SLOT; meaning guessed."
 }
 ```

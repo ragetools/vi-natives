@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5E4F8A54789BD137
-BOOL _DOES_VOLUME_WITH_ARGS_EXIST(Any* p0, BOOL p1);
+BOOL _DOES_VOLUME_WITH_ARGS_EXIST(Any p0, BOOL p1);
 ```
 
 ## Parameters

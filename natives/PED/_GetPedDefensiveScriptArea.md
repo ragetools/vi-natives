@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1B308158B82E9C5D
-unsigned int _GET_PED_DEFENSIVE_SCRIPT_AREA(Entity p0, BOOL p1);
+Hash _GET_PED_DEFENSIVE_SCRIPT_AREA(Ped p0, BOOL p1);
 ```
 
 ## Parameters

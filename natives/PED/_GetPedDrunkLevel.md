@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBC408BA01CA9B0AA
-int _GET_PED_DRUNK_LEVEL(Entity p0);
+int _GET_PED_DRUNK_LEVEL(Ped p0);
 ```
 
 ## Parameters

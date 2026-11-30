@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xA301E31ADE02065D
-void TASK_ANIMAL_UNALERTED(Entity p0, int p1, int p2, BOOL p3, BOOL p4);
+void TASK_ANIMAL_UNALERTED(Ped p0, int p1, int p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

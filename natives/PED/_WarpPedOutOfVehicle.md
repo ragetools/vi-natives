@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x44C88ED01F49E127
-void _WARP_PED_OUT_OF_VEHICLE(Entity p0);
+void _WARP_PED_OUT_OF_VEHICLE(Ped p0);
 ```
 
 ## Parameters

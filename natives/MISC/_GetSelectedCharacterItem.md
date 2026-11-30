@@ -24,6 +24,6 @@ int _GET_SELECTED_CHARACTER_ITEM(int p0, int p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_SELECTED_CHARACTER_ITEM",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (characterHash, categoryHash) -> hash: 1427c4e70 same persistent-character sub-table lookup as 0x0ACC, returns entry +0x8 (an item hash compared with script item hashes); X_VARIANT sorts before X, matching handler order 0x0ACC < 0xD8FB"
+ "estimate_evidence": "Same character/category sub-table lookup as 0x0ACC but returns entry +0x8, an item hash scripts compare with item hashes; called with _GET_PLAYER_CHARACTER_HASH(GET_PLAYER_INDEX()) and a category hash."
 }
 ```

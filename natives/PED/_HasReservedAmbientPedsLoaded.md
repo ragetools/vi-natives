@@ -20,6 +20,6 @@ BOOL _HAS_RESERVED_AMBIENT_PEDS_LOADED();
  "return_cells": 1,
  "estimate": "PED::_HAS_RESERVED_AMBIENT_PEDS_LOADED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: 143eaeb90 calls 1417f9690() then 1433482e0(result); no call site and no neighbour proof; the name is the earlier estimate kept because nothing contradicts it"
+ "estimate_evidence": "Looks a current key up in two hashed maps and returns whether the found record's +0x24 is non-zero; two scripts then query 0xD79087A1 on a member object. Subsystem not identified; earlier name kept."
 }
 ```

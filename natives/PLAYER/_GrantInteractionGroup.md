@@ -1,16 +1,16 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GRANT_INTERACTION_GROUP
 
 ```c
 // 0x2BE0C75F0255927C
-void _GRANT_INTERACTION_GROUP(int p0);
+void _GRANT_INTERACTION_GROUP(int interactionGroup);
 ```
 
 ## Parameters
-* **p0**:
+* **interactionGroup**:
 
 ## Research
 ```json
@@ -19,8 +19,6 @@ void _GRANT_INTERACTION_GROUP(int p0);
  "calls": 744,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_GRANT_INTERACTION_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction group): clears bit 1 of group flags +0x148 (FUN_1420f4b20); clear-group < clear-child < set-group < set-child (0x2BE0, 0x1E21, 0xEE18, 0xE269) between GET_WANTED_LEVEL_RADIUS and _HAS_PROP_SET_LOADED_2 (doubtful); verb pair still invented"
+ "evidence": "(interaction group) -> clears bit 1 of group flags +0x148 (resolver shared with _IS_INTERACTION_GROUP_VALID); inverse of 0xEE18; order clear-group < clear-child < set-group < set-child. Verb invented. | third blind reading agrees: _GRANT_INTERACTION_GROUP"
 }
 ```

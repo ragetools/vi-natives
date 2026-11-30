@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x45784518C096EBA4
-unsigned int GET_PED_MONEY(Entity p0);
+Hash GET_PED_MONEY(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x20A33A96C5D5DF8E
-BOOL TASK_CONFRONT(Entity p0, Any* p1);
+BOOL TASK_CONFRONT(Ped p0, int p1);
 ```
 
 ## Parameters

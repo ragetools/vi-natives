@@ -20,6 +20,6 @@ BOOL _IS_PLAYER_THIRD_PERSON_AIMING();
  "return_cells": 1,
  "estimate": "PLAYER::_IS_PLAYER_THIRD_PERSON_AIMING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: thunk_FUN_1407fe9a0 (halts; disassembly) = byte +0x10 of DAT_149276d20 if that object exists, else byte +0x10 of DAT_149276d48; the aiming reading is the earlier estimate, not shown"
+ "estimate_evidence": "true when global object DAT_149276d20 or DAT_149276d48 exists with byte +0x10 set; one gamemodes site combines it with _IS_OEM_CONSOLE_MODE for a struct flag; the aiming reading is a guess"
 }
 ```

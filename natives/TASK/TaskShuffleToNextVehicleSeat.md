@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4259BC148557FDF6
-void TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT(Entity p0, Entity p1, int p2);
+void TASK_SHUFFLE_TO_NEXT_VEHICLE_SEAT(Ped p0, Vehicle p1, int p2);
 ```
 
 ## Parameters

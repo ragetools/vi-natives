@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x442FF77C7FBBDA3B
-unsigned int GET_ITEM_INTERACTION_ITEM_ID(Entity p0, BOOL p1);
+Hash GET_ITEM_INTERACTION_ITEM_ID(Ped p0, BOOL p1);
 ```
 
 ## Parameters

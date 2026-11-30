@@ -1,12 +1,12 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _IS_ANY_RUDDER_BROKEN
 
 ```c
 // 0xBA26F0546829725B
-BOOL _IS_ANY_RUDDER_BROKEN(Entity p0);
+BOOL _IS_ANY_RUDDER_BROKEN(Vehicle p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _IS_ANY_RUDDER_BROKEN(Entity p0);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_IS_ANY_RUDDER_BROKEN",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> bool: plane only, 140a57af0 walks part array +0x60/+0x68 with the same any-broken test; scripts use it as the fallback of 0x7B70 (array +0x70); the part word is a guess; before _IS_ANY_VEHICLE_PART_BROKEN / IS_BIG_VEHICLE"
+ "evidence": "plane only, 140a57af0 walks part array +0x60/+0x68 with the any-broken test; scripts use it as the fallback of 0x7B70; the part word is a guess | third blind reading agrees: _IS_ANY_RUDDER_BROKEN"
 }
 ```

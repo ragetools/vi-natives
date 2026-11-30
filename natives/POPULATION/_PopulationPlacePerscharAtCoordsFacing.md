@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xBAC8226ED3D4F272
-BOOL _POPULATION_PLACE_PERSCHAR_AT_COORDS_FACING(Any* p0);
+BOOL _POPULATION_PLACE_PERSCHAR_AT_COORDS_FACING(Any p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _POPULATION_PLACE_PERSCHAR_AT_COORDS_FACING(Any* p0);
  "return_cells": 1,
  "estimate": "POPULATION::_POPULATION_PLACE_PERSCHAR_AT_COORDS_FACING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (&{vec3 pos, vec3 ref}) -> bool: 144be5e10 -> 142865520(pos, ref): looks up the nearest point cell (142865640, hash buckets +0x2d0/+0x2d8, point vec +0x50 / float +0x60) for the slot and stores it, ref picks the second slot; story000 passes {stored coords, player coords}; X_SUFFIX sorts before 0x37CC"
+ "estimate_evidence": "struct {vec3 pos, vec3 ref} -> 142865520(pos, ref): finds nearest point for slot 0 (142865640) and slot 1 for ref, sets +0x2b3; story000 passes target pos and player coords"
 }
 ```

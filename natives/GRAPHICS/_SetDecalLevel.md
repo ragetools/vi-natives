@@ -22,6 +22,6 @@ void _SET_DECAL_LEVEL(int p0, float p1);
  "return_cells": 0,
  "estimate": "GRAPHICS::_SET_DECAL_LEVEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id, float): thunk_FUN_1439dd500 checks the id (FUN_1439dd580), clamps the float to [0, const] and writes +0xb5e4 of every 0x290-byte record of DAT_14a21b760 whose +0xb55c is the id; the id comes from 0xD5FD8059A5ADD7F7, which a script fills with position, direction, side vectors and an RGB triple (0.69, 0.52, 0.19) like ADD_DECAL; set to 0, then a progress value, then 1.0; bracket"
+ "estimate_evidence": "(id, float): validates the id handle (FUN_1439dd580), clamps the float to [0,1] and writes it to +0x88 of every 0x290-byte record whose id matches; clubvideo sets 0 then a level, shared sets 1.0 before clearing the id."
 }
 ```

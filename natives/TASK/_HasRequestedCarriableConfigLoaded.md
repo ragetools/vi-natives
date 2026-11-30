@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x7B5833A6470AD5C0
-BOOL _HAS_REQUESTED_CARRIABLE_CONFIG_LOADED(unsigned int p0, Entity p1);
+BOOL _HAS_REQUESTED_CARRIABLE_CONFIG_LOADED(Hash p0, Entity p1);
 ```
 
 ## Parameters

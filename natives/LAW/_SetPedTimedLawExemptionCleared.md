@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA3DD97FFE6B3D281
-void _SET_PED_TIMED_LAW_EXEMPTION_CLEARED(Entity p0, int p1);
+void _SET_PED_TIMED_LAW_EXEMPTION_CLEARED(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PED_TIMED_LAW_EXEMPTION_CLEARED(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "LAW::_SET_PED_TIMED_LAW_EXEMPTION_CLEARED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, hash): 143c1b760 gets ped component 140d01e10, hash 0 -> derived from 140b43950/1440b12e0, then 14301c1b0 removes the hash from list +0x55a0 and notifies 144f3aef0; the inverse of 0x2353 (same chain, 14301c240 adds with a time); what the list exempts is a guess"
+ "estimate_evidence": "143c1b760: ped component 140d01e10, hash 0 -> one derived from 140b43950/1440b12e0, then 14301c1b0 removes it from list +0x55a0 and stamps the time; inverse of 0x2353, which adds (hash, hours) to the same list."
 }
 ```

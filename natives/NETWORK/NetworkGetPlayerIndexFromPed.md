@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xDA9EFD8793F1D1FE
-BOOL NETWORK_GET_PLAYER_INDEX_FROM_PED(Entity p0);
+BOOL NETWORK_GET_PLAYER_INDEX_FROM_PED(Ped p0);
 ```
 
 ## Parameters

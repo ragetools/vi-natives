@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xDAB18776640694A8
-Vector3 GET_CAM_ROT(int p0, int p1);
+Vector3 GET_CAM_ROT(Cam p0, int p1);
 ```
 
 ## Parameters

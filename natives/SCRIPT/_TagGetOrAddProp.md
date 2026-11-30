@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9ED008F5E359FFF8
-BOOL _TAG_GET_OR_ADD_PROP(unsigned int p0, unsigned int p1, int p2);
+BOOL _TAG_GET_OR_ADD_PROP(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters

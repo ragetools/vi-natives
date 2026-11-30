@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x7B82813A5F4CB43F
-void _SET_VEHICLE_CRIME_RESPONSE_DISABLED(Entity p0, BOOL p1);
+void _SET_VEHICLE_CRIME_RESPONSE_DISABLED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_VEHICLE_CRIME_RESPONSE_DISABLED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_VEHICLE_CRIME_RESPONSE_DISABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> 144a9e5c0: vehicle component 0x2e (14502b780) +0x254 bit 7 = bool (bits 5 and 16 are 0xE58D and 0x653C); introprison sets 1 on a scripted vehicle, cleared when the player enters it, near GET_PLAYER_WANTED_LEVEL checks; words guessed"
+ "estimate_evidence": "Vehicle component 0x2e (shared with SET_VEHICLE_WILL_TELL_OTHERS_TO_HURRY) +0x254 bit 7 = bool; set 1 on a scripted vehicle in introprison/cartelkidnap, cleared once the player uses it; noun guessed"
 }
 ```

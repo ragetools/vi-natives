@@ -25,6 +25,6 @@ BOOL _GET_VEHICLE_MODEL_SLOT_ITEMS(int p0, int p1, Any* p2);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_VEHICLE_MODEL_SLOT_ITEMS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key hash, sub key, &array) -> table DAT_14a922f48 by key, record+0x10 list (+0x14/+0x18) searched by sub key (1432ebc70), its ints copied into a script array; callers feed the items to 0x59D1 checks; between GET_VEHICLE_MODEL_NUMBER_OF_SEATS and GET_VEHICLE_MODEL_VALUE"
+ "estimate_evidence": "Table DAT_14a922f48 by key, record +0x10 list searched by sub key (1432ebc70), its ints copied into a script array, true when non-empty; scripts pass fixed hash pairs and scan the items."
 }
 ```

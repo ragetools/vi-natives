@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x137CC21DC9B20A99
-void SET_PED_CAPSULE(Entity p0, float p1, BOOL p2);
+void SET_PED_CAPSULE(Ped p0, float p1, BOOL p2);
 ```
 
 ## Parameters

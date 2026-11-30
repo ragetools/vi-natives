@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB80152FBA17FCA26
-void _CLEAR_PENDING_OBJECT_STATE(Entity p0);
+void _CLEAR_PENDING_OBJECT_STATE(Object p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _CLEAR_PENDING_OBJECT_STATE(Entity p0);
  "return_cells": 0,
  "estimate": "OBJECT::_CLEAR_PENDING_OBJECT_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: object handle (CObject 0x9CEC50B6 via FUN_14133bbd0) -> vfunc +0x78 with the handle, then FUN_145335670/FUN_1426561b0 drop an entry from the pointer-keyed map at DAT_14a9ec920; called on robbery props before FREEZE/collision setup; what is cleared is unknown; sorts CLEAR_PED_WETNESS < it < _CLEAR_PERSCHAR_OUTFIT"
+ "estimate_evidence": "(object): resolves the object, calls vfunc +0x78 with its handle, then drops the entry for it from the pointer-keyed map at 14a9ec920 (as CLEAR_POP_CONTROL_SPHERE's helper does)"
 }
 ```

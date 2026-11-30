@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE899752C3DD99559
-void _SET_ACCURACY_AGAINST_LOCAL_PLAYER_MODIFIER(Entity p0, float p1);
+void _SET_ACCURACY_AGAINST_LOCAL_PLAYER_MODIFIER(Ped p0, float p1);
 ```
 
 ## Parameters

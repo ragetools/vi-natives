@@ -21,6 +21,6 @@ void _SET_WANTED_ALERTED(int p0);
  "return_cells": 0,
  "estimate": "LAW::_SET_WANTED_ALERTED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (incident id): FUN_143e95560 sets bit 1 of +0xb246 on a type-1 incident (one-shot, no bool); scripts pass _GET_WANTED_INCIDENT_FOR_PED(player, 0, 0); meaning unread; after 0xC2F0"
+ "estimate_evidence": "One-shot: sets bit 1 of +0xb246 on a type-1 wanted incident; scripts pass _GET_WANTED_INCIDENT_FOR_PED(player,0,0), then SET_DISPATCH_COPS_FOR_PLAYER. Meaning of the bit unread."
 }
 ```

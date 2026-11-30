@@ -7,7 +7,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xA6EC0A6FABFA920B
-void SET_VEHICLE_ACTIVE_FOR_PED_NAVIGATION(Entity p0, BOOL p1);
+void SET_VEHICLE_ACTIVE_FOR_PED_NAVIGATION(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

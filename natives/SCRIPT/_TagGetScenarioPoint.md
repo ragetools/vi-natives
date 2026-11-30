@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0C201D841C5F1050
-Entity _TAG_GET_SCENARIO_POINT(unsigned int p0);
+Entity _TAG_GET_SCENARIO_POINT(Hash p0);
 ```
 
 ## Parameters

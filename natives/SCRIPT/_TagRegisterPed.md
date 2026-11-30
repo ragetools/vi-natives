@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9C8B8128C3FA0054
-BOOL _TAG_REGISTER_PED(unsigned int p0, Entity p1);
+BOOL _TAG_REGISTER_PED(Hash p0, Entity p1);
 ```
 
 ## Parameters

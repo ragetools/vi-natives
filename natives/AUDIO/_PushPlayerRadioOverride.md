@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9204CFC4E4C4BC4B
-BOOL _PUSH_PLAYER_RADIO_OVERRIDE(Any* p0);
+BOOL _PUSH_PLAYER_RADIO_OVERRIDE(Any p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _PUSH_PLAYER_RADIO_OVERRIDE(Any* p0);
  "return_cells": 1,
  "estimate": "AUDIO::_PUSH_PLAYER_RADIO_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (settings struct) -> bool: radio emitter of the local player (140643e00(DAT_14ab5cdf8+4000/+0xfa8, DAT_14ab56e38)) -> 1414e4fc0(emitter, settings); scripts set f_14 to RADIO_GENRE_CLASSIC_ROCK / radio_genre_latin_modern_pop after GET_PLAYER_RADIO_STATION_GENRE; sorts after 0x334F"
+ "estimate_evidence": "local player's radio emitter (140643e00 on radio table +4000) -> 1414e4fc0(emitter, settings); scripts pass the radio settings struct next to SET_AUDIO_FLAG(4, ...)"
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-signature-differs
 
 ```c
 // 0xD3102DEA56E81C60
-void TASK_START_SCENARIO_IN_PLACE(Entity p0, Entity p1, BOOL p2, int p3, BOOL p4, float p5, BOOL p6);
+void TASK_START_SCENARIO_IN_PLACE(Ped p0, Entity p1, const char* p2, int p3, BOOL p4, float p5, BOOL p6);
 ```
 
 ## Parameters

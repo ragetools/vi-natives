@@ -25,6 +25,6 @@ Any _SCHEDULE_ASYNC_REQUEST(int p0, Any p1, int p2);
  "return_cells": 1,
  "estimate": "MISC::_SCHEDULE_ASYNC_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (byte kind, object, int) -> Task: 144aa47c0 fetches the thread's 0x9a9b4636d190295c object, 142b2fdf0 queues a 0x50-byte request in DAT_14a922dc8 (next to the byte-keyed map DAT_14a922da8 and bitset DAT_147bd6178 that 0xE92A63AAFC1B8176 writes); scripts await the Task and read a 16-byte id from its result; kind 6 or a byte field, int 44831; bracket ROLL_UP_WINDOW..SET_AIRCRAFT; wor"
+ "estimate_evidence": "(byte kind, object, type handle) -> Task: fetches the thread's 0x9a9b4636 object and queues a 0x50-byte request in 14a922dc8 (async helpers shared with _PARSEDDATA_REQUEST_FILE_ASYNC); story000 awaits it with kind 6"
 }
 ```

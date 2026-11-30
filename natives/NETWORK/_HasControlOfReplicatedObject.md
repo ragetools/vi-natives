@@ -23,6 +23,6 @@ int _HAS_CONTROL_OF_REPLICATED_OBJECT(Any p0);
  "return_cells": 1,
  "estimate": "NETWORK::_HAS_CONTROL_OF_REPLICATED_OBJECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: stub: returns 1, argument (a script object, p0->f_8) unused; checked together with 0x92C3 and 0x217B before replicated fields are written after replication_barrier; between GET_TIME_DIFFERENCE and HAS_OBJECT_BEEN_BROKEN"
+ "estimate_evidence": "Stub: always returns 1, argument unused; scripts check it together with 0x92C3 and 0x217B on the same script object before replication_barrier writes."
 }
 ```

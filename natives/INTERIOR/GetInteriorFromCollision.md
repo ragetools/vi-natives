@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xDE705969AFAB2E5A
-int GET_INTERIOR_FROM_COLLISION(Vector3 p0);
+Interior GET_INTERIOR_FROM_COLLISION(Vector3 p0);
 ```
 
 ## Parameters

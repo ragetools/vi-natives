@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x2C947385734B6018
-BOOL _IS_PED_DOING_FORCED_ENTRY(Entity p0, int p1);
+BOOL _IS_PED_DOING_FORCED_ENTRY(Ped p0, int p1);
 ```
 
 ## Parameters

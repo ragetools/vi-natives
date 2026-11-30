@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x54476B887203F3CE
-void _SET_CONVERSATION_PARTICIPANT_VEHICLE(int p0, int p1, Entity p2);
+void _SET_CONVERSATION_PARTICIPANT_VEHICLE(int p0, int p1, Vehicle p2);
 ```
 
 ## Parameters

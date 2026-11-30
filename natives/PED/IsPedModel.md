@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCA75A408362AA4E5
-BOOL IS_PED_MODEL(Entity p0, unsigned int p1);
+BOOL IS_PED_MODEL(Ped p0, Hash p1);
 ```
 
 ## Parameters

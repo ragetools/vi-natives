@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x14DD376A26BA6EA8
-unsigned int _UI_PROMPT_SET_REGISTER_HORIZONTAL_ORIENTATION();
+Hash _UI_PROMPT_SET_REGISTER_HORIZONTAL_ORIENTATION();
 ```
 
 ## Return value

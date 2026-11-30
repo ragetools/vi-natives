@@ -21,6 +21,6 @@ void _STOP_AUDIO_SCENE_BY_HASH(int p0);
  "return_cells": 0,
  "estimate": "AUDIO::_STOP_AUDIO_SCENE_BY_HASH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: hash -> 144bfacf0: nonzero hash -> 14314db20(DAT_14ab5ce10, hash), the manager wave-3 0x3A04 (_START_AUDIO_SCENE_BY_HASH, 1415819b0) starts on; clublaunchparty calls it (0x4066440E) right before SET_TIME_SCALE(1.0); noun follows wave 3 (may be the GTA V slow-motion audio mode); unordered run"
+ "estimate_evidence": "nonzero hash -> 14314db20 on manager DAT_14ab5ce10 (hash-set lookup and removal), the same manager 0x3A04 inserts into; clublaunchparty stops 0x4066440E beside SET_TIME_SCALE(1.0) in cleanup, bankheistfinale stops 0x9B4132F8 that 0x3A04 started."
 }
 ```

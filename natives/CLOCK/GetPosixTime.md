@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x587B1BAA6FCC752B
-void GET_POSIX_TIME(Any* p0, Any* p1, Any* p2, Any* p3, Entity p4);
+void GET_POSIX_TIME(int* p0, int* p1, int* p2, int* p3, Entity p4);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xB3F48E673F454605
-void _LOG_VEHICLE_MANAGEMENT(Any* p0);
+void _LOG_VEHICLE_MANAGEMENT(Any p0);
 ```
 
 ## Parameters

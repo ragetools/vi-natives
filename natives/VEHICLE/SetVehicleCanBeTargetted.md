@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4BB523E9FADAB45F
-void SET_VEHICLE_CAN_BE_TARGETTED(Entity p0, BOOL p1);
+void SET_VEHICLE_CAN_BE_TARGETTED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCC94A82A03884C23
-void _SET_ALL_POLICE_IGNORE_PED(Entity p0, BOOL p1);
+void _SET_ALL_POLICE_IGNORE_PED(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_ALL_POLICE_IGNORE_PED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "LAW::_SET_ALL_POLICE_IGNORE_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, bool): FUN_143e96ea0 sets bit 20 of ped law component +0x10; scripts set it with CLEAR_PLAYER_WANTED_LEVEL and clear it with STOP_PED_SPEAKING / SET_PED_CONFIG_FLAG(1062); meaning of the bit unread; between SET_ALL_NEUTRAL_RANDOM_PEDS_FLEE_THIS_FRAME and SET_ALL_RANDOM_PEDS_FLEE_THIS_FRAME (after 0xC163, which fits GTA V SET_ALL_NEUTRAL_RANDOM_PEDS_FLEE)"
+ "estimate_evidence": "sets bit 20 of the ped's law component flags (+0x10); scripts set it on the player with CLEAR_PLAYER_WANTED_LEVEL during story beats and clear it at cleanup beside _ENABLE_DISPATCH_LAW_2"
 }
 ```

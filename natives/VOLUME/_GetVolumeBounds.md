@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0D239F60A8C8E665
-void _GET_VOLUME_BOUNDS(int p0, Any* p1, Any* p2);
+void _GET_VOLUME_BOUNDS(Volume p0, Vector3* p1, Vector3* p2);
 ```
 
 ## Parameters

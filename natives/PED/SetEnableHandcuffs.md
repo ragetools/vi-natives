@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2A9ABD0520E5074A
-void SET_ENABLE_HANDCUFFS(Entity p0, BOOL p1, BOOL p2);
+void SET_ENABLE_HANDCUFFS(Ped p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

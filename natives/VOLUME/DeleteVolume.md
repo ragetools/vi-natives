@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA3B9C5ACBC079810
-void DELETE_VOLUME(int p0);
+void DELETE_VOLUME(Volume p0);
 ```
 
 ## Parameters

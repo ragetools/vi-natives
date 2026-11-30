@@ -20,6 +20,6 @@ BOOL _IS_FRONTEND_AUDIO_OPTION_ENABLED();
  "return_cells": 1,
  "estimate": "AUDIO::_IS_FRONTEND_AUDIO_OPTION_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: byte +0x52 of the object returned by vfunc +0x48 of DAT_14aad3ce0+8; shared.cs adds tag Global_1500 to a hash set when true; meaning unread; bracket 0x16F6 < x < IS_GAME_IN_CONTROL_OF_MUSIC"
+ "estimate_evidence": "Byte +0x52 of the object returned by vfunc +0x48 of DAT_14aad3ce0+8 (settings-like); shared.cs adds a tag to a hash set when true; meaning unread; sorts before IS_GAME_IN_CONTROL_OF_MUSIC"
 }
 ```

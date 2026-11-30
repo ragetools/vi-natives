@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC8A5C85240DA1476
-void SET_RELATIONSHIP_BETWEEN_GROUPS(int p0, unsigned int p1, unsigned int p2);
+void SET_RELATIONSHIP_BETWEEN_GROUPS(int p0, Hash p1, Hash p2);
 ```
 
 ## Parameters

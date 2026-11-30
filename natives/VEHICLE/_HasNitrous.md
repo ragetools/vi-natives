@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCAC43A3DF62352DD
-BOOL _HAS_NITROUS(Entity p0);
+BOOL _HAS_NITROUS(Vehicle p0);
 ```
 
 ## Parameters

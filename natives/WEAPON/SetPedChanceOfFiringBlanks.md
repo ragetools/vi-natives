@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x6DD4FCE4589628AC
-void SET_PED_CHANCE_OF_FIRING_BLANKS(Entity p0, float p1, float p2);
+void SET_PED_CHANCE_OF_FIRING_BLANKS(Ped p0, float p1, float p2);
 ```
 
 ## Parameters

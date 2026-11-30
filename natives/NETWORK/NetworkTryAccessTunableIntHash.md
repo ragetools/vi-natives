@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xC98E688B5DA1FF94
-int NETWORK_TRY_ACCESS_TUNABLE_INT_HASH(unsigned int p0, unsigned int p1, int p2);
+int NETWORK_TRY_ACCESS_TUNABLE_INT_HASH(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters

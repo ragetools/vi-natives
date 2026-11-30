@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7D27C5CF626B8C34
-unsigned int CAN_PED_SEE_PED_CACHED(Entity p0, Entity p1);
+Hash CAN_PED_SEE_PED_CACHED(Ped p0, Ped p1);
 ```
 
 ## Parameters

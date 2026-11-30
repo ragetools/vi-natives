@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x610E49FFC0081A6C
-BOOL _SET_VEHICLE_PART_PARAMETER(Entity p0, unsigned int p1, unsigned int p2, Any* p3);
+BOOL _SET_VEHICLE_PART_PARAMETER(Vehicle p0, Hash p1, Hash p2, Any* p3);
 ```
 
 ## Parameters

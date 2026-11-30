@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4CC61ED63BD62311
-void TASK_VEHICLE_TEMP_ACTION(Entity p0, Entity p1, int p2, int p3);
+void TASK_VEHICLE_TEMP_ACTION(Ped p0, Vehicle p1, int p2, int p3);
 ```
 
 ## Parameters

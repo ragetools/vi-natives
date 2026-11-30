@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC7A4753FEECEA54C
-void TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD(Entity p0, Vector3 p1, Vector3 p2, float p3, float p4, int p5, int p6, unsigned int p7, Entity p8);
+void TASK_GO_TO_COORD_WHILE_AIMING_AT_COORD(Ped p0, Vector3 p1, Vector3 p2, float p3, float p4, int p5, int p6, Hash p7, Entity p8);
 ```
 
 ## Parameters

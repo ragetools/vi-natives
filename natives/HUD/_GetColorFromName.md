@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x05064E36467E22D2
-void _GET_COLOR_FROM_NAME(unsigned int p0, Any* p1, Any* p2, Any* p3, Any* p4);
+void _GET_COLOR_FROM_NAME(Hash p0, int* p1, int* p2, int* p3, int* p4);
 ```
 
 ## Parameters

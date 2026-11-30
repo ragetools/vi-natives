@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _IS_PED_PRESSING_HORN
 
 ```c
 // 0x379EC409C764E2E7
-BOOL _IS_PED_PRESSING_HORN(Entity p0);
+BOOL _IS_PED_PRESSING_HORN(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _IS_PED_PRESSING_HORN(Entity p0);
  "calls": 125,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_IS_PED_PRESSING_HORN",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: true if the ped event history (FUN_1450e52e0) holds event type 0xc5 within 250 ms; used on the player beside IS_PED_IN_ANY_VEHICLE/GET_ENTITY_SPEED and before conversations; event 0xc5 unidentified, no list name in IS_PED_PERFORMING_MELEE_ACTION..IS_PED_RAGDOLL fits an event test"
+ "evidence": "ped -> event history component (slot 0x2b) holds event type 0xc5 within 250 ms (shared with _GET_HAS_PED_RECEIVED_EVENT_RECENTLY); used on the player beside GET_VEHICLE_PED_IS_USING before conversations; event type guessed | third blind reading agrees: _IS_PED_PRESSING_HORN"
 }
 ```

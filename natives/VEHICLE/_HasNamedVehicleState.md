@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFC9D0AD97D30A03C
-BOOL _HAS_NAMED_VEHICLE_STATE(Entity p0, int p1);
+BOOL _HAS_NAMED_VEHICLE_STATE(Vehicle p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _HAS_NAMED_VEHICLE_STATE(Entity p0, int p1);
  "return_cells": 1,
  "estimate": "VEHICLE::_HAS_NAMED_VEHICLE_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, hash) -> bool: component 144e9dbe0 list +0x6c/+0x70 contains the hash (143d1ddc0); scripts then call 0x7DA10FE89C13A666(veh, hash, 0, 0), which clears it (wave3 _CLEAR_NAMED_VEHICLE_STATE)"
+ "estimate_evidence": "vehicle component list (+0x6c count, +0x70 entries of 0x28) holds an entry whose +8 -> +0x10 equals the hash; scripts then call 0x7DA10FE89C13A666(veh, hash, 0, 0) to clear it"
 }
 ```

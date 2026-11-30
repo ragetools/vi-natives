@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x386C7DC8B7DD631F
-unsigned int _ITEMDATABASE_GET_AWARD_UNLOCK_FLAG_COUNT(int p0, unsigned int p1);
+Hash _ITEMDATABASE_GET_AWARD_UNLOCK_FLAG_COUNT(int p0, Hash p1);
 ```
 
 ## Parameters

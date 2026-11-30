@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x6C140CF048131153
-void CLEAR_VEHICLE_TASKS(Entity p0);
+void CLEAR_VEHICLE_TASKS(Vehicle p0);
 ```
 
 ## Parameters

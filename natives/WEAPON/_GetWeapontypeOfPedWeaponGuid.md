@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xDCE05283B904C370
-int _GET_WEAPONTYPE_OF_PED_WEAPON_GUID(Entity p0, Any* p1);
+int _GET_WEAPONTYPE_OF_PED_WEAPON_GUID(Ped p0, Any p1);
 ```
 
 ## Parameters

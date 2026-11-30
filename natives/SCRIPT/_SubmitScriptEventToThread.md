@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9B712EB409038D31
-void _SUBMIT_SCRIPT_EVENT_TO_THREAD(Any* p0, Any* p1, int p2);
+void _SUBMIT_SCRIPT_EVENT_TO_THREAD(Any p0, Any p1, int p2);
 ```
 
 ## Parameters

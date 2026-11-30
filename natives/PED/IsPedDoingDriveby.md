@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE4070D404D3F7933
-BOOL IS_PED_DOING_DRIVEBY(Entity p0);
+BOOL IS_PED_DOING_DRIVEBY(Ped p0);
 ```
 
 ## Parameters

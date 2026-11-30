@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x99A897B09FAD4B21
-unsigned int COLLECTABLE_GET_SUBCATEGORY(unsigned int p0);
+Hash COLLECTABLE_GET_SUBCATEGORY(Hash p0);
 ```
 
 ## Parameters

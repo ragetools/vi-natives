@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x3CED96829F482E23
-int _COUNT_TRAIN_CARRIAGES(Entity p0);
+int _COUNT_TRAIN_CARRIAGES(Vehicle p0);
 ```
 
 ## Parameters

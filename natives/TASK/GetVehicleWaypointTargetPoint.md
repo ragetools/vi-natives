@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7461A442BE949D53
-int GET_VEHICLE_WAYPOINT_TARGET_POINT(Entity p0);
+int GET_VEHICLE_WAYPOINT_TARGET_POINT(Vehicle p0);
 ```
 
 ## Parameters

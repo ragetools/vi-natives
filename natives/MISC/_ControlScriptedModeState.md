@@ -22,6 +22,6 @@ void _CONTROL_SCRIPTED_MODE_STATE(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_CONTROL_SCRIPTED_MODE_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int 0/1, BOOL) -> 1439d1460: entry of the double-buffered array DAT_149099de0 (0x130 each, index 14909a04c): stores active byte +0x10 and index +0x14, BOOL false resets via 1439d0860 and index -1; vehicle program 0x7CCF416188A4BC1F only; subsystem unknown, placeholder that sorts after FE05"
+ "estimate_evidence": "double-buffered entry DAT_149099de0[idx]*0x130: stores active byte +0x10 and mode +0x14, clears +0x20..+0x50 and +0x110; false resets via 1439d0860 and stores -1; UI script calls (1,1)/(1,0)"
 }
 ```

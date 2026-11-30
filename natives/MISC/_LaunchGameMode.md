@@ -1,16 +1,16 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _LAUNCH_GAME_MODE
 
 ```c
 // 0xEC53DB2D723600CC
-BOOL _LAUNCH_GAME_MODE(int p0);
+int _LAUNCH_GAME_MODE(Hash gameModeHash);
 ```
 
 ## Parameters
-* **p0**:
+* **gameModeHash**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ BOOL _LAUNCH_GAME_MODE(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_LAUNCH_GAME_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> status: thunk 142afe990 returns 8 unless hash == 0x1DE05EB0, then builds a key from the string \"Story000\" (0x1467896cc, 142afd3e0) and calls 142931d00 on singleton 14154c9a0; same mode manager DAT_14aae3b70 family as 0xDF21/0x505C/0x669E; gamemodes program calls it (result unused) with a GUID twin 0xA1ECCE88F4CC110F; verb guessed"
+ "evidence": "Returns 8 unless the hash is 0x1DE05EB0; then builds 'americas://%s/startContent?MODE=%s' with Story000 and passes it to 142931d00 on the game mode singleton. gamemodes.cs calls it where an SC inbox reward would otherwise be given. | adjudicated (A)"
 }
 ```

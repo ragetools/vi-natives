@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF2D80404A37AEBAB
-void TASK_INVESTIGATE(Entity p0, Vector3 p1, int p2, int p3);
+void TASK_INVESTIGATE(Ped p0, Vector3 p1, Any p2, int p3);
 ```
 
 ## Parameters

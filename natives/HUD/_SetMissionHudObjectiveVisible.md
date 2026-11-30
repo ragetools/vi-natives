@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_OBJECTIVE_VISIBLE(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_OBJECTIVE_VISIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): gated setter -> FUN_142396ad0 byte +0x19c, binding +0x128; script mirror f_D8; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x1a4; scripts mirror f_D8, set 1 after activating a player context, 0 on teardown; element guessed"
 }
 ```

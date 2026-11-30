@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xFE3B247C095DE5E5
-BOOL _COPY_OUTFIT_COLLECTION_TO_PERSCHAR_OUTFIT(int p0, int p1, unsigned int p2);
+BOOL _COPY_OUTFIT_COLLECTION_TO_PERSCHAR_OUTFIT(int p0, int p1, Hash p2);
 ```
 
 ## Parameters

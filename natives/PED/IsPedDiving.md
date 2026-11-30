@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x901064EEAAD847DB
-BOOL IS_PED_DIVING(Entity p0);
+BOOL IS_PED_DIVING(Ped p0);
 ```
 
 ## Parameters

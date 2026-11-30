@@ -20,6 +20,6 @@ int _ARE_ANIM_ITEM_ASSETS_STREAMED();
  "return_cells": 1,
  "estimate": "TASK::_ARE_ANIM_ITEM_ASSETS_STREAMED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 1: constant-1 stub (bytes MOV qword [ret],1; RET); B407AF85 skips 0x2D63's dictionary lookup unless it is 0; name guessed from that use"
+ "estimate_evidence": "stub: MOV qword [ret],1; RET (constant 1); script skips 0x2D63's dictionary lookup unless it is 0; name guessed from that use"
 }
 ```

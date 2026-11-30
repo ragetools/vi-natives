@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xBAFAA7F73ED6833B
-void SET_DISABLE_PRETEND_OCCUPANTS(Entity p0, BOOL p1);
+void SET_DISABLE_PRETEND_OCCUPANTS(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

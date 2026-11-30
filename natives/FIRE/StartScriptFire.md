@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFBAFC777947C9E81
-int START_SCRIPT_FIRE(Vector3 p0, float p1, BOOL p2, float p3, int p4);
+FireId START_SCRIPT_FIRE(Vector3 p0, float p1, const char* p2, float p3, int p4);
 ```
 
 ## Parameters

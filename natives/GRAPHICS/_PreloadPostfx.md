@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD4042B270C1FC6CD
-void _PRELOAD_POSTFX(unsigned int p0);
+void _PRELOAD_POSTFX(Hash p0);
 ```
 
 ## Parameters

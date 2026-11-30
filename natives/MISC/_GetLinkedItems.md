@@ -23,6 +23,6 @@ Entity _GET_LINKED_ITEMS(int p0);
  "return_cells": 2,
  "estimate": "MISC::_GET_LINKED_ITEMS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id) -> 2-cell span: FUN_142f74990 binary-searches table 0x1492dfb80 (+0xa8 list, 0x18-byte entries) and returns {data pointer, count, stride 0x10}; scripts read its length; 0x3B9F6C4A576A5640 is used beside it; noun a guess"
+ "estimate_evidence": "143ce1ec0: binary-searches table 0x1492dfb80 (+0xa8 list, 0x18-byte entries, shared with _GET_LOCATION_BLIP_COORDS) and returns a 2-cell span {data, count, stride 0x10}; scripts read its length. Noun a guess."
 }
 ```

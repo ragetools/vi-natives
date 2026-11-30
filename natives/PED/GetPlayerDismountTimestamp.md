@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x7F8ADB0301DBABC2
-BOOL GET_PLAYER_DISMOUNT_TIMESTAMP(int p0, int p1, Any* p2);
+BOOL GET_PLAYER_DISMOUNT_TIMESTAMP(int p0, int p1, Any p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x7407071E26401238
-void SET_PED_CAN_BE_DRAGGED_OUT(Entity p0, BOOL p1);
+void SET_PED_CAN_BE_DRAGGED_OUT(Ped p0, BOOL p1);
 ```
 
 ## Parameters

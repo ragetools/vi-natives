@@ -20,6 +20,6 @@ BOOL _IS_STORY_PARTNER_PENDING();
  "return_cells": 1,
  "estimate": "PLAYER::_IS_STORY_PARTNER_PENDING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: thunk FUN_145ebd2c0 returns player manager byte +0x13d, next to +0x13c (_IS_SWITCH_PARTNER_ACTIVE); one call, as a statement, in story000 cleanup when flag 4 is set; field meaning unknown"
+ "estimate_evidence": "Returns player manager byte +0x13d, next to +0x13c read by _IS_SWITCH_PARTNER_ACTIVE; one call in story000 cleanup when flag 4 is set, result unused; what the flag means is unknown."
 }
 ```

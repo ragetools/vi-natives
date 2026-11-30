@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x2B67D96048FE825B
-void _SET_OBJECT_KICKABLE(Entity p0, BOOL p1);
+void _SET_OBJECT_KICKABLE(Object p0, BOOL p1);
 ```
 
 ## Parameters

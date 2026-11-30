@@ -1,18 +1,18 @@
 ---
 ns: PED
 aliases: ["_SET_PED_ACTIVE_PLAYER_TYPE"]
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_PED_ABILITY_PROFILE
 
 ```c
 // 0x378F4D204D7A52F1
-void _SET_PED_ABILITY_PROFILE(Entity p0, unsigned int p1);
+void _SET_PED_ABILITY_PROFILE(Ped p0, Hash profile);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **profile**:
 
 ## Research
 ```json
@@ -21,8 +21,6 @@ void _SET_PED_ABILITY_PROFILE(Entity p0, unsigned int p1);
  "calls": 78,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_ABILITY_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,hash): FUN_1435fd6d0 looks the hash up in registry DAT_14a9e8908 (lock DAT_149e40620) and stores the record in component FUN_144f3aef0 +0xa50; literal hashes 0x26AE5C1C, 0xA03A4F63 unresolved; must sort just below SET_PED_ACCURACY; the profile kind is unknown"
+ "evidence": "(ped,hash): FUN_144be25f0 looks the hash up in registry 0x14a9e8908 under lock and applies the record to component FUN_144f3aef0 via FUN_143c8c480; scripts pass the same hash they give _ADD_ENTITY_TAG. Third-party name _SET_PED_ACTIVE_PLAYER_TYPE sorts after SET_PED_ACCURACY. | blind second reading: _SET_PED_ABILITY_PROFILE"
 }
 ```

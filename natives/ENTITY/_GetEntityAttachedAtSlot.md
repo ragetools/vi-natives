@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x198C46E39DEC3567
-Entity _GET_ENTITY_ATTACHED_AT_SLOT(Entity p0, unsigned int p1);
+Entity _GET_ENTITY_ATTACHED_AT_SLOT(Entity p0, Hash p1);
 ```
 
 ## Parameters

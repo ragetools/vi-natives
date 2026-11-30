@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2471D05F0626080D
-int GET_PED_COMBAT_RANGE(Entity p0);
+int GET_PED_COMBAT_RANGE(Ped p0);
 ```
 
 ## Parameters

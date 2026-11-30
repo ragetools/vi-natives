@@ -7,7 +7,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xD694CD2B5ED980B4
-int IS_PED_DUCKING(Entity p0);
+int IS_PED_DUCKING(Ped p0);
 ```
 
 ## Parameters

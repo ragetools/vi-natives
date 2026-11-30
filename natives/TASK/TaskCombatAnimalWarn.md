@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8499F169069F0C2A
-void TASK_COMBAT_ANIMAL_WARN(Entity p0, Entity p1, int p2);
+void TASK_COMBAT_ANIMAL_WARN(Ped p0, Ped p1, int p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7174F351F9D2EB0E
-void RESET_WANTED_LEVEL_DIFFICULTY(Entity p0);
+void RESET_WANTED_LEVEL_DIFFICULTY(Ped p0);
 ```
 
 ## Parameters

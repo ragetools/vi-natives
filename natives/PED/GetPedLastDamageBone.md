@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x42615B6328A69F09
-BOOL GET_PED_LAST_DAMAGE_BONE(Entity p0, Any* p1);
+BOOL GET_PED_LAST_DAMAGE_BONE(Ped p0, int* p1);
 ```
 
 ## Parameters

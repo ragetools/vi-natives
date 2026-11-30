@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x67B53D6E12269B48
-BOOL _BLIP_SET_STYLE(int p0, unsigned int p1);
+BOOL _BLIP_SET_STYLE(Blip p0, Hash p1);
 ```
 
 ## Parameters

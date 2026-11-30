@@ -1,18 +1,18 @@
 ---
 ns: PED
 aliases: ["SET_PED_BOUNDS_ORIENTATION"]
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_PED_BLEEDOUT_TIME
 
 ```c
 // 0xF7BC525D02CEA2CF
-void _SET_PED_BLEEDOUT_TIME(Entity p0, float p1);
+void _SET_PED_BLEEDOUT_TIME(Ped p0, float time);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **time**:
 
 ## Research
 ```json
@@ -21,9 +21,7 @@ void _SET_PED_BLEEDOUT_TIME(Entity p0, float p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_BLEEDOUT_TIME",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,float): FUN_144be1fe0 -> ped component slot 3 (FUN_144e371c0) +0x24 = value, resetting +0x2c to 0 when it goes from <=0 to >0 (an elapsed timer restarted); values 5, 90, 120, 100000 set beside SET_ENTITY_INVINCIBLE/LOAD_COLLISION/LOD_DIST on story peds; bracket after _SET_PED_BLACKBOARD_TIMER (A65D) and before _SET_PED_BRAWLING_STYLE forces SET_PED_BL..SET_PED_BR; bleed-out is",
+ "evidence": "(ped,float): FUN_144be1fe0 stores the value at +0x24 of ped component slot 3 (FUN_144e371c0), zeroing the elapsed timer +0x2c when it goes from <=0 to >0; scripts pass 5, 90, 120, 1000. Shares callees with SET_PED_CAN_BE_INCAPACITATED. | blind second reading: _SET_PED_BLEEDOUT_TIME",
  "scripthook_vi_guess": "SET_PED_BOUNDS_ORIENTATION",
  "scripthook_vi_confidence": "inferred-medium"
 }

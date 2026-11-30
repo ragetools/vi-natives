@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xA690DB2A8556E584
-BOOL _UNLOCK_IS_VALID(unsigned int p0, int p1);
+BOOL _UNLOCK_IS_VALID(Hash p0, int p1);
 ```
 
 ## Parameters

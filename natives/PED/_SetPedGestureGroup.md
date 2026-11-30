@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x62B93B18D3732493
-void _SET_PED_GESTURE_GROUP(Entity p0, Any p1, BOOL p2, BOOL p3);
+void _SET_PED_GESTURE_GROUP(Ped p0, Any p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ void _SET_PED_GESTURE_GROUP(Entity p0, Any p1, BOOL p2, BOOL p3);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_GESTURE_GROUP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, 64-bit hash, bool, bool) -> FUN_1444edab0: ped component FUN_141655380 takes the hash and two bools; scripts call it after SET_PED_CAN_PLAY_GESTURE_ANIMS with 0x96B480C15DDE0CA1; noun a guess"
+ "estimate_evidence": "FUN_1444edab0: ped component FUN_141655380 takes a 64-bit hash and two bools; scripts call it right after SET_PED_CAN_PLAY_GESTURE_ANIMS with (ped, hash, 1, 0)"
 }
 ```

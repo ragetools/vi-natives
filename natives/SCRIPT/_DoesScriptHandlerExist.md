@@ -23,6 +23,6 @@ BOOL _DOES_SCRIPT_HANDLER_EXIST(int p0);
  "return_cells": 1,
  "estimate": "SCRIPT::_DOES_SCRIPT_HANDLER_EXIST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (handle) -> bool: thunk_FUN_140ea6c30 scans the 0x18-byte table DAT_147bc4e38 (count DAT_147bc4e34) for entry +0 == handle and returns entry +8 > 0; the same table 0xCF43 / 0xD833 / 0x8EF2 search by id (entry +4); shared guards removal of its own record with it; noun invented"
+ "estimate_evidence": "(id) -> bool: scans the 0x18-byte table 0x147BC4E38 (count 0x147BC4E34) for entry +0 == id and returns ref count +8 > 0; shared.cs calls _FIND_SCRIPT_HANDLER only when it is false; 0x43DE decrements the same count"
 }
 ```

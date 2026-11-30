@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x8654F3B7B14C8554
-BOOL _ITEMDATABASE_GET_ITEM_PRICE_MODIFIERS(unsigned int p0, Any p1, int p2);
+BOOL _ITEMDATABASE_GET_ITEM_PRICE_MODIFIERS(Hash p0, Any* p1, int p2);
 ```
 
 ## Parameters

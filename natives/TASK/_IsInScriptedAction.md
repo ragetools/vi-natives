@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x28F0B909D4C23165
-BOOL _IS_IN_SCRIPTED_ACTION(Entity p0);
+BOOL _IS_IN_SCRIPTED_ACTION(Ped p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _IS_IN_SCRIPTED_ACTION(Entity p0);
  "return_cells": 1,
  "estimate": "TASK::_IS_IN_SCRIPTED_ACTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f4670(ped): ped intelligence FUN_144da10f0 +0x350 list holds task 0x1CB or 0x1CC; called on the player and story peds before 0x73B0 clears; tasks unidentified; must sort in (IS_BLIP_ATTACHED_TO_ANY_ENTITY, IS_MOVE_BLEND_RATIO_RUNNING)"
+ "estimate_evidence": "FUN_1444f4670: ped intelligence +0x350 task list holds type 0x1CB or 0x1CC; called on the player in discoverables/clubscuffle to skip or abort while busy; tasks unidentified"
 }
 ```

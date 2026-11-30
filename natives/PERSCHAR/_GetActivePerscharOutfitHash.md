@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x191BF9A5317725A0
-int _GET_ACTIVE_PERSCHAR_OUTFIT_HASH(unsigned int p0, BOOL p1);
+int _GET_ACTIVE_PERSCHAR_OUTFIT_HASH(Hash p0, BOOL p1);
 ```
 
 ## Parameters

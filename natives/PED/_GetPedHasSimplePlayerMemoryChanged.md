@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x90E268493C66A2C6
-BOOL _GET_PED_HAS_SIMPLE_PLAYER_MEMORY_CHANGED(Entity p0, int p1, int p2);
+BOOL _GET_PED_HAS_SIMPLE_PLAYER_MEMORY_CHANGED(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x52E66EA0A3C3AA15
-void _REQUEST_PED_EMOTIONAL_PRESET(Entity p0, int p1);
+void _REQUEST_PED_EMOTIONAL_PRESET(Ped p0, int p1);
 ```
 
 ## Parameters

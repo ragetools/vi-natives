@@ -23,6 +23,6 @@ BOOL _IS_WEAPON_A_TOOL(int p0);
  "return_cells": 1,
  "estimate": "WEAPON::_IS_WEAPON_A_TOOL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (weaponHash)->bool: tag bit 0xdf of item+0x74; nearly always tested with _IS_WEAPON_BINOCULARS, 0x23E4 and unarmed 0x5595784F as 'holding no real weapon' sets; bracket (A_SHORTARM,BINOCULARS) leaves A_[T-Z]/B[A-H]"
+ "estimate_evidence": "Weapon item tag word +0x8c sign bit; scripts list it with binoculars, camera, fishing rod as non-weapon held items and as its own category beside IS_WEAPON_A_GUN and IS_WEAPON_MELEE_WEAPON."
 }
 ```

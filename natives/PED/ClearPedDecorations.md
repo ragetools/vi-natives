@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x2B125D88CA7D6825
-void CLEAR_PED_DECORATIONS(Entity p0);
+void CLEAR_PED_DECORATIONS(Ped p0);
 ```
 
 ## Parameters

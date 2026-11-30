@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3B398BDA3DAECA3B
-unsigned int _GET_DESCRIPTOR_ID_FOR_KIND_1(int p0);
+Any _GET_DESCRIPTOR_ID_FOR_KIND_1(int p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ unsigned int _GET_DESCRIPTOR_ID_FOR_KIND_1(int p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_DESCRIPTOR_ID_FOR_KIND_1",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int) -> same int: identity like 0x54FB, used for kind 1 records of the same type_4496A7C62D6FA05A struct"
+ "estimate_evidence": "Stub: the handler returns its argument unchanged, like 0x54FB; shared.cs uses it for kind 1 records of the same struct (f_10 = X(f_C)). Name rests only on the pairing."
 }
 ```

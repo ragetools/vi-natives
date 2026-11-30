@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEE3128C6E8B2F554
-void ACTIVATE_INTERIOR_ENTITY_SET(int p0, int p1, int p2, BOOL p3);
+void ACTIVATE_INTERIOR_ENTITY_SET(Interior p0, int p1, int p2, BOOL p3);
 ```
 
 ## Parameters

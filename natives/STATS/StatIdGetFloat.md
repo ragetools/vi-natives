@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x63953AB228519363
-BOOL STAT_ID_GET_FLOAT(Any* p0, Any* p1);
+BOOL STAT_ID_GET_FLOAT(Any* p0, Vector3* p1);
 ```
 
 ## Parameters

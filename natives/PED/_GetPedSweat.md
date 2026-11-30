@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x3EBFABE9D5A7677E
-float _GET_PED_SWEAT(Entity p0);
+float _GET_PED_SWEAT(Ped p0);
 ```
 
 ## Parameters

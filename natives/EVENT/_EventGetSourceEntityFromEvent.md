@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x315A427E7DD5FFE4
-Entity _EVENT_GET_SOURCE_ENTITY_FROM_EVENT(Entity p0, unsigned int p1, int p2, int p3);
+Entity _EVENT_GET_SOURCE_ENTITY_FROM_EVENT(Ped p0, Hash p1, int p2, int p3);
 ```
 
 ## Parameters

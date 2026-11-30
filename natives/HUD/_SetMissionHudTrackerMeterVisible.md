@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_TRACKER_METER_VISIBLE(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_TRACKER_METER_VISIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): gated setter -> FUN_1423963c0 byte +0x18b, binding +0x48; scripts pass (level > 0) where the 0..3 level goes to 0x2BD6, and set it 1 when 0x606094A750936A9A() is 0; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x193; scripts pass (level > 0) where the 0..3 level goes to 0x2BD6, cleared on HUD reset"
 }
 ```

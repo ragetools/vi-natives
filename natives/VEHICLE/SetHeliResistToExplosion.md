@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xC29302BCC12E9057
-void SET_HELI_RESIST_TO_EXPLOSION(Entity p0, BOOL p1);
+void SET_HELI_RESIST_TO_EXPLOSION(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

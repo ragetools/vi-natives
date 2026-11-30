@@ -20,6 +20,6 @@ Any _GET_ALL_SCRIPT_AREA_INSTANCES();
  "return_cells": 1,
  "estimate": "MISC::_GET_ALL_SCRIPT_AREA_INSTANCES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 0 args -> array (140e5ebf0); script compares element f_8 position (0x6E175F50) with an entity to find its record, near D502 users; content unresolved"
+ "estimate_evidence": "No args; walks the pool at 1498f81f0 (0x50-byte entries), filters each with a predicate and returns a new script array of type 0x269040BC. shared.cs scans the array to match a record near D502 (script area) users."
 }
 ```

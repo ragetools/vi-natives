@@ -20,6 +20,6 @@ int _GET_EXTENDED_SWITCH_STAGE();
  "return_cells": 1,
  "estimate": "STREAMING::_GET_EXTENDED_SWITCH_STAGE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> int at 1476d4d64 = switch type-4 manager (1476d4c00) +0x164, the manager CED1 and 9BBE read; gamemodes waits for > 2 before moving the partner character's perschar; meaning of the stages unknown"
+ "estimate_evidence": "() -> int at 1476d4d64 = switch type-4 manager (1476d4c00) +0x164, the manager CED1 reads; gamemodes waits for > 2 before moving the partner character's perschar"
 }
 ```

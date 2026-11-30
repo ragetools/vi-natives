@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x210599E39B0BDC4B
-BOOL _EVENT_CHECK_PED_TRACKED_EVENT_FROM_PED(Entity p0, Entity p1, int p2, BOOL p3);
+BOOL _EVENT_CHECK_PED_TRACKED_EVENT_FROM_PED(Ped p0, Ped p1, Any p2, BOOL p3);
 ```
 
 ## Parameters

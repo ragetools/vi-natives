@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _RESET_WEATHER_OVERRIDES
 
@@ -16,8 +16,6 @@ void _RESET_WEATHER_OVERRIDES();
  "calls": 5,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "MISC::_RESET_WEATHER_OVERRIDES",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> void: the handler is an empty stub; every call site is weather cleanup beside CLEAR_OVERRIDE_WEATHER, CLEAR_WEATHER_TYPE_PERSIST and _SET_WEATHER_TYPE_FROZEN(0); GTA V's RESET_WANTED_RESPONSE_NUM_PEDS_TO_SPAWN() also fits the bracket and the empty signature but not the call sites"
+ "evidence": "stub: the handler takes the script lock and does nothing; every call site is weather cleanup beside CLEAR_OVERRIDE_WEATHER, CLEAR_WEATHER_TYPE_PERSIST and _SET_WEATHER_TYPE_FROZEN(0) | blind second reading: _RESET_WEATHER_OVERRIDES"
 }
 ```

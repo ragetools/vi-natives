@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5CC4EC3F5529E8F5
-int GET_INTERIOR_AT_COORDS_WITH_TYPE(Vector3 p0, Any p1);
+Interior GET_INTERIOR_AT_COORDS_WITH_TYPE(Vector3 p0, const char* p1);
 ```
 
 ## Parameters

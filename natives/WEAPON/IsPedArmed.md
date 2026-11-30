@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF5C1568E3496F097
-BOOL IS_PED_ARMED(Entity p0, int p1);
+BOOL IS_PED_ARMED(Ped p0, int p1);
 ```
 
 ## Parameters

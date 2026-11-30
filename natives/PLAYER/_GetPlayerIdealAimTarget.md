@@ -25,6 +25,6 @@ BOOL _GET_PLAYER_IDEAL_AIM_TARGET(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "PLAYER::_GET_PLAYER_IDEAL_AIM_TARGET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, &entity) -> bool: local player ped component +0x10B0 weapon object +0xF80 of type 2..4 -> FUN_1402a6520(weapon, out, 2) = FUN_14512aea0 weapon target entity (fallback FUN_140445690), true; old guess _GET_PLAYER_FREE_AIM_CLOSEST_ENTITY breaks order, so this must sort after 0x0CDE's name and below GET_PLAYER_INDEX"
+ "estimate_evidence": "local player weapon object +0xF80 of type 2..4 -> FUN_1402a6520(weapon,out,2) writes the weapon's target entity (FUN_14512aea0); scripts compare it to a tagged ped while aiming, next to GET_ENTITY_PLAYER_IS_FREE_AIMING_AT"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xD0DD7829E638A982
-BOOL _ADD_NAVMESH_BLOCKING_VOLUME(int p0, int p1);
+BOOL _ADD_NAVMESH_BLOCKING_VOLUME(Volume p0, int p1);
 ```
 
 ## Parameters

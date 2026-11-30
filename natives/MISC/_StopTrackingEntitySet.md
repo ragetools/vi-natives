@@ -21,6 +21,6 @@ void _STOP_TRACKING_ENTITY_SET(int p0);
  "return_cells": 0,
  "estimate": "MISC::_STOP_TRACKING_ENTITY_SET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id): 143909280 finds the DAT_149dc5d20 object whose +0xbd0c8 equals id, calls its virtual destructor and removes it; pair of 0x55BA; it sorts after STOP_SCRIPT_TIMER while 0x55BA sorts before START_SCRIPT_TIMER, so the two cannot share one noun"
+ "estimate_evidence": "Finds the object in list 0x149DC5D20 whose id (+0xBD0C8) matches, calls its virtual destructor and removes it from the list; scripts call it with the id 0x55BA returned, after 0x1447D878(id,0). Must sort after STOP_SCRIPT_TIMER."
 }
 ```

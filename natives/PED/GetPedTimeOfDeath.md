@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCEE51675E1677E84
-unsigned int GET_PED_TIME_OF_DEATH(Entity p0);
+Hash GET_PED_TIME_OF_DEATH(Ped p0);
 ```
 
 ## Parameters

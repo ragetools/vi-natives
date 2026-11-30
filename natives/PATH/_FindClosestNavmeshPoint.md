@@ -25,6 +25,6 @@ Vector3 _FIND_CLOSEST_NAVMESH_POINT(Vector3 p0, float p1, int p2);
  "return_cells": 2,
  "estimate": "PATH::_FIND_CLOSEST_NAVMESH_POINT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (pos, radius, flags) -> vec3: FUN_144bec9d0 builds a query (flags bit0/bit1 toggle bits of 0x1240380), FUN_14150d210 on DAT_14ab7f678 (122 refs, assumed path server), FUN_14522b9d0(.., pos, out, 0.1, 1.0); scripts pass ped coords plus an offset and use the point; sorts after FIND_ALL_ATTACHED_CARRIABLE_ENTITIES"
+ "estimate_evidence": "query on path server DAT_14ab7f678 (FUN_14150d210 sphere search radius, flags bits toggle 0x1240380), FUN_14522b9d0 returns a point; scripts pass ped coords, 15/80, flags 0/3 and compare with zero vector"
 }
 ```

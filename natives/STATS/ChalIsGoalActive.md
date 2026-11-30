@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x68691478FB253C6D
-BOOL CHAL_IS_GOAL_ACTIVE(unsigned int p0, unsigned int p1);
+BOOL CHAL_IS_GOAL_ACTIVE(Hash p0, Hash p1);
 ```
 
 ## Parameters

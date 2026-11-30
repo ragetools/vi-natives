@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x116EA2F58A73CB9F
-void SET_VEHICLE_DIRT_LEVEL(Entity p0, float p1);
+void SET_VEHICLE_DIRT_LEVEL(Vehicle p0, float p1);
 ```
 
 ## Parameters

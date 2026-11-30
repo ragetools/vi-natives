@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x62C7BE19AF06BFDA
-BOOL IS_CONTROL_JUST_RELEASED(int p0, unsigned int p1);
+BOOL IS_CONTROL_JUST_RELEASED(int p0, Hash p1);
 ```
 
 ## Parameters

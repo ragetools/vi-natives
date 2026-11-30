@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xEAD93914F4F2AE6F
-BOOL _TRY_GET_OBJECT_GUID(Entity p0, Any* p1);
+BOOL _TRY_GET_OBJECT_GUID(Object p0, Any p1);
 ```
 
 ## Parameters

@@ -22,6 +22,6 @@ void _SET_INSTANCE_ENABLED(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_INSTANCE_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (instance handle, bool) -> 1415a47d0: pool DAT_14a922ec8 (index<<8 | generation) record byte +0x50 = bool, the flag _DO_ANY_INVENTORY_ITEMS_HAVE_FLAG walks; gamemodes calls (h, 0) right after 0xDC18(h, 1); noun INSTANCE follows _GET_INSTANCE_ITEM_IS_LOADED"
+ "estimate_evidence": "(handle, bool) -> 1415a47d0: pool DAT_14a922ec8 record byte +0x50 = bool when changed; gamemodes calls it with the record handle f_50 then sets flags on f_40"
 }
 ```

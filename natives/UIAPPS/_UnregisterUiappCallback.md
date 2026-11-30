@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEA985A67AAF84F7A
-void _UNREGISTER_UIAPP_CALLBACK(unsigned int p0, Any p1);
+void _UNREGISTER_UIAPP_CALLBACK(Hash p0, Any p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _UNREGISTER_UIAPP_CALLBACK(unsigned int p0, Any p1);
  "return_cells": 0,
  "estimate": "UIAPPS::_UNREGISTER_UIAPP_CALLBACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (appHash, delegate unused): FUN_14591e9b0 -> FUN_141c334b0 erases the hash's entry from registry DAT_149e249a8 (the one 0x6798 fills); second argument unused by the handler; called on teardown with photomode 0xE1B6886F, 0x6BAD79F2 (48 calls), 0x26B62001"
+ "estimate_evidence": "FUN_14591e9b0 erases the app hash's entry from the UI-app callback registry 0x149e249a8 (filled by 0x6798EC4CB000A1CB with (hash, delegate)); delegate argument unused; called on cleanup with Hash(credits)/Hash(photomode) and the stored delegate."
 }
 ```

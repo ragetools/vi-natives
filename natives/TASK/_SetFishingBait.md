@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9C1989D664F3805F
-BOOL _SET_FISHING_BAIT(Entity p0, int p1, BOOL p2);
+BOOL _SET_FISHING_BAIT(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

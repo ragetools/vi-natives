@@ -20,6 +20,6 @@ BOOL _IS_CORE_STATE_ACTIVE();
  "return_cells": 1,
  "estimate": "PLAYER::_IS_CORE_STATE_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: FUN_142065360 = FUN_144eec1e0(*DAT_14a02d000) = that manager first dword == 2; the manager also holds the script light records; meaning unknown"
+ "estimate_evidence": "FUN_142065360 returns *DAT_14a02d000 == 2: first dword of a global manager (it also holds script light records) equals state 2; one gamemodes call site gates a method on it; meaning of the state unknown"
 }
 ```

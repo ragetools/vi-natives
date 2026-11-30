@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x089D534D7DCD0C82
-void SET_STREAMED_TXD_AS_NO_LONGER_NEEDED(unsigned int p0);
+void SET_STREAMED_TXD_AS_NO_LONGER_NEEDED(Hash p0);
 ```
 
 ## Parameters

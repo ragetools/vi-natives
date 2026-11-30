@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA69C82E0D84FBFA0
-void SET_PED_SWEAT(Entity p0, float p1);
+void SET_PED_SWEAT(Ped p0, float p1);
 ```
 
 ## Parameters

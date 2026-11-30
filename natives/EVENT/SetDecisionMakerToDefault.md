@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7C7049199463A3C7
-void SET_DECISION_MAKER_TO_DEFAULT(Entity p0);
+void SET_DECISION_MAKER_TO_DEFAULT(Ped p0);
 ```
 
 ## Parameters

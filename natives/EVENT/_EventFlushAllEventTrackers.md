@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x391E1C575270DBDB
-void _EVENT_FLUSH_ALL_EVENT_TRACKERS(Entity p0);
+void _EVENT_FLUSH_ALL_EVENT_TRACKERS(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6D246732B6ED201B
-BOOL GET_PED_BLACKBOARD_SCRIPT_BOOL(Entity p0, int p1);
+BOOL GET_PED_BLACKBOARD_SCRIPT_BOOL(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -23,6 +23,6 @@ BOOL _IS_ENTITY_TIED_DOWN(Entity p0);
  "return_cells": 1,
  "estimate": "ENTITY::_IS_ENTITY_TIED_DOWN",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> 144de6230(ecs) gives the entity it is attached to, whose component 140548400 is asked 1440d3300(comp, entity) != 0 (holds this entity); 18 of 24 calls in saharadelivery with IS_ENTITY_ATTACHED_TO_ENTITY; bracket IS_ENTITY_STATIC..IS_ENTITY_TOUCHING_ENTITY"
+ "estimate_evidence": "(entity) -> 144de6230 gives the entity it is attached to; that parent's component (140548400) holds a 0x90-stride list searched for this entity. 18 of 24 calls in saharadelivery on cargo; keysbosscleanup deletes the object when true. Noun a guess."
 }
 ```

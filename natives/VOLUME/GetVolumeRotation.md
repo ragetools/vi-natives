@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEB76EEDDE798A436
-Vector3 GET_VOLUME_ROTATION(int p0);
+Vector3 GET_VOLUME_ROTATION(Volume p0);
 ```
 
 ## Parameters

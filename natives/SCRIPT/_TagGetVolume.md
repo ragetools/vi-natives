@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x56681708268EE031
-int _TAG_GET_VOLUME(unsigned int p0);
+int _TAG_GET_VOLUME(Hash p0);
 ```
 
 ## Parameters

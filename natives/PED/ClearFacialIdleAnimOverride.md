@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE114E7D08D9DA933
-void CLEAR_FACIAL_IDLE_ANIM_OVERRIDE(Entity p0);
+void CLEAR_FACIAL_IDLE_ANIM_OVERRIDE(Ped p0);
 ```
 
 ## Parameters

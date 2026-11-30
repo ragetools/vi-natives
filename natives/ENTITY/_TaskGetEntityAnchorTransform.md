@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC4D79D4D2E1E1788
-BOOL _TASK_GET_ENTITY_ANCHOR_TRANSFORM(Entity p0, int p1, Any* p2);
+BOOL _TASK_GET_ENTITY_ANCHOR_TRANSFORM(Entity p0, int p1, Any p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _TASK_GET_ENTITY_ANCHOR_TRANSFORM(Entity p0, int p1, Any* p2);
  "return_cells": 1,
  "estimate": "ENTITY::_TASK_GET_ENTITY_ANCHOR_TRANSFORM",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity 2 cells, index (0 = archetype default via 142dffcc0), out struct) -> bool; 142dffc60 finds an entity-attached object by hash, 1417ac6d0 writes vf78 position to out+8, vf70 +0x30 rotation 16 bytes to out+0x18, vf110 int to out+0x28; called on TAG props (0x3E87DBFD88373C07) and peds; the object kind is unknown, word chosen only to sort before TERMINATE_THREAD"
+ "estimate_evidence": "(entity, index (0 = archetype default via 142dffcc0), out struct) -> bool; 142dffc60 finds an attached object by hash, 1417ac6d0 writes vf78 position to out+8, rotation and vf110 int; same writer as the robbery fixture getter 969E; called on tag props and peds"
 }
 ```

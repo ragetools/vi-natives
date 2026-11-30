@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBCFAC802777927C5
-void SET_PED_OFF_TRANSPORT_SEAT(Entity p0, int p1);
+void SET_PED_OFF_TRANSPORT_SEAT(Ped p0, int p1);
 ```
 
 ## Parameters

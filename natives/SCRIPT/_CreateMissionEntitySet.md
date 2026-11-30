@@ -20,6 +20,6 @@ Any _CREATE_MISSION_ENTITY_SET();
  "return_cells": 1,
  "estimate": "SCRIPT::_CREATE_MISSION_ENTITY_SET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> script object of native class 0xD896F48C41E9348F (143212d10, factory pattern); scripts test Method_4(obj)==0 and call Method_1/2/3; noun is a guess"
+ "estimate_evidence": "Zero-arg factory: 143212d00 instantiates native script class 0xD896F48C41E9348F; two heist scripts create it lazily (if field == 0) after scope activation and call Method_1/2/3/4 on it. Noun is a guess."
 }
 ```

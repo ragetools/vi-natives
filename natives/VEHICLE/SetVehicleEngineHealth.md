@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x74B9AB107423A466
-void SET_VEHICLE_ENGINE_HEALTH(Entity p0, float p1);
+void SET_VEHICLE_ENGINE_HEALTH(Vehicle p0, float p1);
 ```
 
 ## Parameters

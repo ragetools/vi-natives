@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x42128CC45D5AE796
-BOOL _IS_TEXTURE_IN_DICT(Any p0, unsigned int p1);
+BOOL _IS_TEXTURE_IN_DICT(Any* p0, Hash p1);
 ```
 
 ## Parameters

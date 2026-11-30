@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE4A90FBE5F830E4D
-BOOL SET_VOLUME_ROTATION(int p0, Vector3 p1);
+BOOL SET_VOLUME_ROTATION(Volume p0, Vector3 p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x28C06A9D385C0DAE
-Any _FILL_OUTFIT_COLLECTION_ASYNC(int p0, Any* p1, Any* p2, Any* p3, BOOL p4, Any p5, int p6);
+Any _FILL_OUTFIT_COLLECTION_ASYNC(int p0, Any p1, Any p2, Any p3, BOOL p4, Any p5, int p6);
 ```
 
 ## Parameters
@@ -29,6 +29,6 @@ Any _FILL_OUTFIT_COLLECTION_ASYNC(int p0, Any* p1, Any* p2, Any* p3, BOOL p4, An
  "return_cells": 1,
  "estimate": "MISC::_FILL_OUTFIT_COLLECTION_ASYNC",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int destCollection, sourceCollections[] e.g. {_GET_HANDLE_OF_PERSCHAR_OUTFIT}, two filter arrays type_DBE8A30D, bool, i64, sourceLine 38325) -> Task handle (polled with Task.get_IsCompleted); dest is a fresh _REQUEST_OUTFIT_COLLECTION; same task plumbing as 0x38DF; FILL sorts before FIRE_SINGLE_BULLET_BETWEEN_COORDS* (the SHOOT_SINGLE_BULLET_* names at 0x3e842a0..0x3e844a0 only so"
+ "estimate_evidence": "(collection handle, array of item hashes, two arrays of type_DBE8A30D filters, bool, token, task type) -> awaited Task; same core as A490 with one more filter array; scripts then _ADD_INVENTORY_ITEM_TO_PED with the collection."
 }
 ```

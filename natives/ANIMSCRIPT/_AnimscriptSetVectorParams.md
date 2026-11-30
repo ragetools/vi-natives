@@ -22,6 +22,6 @@ void _ANIMSCRIPT_SET_VECTOR_PARAMS(Any* p0, Entity p1);
  "return_cells": 0,
  "estimate": "ANIMSCRIPT::_ANIMSCRIPT_SET_VECTOR_PARAMS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: no lock; (animscript context, span ptr, count): FUN_144e58610 walks 0x20-byte entries (vector, index byte +0x10, flag byte +0x11) and calls FUN_144e58690(bank, idx, &vec, flag); only animscript program 0xED6778B1CA538829 calls it, paired with 0xC42E (floats)"
+ "estimate_evidence": "Last of the unsorted animscript block. Takes the animscript context and a (ptr,count) span; 144e58610 walks 0x20-byte entries (16-byte vector, index byte +0x10, flag byte +0x11) and writes each to the current anim bank via 144e58690. Vector type of the value is inferred."
 }
 ```

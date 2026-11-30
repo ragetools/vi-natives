@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x21FFB32BF647C197
-Entity _GET_CARRIER_AS_PED(Entity p0);
+Ped _GET_CARRIER_AS_PED(Entity p0);
 ```
 
 ## Parameters

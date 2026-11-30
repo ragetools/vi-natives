@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_PED_ROLE
 
 ```c
 // 0xD2089D29DD0ED348
-unsigned int _GET_PED_ROLE(Entity p0);
+Hash _GET_PED_ROLE(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ unsigned int _GET_PED_ROLE(Entity p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_GET_PED_ROLE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped -> component slot 0x3b (FUN_144ef6110, the one holding the relationship group hash at +0x128) field +0x168 u32, default from a sorted global table (FUN_141c0d950); scripts pass it straight to 0x5342057DE5A227FD(ped, value) in a decorator state machine; noun is the earlier estimate"
+ "evidence": "Returns u32 +0x168 of the ped component shared with NUM_CRIMES_SUPPRESSED/_IS_FRIENDLY_WITH_PED, else a default from a sorted global table; scripts pass it straight to 0x5342057DE5A227FD(ped, value) to advance a decorator state. Noun a guess. | third blind reading agrees: _GET_PED_ROLE_HASH"
 }
 ```

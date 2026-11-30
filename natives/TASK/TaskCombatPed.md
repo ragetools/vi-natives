@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF8453B7B0E991B7B
-void TASK_COMBAT_PED(Entity p0, Entity p1, unsigned int p2, int p3, int p4, int p5);
+void TASK_COMBAT_PED(Ped p0, Ped p1, Hash p2, int p3, int p4, int p5);
 ```
 
 ## Parameters

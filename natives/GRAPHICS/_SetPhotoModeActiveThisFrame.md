@@ -18,6 +18,6 @@ void _SET_PHOTO_MODE_ACTIVE_THIS_FRAME();
  "return_cells": 0,
  "estimate": "GRAPHICS::_SET_PHOTO_MODE_ACTIVE_THIS_FRAME",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): thunk_FUN_1428c0430 copies frame counter DAT_14abbef40 into DAT_14692cf48, the THIS_FRAME pattern; visitcow and gamemodes call it with QUEUE_OPERATION_TO_CREATE_SORTED_LIST_OF_PHOTOS and BEGIN_TAKE_HIGH_QUALITY_PHOTO; which system reads the flag is not checked"
+ "estimate_evidence": "copies the frame counter into a global (THIS_FRAME pattern); visitcow calls it right before FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO/BEGIN_TAKE_HIGH_QUALITY_PHOTO, gamemodes in its photo flow"
 }
 ```

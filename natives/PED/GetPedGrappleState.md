@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x68E5597FDCEE0EA2
-int GET_PED_GRAPPLE_STATE(Entity p0);
+int GET_PED_GRAPPLE_STATE(Ped p0);
 ```
 
 ## Parameters

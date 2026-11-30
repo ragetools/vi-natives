@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x54C380911DBA2857
-void _SET_AUTHORIZED_VEHICLE_ACCESS_FLAGS(Entity p0, int p1);
+void _SET_AUTHORIZED_VEHICLE_ACCESS_FLAGS(Vehicle p0, int p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_AUTHORIZED_VEHICLE_ACCESS_FLAGS(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_AUTHORIZED_VEHICLE_ACCESS_FLAGS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, int) component 0x3000A byte +0x3C00 = flags 1/4/16; the per-entity list after it is filled by 0xCCCFF473; sorts SET_ANIMAL_MOOD..SET_BIKE_ON_STAND; no list name fits"
+ "estimate_evidence": "(vehicle, int) component 0x3000A byte +0x3C00 = flags (scripts pass 1, 4, 16 in a row); the per-entity list beside it is filled by 0xCCCFF473(vehicle, ped, 8); flag-override helpers shared with _ACTIVATE_VEHICLE_FLAG_OVERRIDE"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD21824F5CAB09D98
-BOOL IS_MODEL_A_VEHICLE(unsigned int p0);
+BOOL IS_MODEL_A_VEHICLE(Hash p0);
 ```
 
 ## Parameters

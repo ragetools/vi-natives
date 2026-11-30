@@ -23,6 +23,6 @@ BOOL _CAN_ADD_OWNED_ENTITY(Entity p0);
  "return_cells": 1,
  "estimate": "ENTITY::_CAN_ADD_OWNED_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> bool: entity id (1429e11e0) looked up in the sorted 12-byte table DAT_147bc4f40 (count word 147bc4f48, cap 0x80) by 1429e78c0: true when the table has room or already holds it; callers then call 0xF9190E61D22BD052 (wave-3 _ADD_OWNED_ENTITY) on success; noun from that low neighbour; sorts before _CAN_PED_CARRY_ANOTHER_ENTITY"
+ "estimate_evidence": "(entity) -> bool: true when the sorted 12-byte table at 0x147bc4f40 has fewer than 128 entries or already holds the entity's id. Scripts check it on physical objects before calling 0xF9190E61D22BD052(entity, 1, 1)."
 }
 ```

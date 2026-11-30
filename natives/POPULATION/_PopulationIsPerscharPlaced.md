@@ -20,6 +20,6 @@ BOOL _POPULATION_IS_PERSCHAR_PLACED();
  "return_cells": 1,
  "estimate": "POPULATION::_POPULATION_IS_PERSCHAR_PLACED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: thunk 142866700: manager DAT_14a4b9c50 current slot exists, type 6, has an entity and its point index matches; story000 sets a state bit when true"
+ "estimate_evidence": "current slot of DAT_14a4b9c50 exists, type 6, has entity and point index +0x194 matches +0x2a8/+0x2ac; story000 sets a state bit when true"
 }
 ```

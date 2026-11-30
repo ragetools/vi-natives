@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB91B80B6976DC1F1
-float _GET_PED_FALL_HEIGHT_THRESHOLD(Entity p0);
+float _GET_PED_FALL_HEIGHT_THRESHOLD(Ped p0);
 ```
 
 ## Parameters

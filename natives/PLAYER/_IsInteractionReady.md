@@ -24,6 +24,6 @@ BOOL _IS_INTERACTION_READY(int p0, BOOL p1);
  "return_cells": 1,
  "estimate": "PLAYER::_IS_INTERACTION_READY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction handle, bool) -> bool: FUN_1420f4a70 -> FUN_145071430(obj,1,1,flag): true when FUN_144f9fed0 passes, state +0x78 == 1 (or the bool is false), +0x84 == 1 and the user object +0x1F0 has +0xBD8 == 0 and the right +0xC0 bits; scripts test it after BF30 (interaction valid); between 0x3960 and BF30"
+ "estimate_evidence": "interaction handle resolver; true when FUN_144f9fed0 passes, +0x78 == 1 (or bool false), +0x84 == 1 and the user object at +0x1f0 has +0xbd8 == 0; scripts test it with _IS_INTERACTION_GROUP_VALID before running the scene"
 }
 ```

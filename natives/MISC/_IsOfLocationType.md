@@ -24,6 +24,6 @@ BOOL _IS_OF_LOCATION_TYPE(int p0, int p1);
  "return_cells": 1,
  "estimate": "MISC::_IS_OF_LOCATION_TYPE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location hash, hash) -> same visitor on record +8 with predicate 0x142f65e30: any item whose first dword equals the hash; hashes resolve to shops, enterprises, gym (a category or tag set of the place); sorts before IS_PED_DEFENSIVE_AREA_ACTIVE"
+ "estimate_evidence": "Same content-location record +8 visitor with predicate 142f65de0 matching the first dword; scripts pass Hash(\"shops\") and other category hashes and map the answers to an enum; a category/tag test"
 }
 ```

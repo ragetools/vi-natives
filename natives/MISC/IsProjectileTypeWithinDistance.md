@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x26129B3B0AE36455
-BOOL IS_PROJECTILE_TYPE_WITHIN_DISTANCE(Vector3 p0, unsigned int p1, float p2, BOOL p3);
+BOOL IS_PROJECTILE_TYPE_WITHIN_DISTANCE(Vector3 p0, Hash p1, float p2, BOOL p3);
 ```
 
 ## Parameters

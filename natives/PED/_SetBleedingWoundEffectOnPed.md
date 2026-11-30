@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x18E46995002AB260
-void _SET_BLEEDING_WOUND_EFFECT_ON_PED(Entity p0, int p1, int p2, Vector3 p3, Vector3 p4, float p5);
+void _SET_BLEEDING_WOUND_EFFECT_ON_PED(Ped p0, int p1, int p2, Vector3 p3, Vector3 p4, float p5);
 ```
 
 ## Parameters

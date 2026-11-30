@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x98BD55FC51470162
-void _SET_PED_SENSES_PROFILE(Entity p0, unsigned int p1);
+void _SET_PED_SENSES_PROFILE(Ped p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PED_SENSES_PROFILE(Entity p0, unsigned int p1);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_SENSES_PROFILE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,hash): targeting component profile slot +0x15c (FUN_142d9eb10), same rebuild as 0x6B61/0xA2EC; literal 0xCEA1BCF0 on animals with TASK_ANIMAL_ALERTED/REGISTER_TARGET; bracket (0x5753.., SET_PED_SWEAT); profile kind guessed"
+ "estimate_evidence": "Targeting component sub-profile slot +0x15c = hash, then the same rebuild as 0x6B61 (FUN_14136b860, shared with _SET_PED_DRUNKNESS). Set on guards/animals beside REGISTER_TARGET and combat setup."
 }
 ```

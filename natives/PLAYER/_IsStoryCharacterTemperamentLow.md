@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4C95611645602345
-BOOL _IS_STORY_CHARACTER_TEMPERAMENT_LOW(unsigned int p0);
+BOOL _IS_STORY_CHARACTER_TEMPERAMENT_LOW(Hash p0);
 ```
 
 ## Parameters

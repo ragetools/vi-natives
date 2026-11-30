@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x322DBCF7D628E999
-void _SET_LIGHTS_STATE(Entity p0, int p1, BOOL p2, int p3, int p4);
+void _SET_LIGHTS_STATE(Vehicle p0, int p1, BOOL p2, int p3, int p4);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ void _SET_LIGHTS_STATE(Entity p0, int p1, BOOL p2, int p3, int p4);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_LIGHTS_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, int, bool, int, int) FUN_144aa1570 on component FUN_144e9dbe0: the bool picks FUN_1419b8e40 (with p3) or FUN_14006d920 (with the current value of p1); the next handler 0xE4DD7ADC passes the same cells to FUN_144aa1500; nothing ties it to lights"
+ "estimate_evidence": "(vehicle, hash, bool, mode<=2, time) -> 144aa1570(..., explicit=1): lights component 0x1c applies the given on/off to the named light via 1419b8e40 (SET_VEHICLE_LIGHTS path); scripts pass light hashes with 1/0"
 }
 ```

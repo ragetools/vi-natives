@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB64AF11F02C23FA3
-unsigned int _GET_VEHICLE_MAKE_NAME_HASH(Entity p0);
+Hash _GET_VEHICLE_MAKE_NAME_HASH(Vehicle p0);
 ```
 
 ## Parameters

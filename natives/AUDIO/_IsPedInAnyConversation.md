@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xEE263907AB4E780E
-BOOL _IS_PED_IN_ANY_CONVERSATION(Entity p0, BOOL p1);
+BOOL _IS_PED_IN_ANY_CONVERSATION(Ped p0, BOOL p1);
 ```
 
 ## Parameters

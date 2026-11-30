@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC6083B9EAAA46238
-int _GET_WANTED_INCIDENT_FOR_PED(Entity p0, int p1, BOOL p2);
+int _GET_WANTED_INCIDENT_FOR_PED(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x87B5595CE1FE8BFB
-BOOL _PED_APPLY_SPEECH_RELATIONSHIP(Entity p0, unsigned int p1);
+BOOL _PED_APPLY_SPEECH_RELATIONSHIP(Ped p0, Hash p1);
 ```
 
 ## Parameters

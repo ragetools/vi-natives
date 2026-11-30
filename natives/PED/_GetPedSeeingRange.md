@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9D606DF3D4562840
-float _GET_PED_SEEING_RANGE(Entity p0);
+float _GET_PED_SEEING_RANGE(Ped p0);
 ```
 
 ## Parameters

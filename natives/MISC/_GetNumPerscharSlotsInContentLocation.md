@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x04B1499DB603A82E
-unsigned int _GET_NUM_PERSCHAR_SLOTS_IN_CONTENT_LOCATION(int p0);
+Hash _GET_NUM_PERSCHAR_SLOTS_IN_CONTENT_LOCATION(int p0);
 ```
 
 ## Parameters

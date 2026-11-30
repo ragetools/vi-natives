@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x5DD14C111FA80156
-void _REMOVE_PROP_FROM_MINIMAP(unsigned int p0);
+void _REMOVE_PROP_FROM_MINIMAP(Hash p0);
 ```
 
 ## Parameters

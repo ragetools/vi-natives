@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x14AA6AA9FA4BE224
-void DETACH_CAM(int p0);
+void DETACH_CAM(Cam p0);
 ```
 
 ## Parameters

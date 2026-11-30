@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x1E9DC3DD4AF70C88
-void _SET_PED_GAMEPLAY_RESPONSE_FLAG(Entity p0, int p1, BOOL p2, BOOL p3);
+void _SET_PED_GAMEPLAY_RESPONSE_FLAG(Ped p0, int p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ void _SET_PED_GAMEPLAY_RESPONSE_FLAG(Entity p0, int p1, BOOL p2, BOOL p3);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_GAMEPLAY_RESPONSE_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, flag, bool, bool): FUN_142964ca0, same shape as 1EA2 on the bitset +0x2f8 of component FUN_144eda820, flags 0..23; sorts after 1EA2; meaning unknown"
+ "estimate_evidence": "(ped,flag,bool,bool): FUN_144be11f0, same shape as 0x1EA2 on the bitset +0x2f8 of component 0x20; scripts set flags 0..23 on the player in groups (2,9,11,12,13,7). Meaning of the bits unknown."
 }
 ```

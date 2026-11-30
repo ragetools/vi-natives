@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF53C7A8EE2256CF5
-void TASK_TURN_PED_TO_FACE_COORD(Entity p0, Vector3 p1, int p2);
+void TASK_TURN_PED_TO_FACE_COORD(Ped p0, Vector3 p1, int p2);
 ```
 
 ## Parameters

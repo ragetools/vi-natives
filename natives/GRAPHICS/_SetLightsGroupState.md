@@ -22,6 +22,6 @@ void _SET_LIGHTS_GROUP_STATE(int p0, int p1);
  "return_cells": 0,
  "estimate": "GRAPHICS::_SET_LIGHTS_GROUP_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: unchanged: (hash, hash) queued as message 0x262; none of the 26 literal group/state hashes resolves in names-text; bracket SET_GLOBAL_BLOCK_CAN_BE_ACCESSED..SET_PARTICLE_FX_OVERRIDE rests on listing-guess _SET_LIGHTS_COLOR/INTENSITY_FOR_ENTITY"
+ "estimate_evidence": "Validates the group hash in a hash map and queues message 0x262 (group, state); reaches 0x1407c11b0 like _SET_LIGHTS_COLOR/INTENSITY/RANGE_FOR_ENTITY and sorts between them. 286 calls with literal hashes."
 }
 ```

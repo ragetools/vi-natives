@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xB0D3D66927F932D5
-Entity _GET_FIRST_ENTITY_PED_IS_CARRYING(Entity p0);
+Entity _GET_FIRST_ENTITY_PED_IS_CARRYING(Ped p0);
 ```
 
 ## Parameters

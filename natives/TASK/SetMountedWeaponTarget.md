@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD392D44633276DE6
-void SET_MOUNTED_WEAPON_TARGET(Entity p0, Entity p1, Entity p2, Vector3 p3);
+void SET_MOUNTED_WEAPON_TARGET(Ped p0, Ped p1, Vehicle p2, Vector3 p3);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xA5A0127C4208D043
-BOOL _IS_AI_DECISION_FLAG_SET(Entity p0, int p1);
+BOOL _IS_AI_DECISION_FLAG_SET(Ped p0, int p1);
 ```
 
 ## Parameters

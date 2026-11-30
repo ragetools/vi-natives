@@ -1,17 +1,17 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _HAS_LAW_WANTED_INCIDENT_FOR_PED
 
 ```c
 // 0xF0A0B942B6F71A39
-BOOL _HAS_LAW_WANTED_INCIDENT_FOR_PED(Entity p0, int p1);
+BOOL _HAS_LAW_WANTED_INCIDENT_FOR_PED(Ped p0, Hash faction);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **faction**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _HAS_LAW_WANTED_INCIDENT_FOR_PED(Entity p0, int p1);
  "calls": 17,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "LAW::_HAS_LAW_WANTED_INCIDENT_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, lawHash; 0 = default jurisdiction) -> bool: 1409ddf10 picks the incident slot of the ped for the faction, 1452fb8a0(id,1) then incident vfunc +0x88; shared func_420FE7 calls it with \"law\" (0x11CA4541) right before _GET_WANTED_INCIDENT_FOR_PED; what vfunc +0x88 tests is not read"
+ "evidence": "Finds the ped's incident slot for the faction (callee shared with IS_LAW_INCIDENT_ACTIVE), resolves the incident and returns its vfunc +0x88; shared.cs requires it after _DOES_FACTION_EXIST before _GET_WANTED_INCIDENT_FOR_PED. | blind second reading: _HAS_PED_WANTED_INCIDENT_FOR_FACTION"
 }
 ```

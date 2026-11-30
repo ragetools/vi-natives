@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x8028CA454FC6BBFA
-unsigned int _SET_VOLUME_RESTRICTION_TYPE(int p0, int p1, BOOL p2, BOOL p3);
+Hash _SET_VOLUME_RESTRICTION_TYPE(int p0, int p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

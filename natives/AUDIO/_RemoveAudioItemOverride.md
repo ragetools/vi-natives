@@ -22,6 +22,6 @@ void _REMOVE_AUDIO_ITEM_OVERRIDE(int p0, int p1);
  "return_cells": 0,
  "estimate": "AUDIO::_REMOVE_AUDIO_ITEM_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 144c04830 -> 142f72e20(hash, hash): lookup in a second map of the same manager (0x147efe980, 0x190-byte groups); first arg often 0x571BDCE9; used with ITEMDATABASE and room keys"
+ "estimate_evidence": "142f72e20 looks up (group, item) in the audio manager map 147efe980 (0x190-byte groups) and drops it; scripts pair it with 0xF03D(group 0x571BDCE9, item, args) which sets it"
 }
 ```

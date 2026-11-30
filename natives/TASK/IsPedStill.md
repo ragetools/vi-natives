@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1070FE7F53D6DAC1
-BOOL IS_PED_STILL(Entity p0);
+BOOL IS_PED_STILL(Ped p0);
 ```
 
 ## Parameters

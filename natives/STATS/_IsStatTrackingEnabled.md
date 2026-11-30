@@ -20,6 +20,6 @@ BOOL _IS_STAT_TRACKING_ENABLED();
  "return_cells": 1,
  "estimate": "STATS::_IS_STAT_TRACKING_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool byte DAT_1485687c0, set by 14332a8b0 and read by the metrics queue dispatch 141158ae0 (144edd480); scripts gate _STAT_ID_INCREMENT_INT on it; word guessed"
+ "estimate_evidence": "Returns byte 1485687c0, the same flag the metrics queue dispatch reads before sending a metric (see 0x76FB); scripts gate building metric payloads and _STATS_ACTIVATE_GAME_MODE on it"
 }
 ```

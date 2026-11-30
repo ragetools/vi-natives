@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x77F8B2C300962D33
-void _TASK_PLAY_EVASIVE_ANIM_FROM_COORD(Entity p0, Vector3 p1, int p2);
+void _TASK_PLAY_EVASIVE_ANIM_FROM_COORD(Ped p0, Vector3 p1, int p2);
 ```
 
 ## Parameters

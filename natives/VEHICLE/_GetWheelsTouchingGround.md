@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x5B532239C068DB3A
-BOOL _GET_WHEELS_TOUCHING_GROUND(Entity p0);
+BOOL _GET_WHEELS_TOUCHING_GROUND(Vehicle p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _GET_WHEELS_TOUCHING_GROUND(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_WHEELS_TOUCHING_GROUND",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> bool: vehicle component slot 1 (144db7a10) byte +0x224 bit 4; one caller picks a reaction when damage > 200 and this is false; the name is the packet estimate, nothing in the code confirms it"
+ "estimate_evidence": "vehicle component slot 1 (144db7a10) byte +0x224 bit 4; one caller picks impact reaction 3 when damage > 200 and this is false; noun is a guess"
 }
 ```

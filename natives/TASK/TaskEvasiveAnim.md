@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xE43164F7A0DD6D91
-void TASK_EVASIVE_ANIM(Entity p0, Entity p1, int p2);
+void TASK_EVASIVE_ANIM(Ped p0, Ped p1, int p2);
 ```
 
 ## Parameters

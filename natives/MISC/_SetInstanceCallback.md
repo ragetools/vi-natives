@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x5860304CCB943C5F
-void _SET_INSTANCE_CALLBACK(Any* p0);
+void _SET_INSTANCE_CALLBACK(Any p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _SET_INSTANCE_CALLBACK(Any* p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_INSTANCE_CALLBACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (System.Delegate or 0) -> 145b6f980 (same shape as 0x2665); gamemodes registers new System.Delegate(this, func) and clears it with 0 on dispose, in the script that drives the instance pool DAT_14a922ec8 (0x82C5, 0x9EBF, 0xDC18); sorts before 0x82C5; link to instances is circumstantial"
+ "estimate_evidence": "(delegate or 0) -> 145b6f980 stores a script function reference in a global slot (DAT_14a922d68 handlers); gamemodes registers new System.Delegate(this, func) and passes 0 on dispose beside the instance natives"
 }
 ```

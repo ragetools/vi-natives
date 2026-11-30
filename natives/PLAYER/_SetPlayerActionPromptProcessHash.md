@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_PROMPT_PROCESS_HASH(int p0, int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_PROCESS_HASH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (action,hash) -> FUN_1445111e0: a nonzero hash queues command vtable 0x146625b10 {hash} on the CPlayerAction; one story call; sorts between w10 PROMPT_PRIORITY and PROMPT_PROFILE"
+ "estimate_evidence": "FUN_1445111e0: a nonzero hash queues command 0x146625b10 {hash} on the action; one story call on a standalone interaction with a hash chosen by _GET_PARTNER_PLAYER_CHARACTER_HASH; meaning unknown"
 }
 ```

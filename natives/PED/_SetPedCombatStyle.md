@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x8BC575A37533FAF9
-void _SET_PED_COMBAT_STYLE(Entity p0, unsigned int p1, int p2, float p3);
+void _SET_PED_COMBAT_STYLE(Ped p0, Hash p1, int p2, float p3);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xDA0746BD58EF23A2
-float _GET_SCRIPT_TASK_ACTION_TIME(Entity p0, unsigned int p1);
+float _GET_SCRIPT_TASK_ACTION_TIME(Ped p0, Hash p1);
 ```
 
 ## Parameters

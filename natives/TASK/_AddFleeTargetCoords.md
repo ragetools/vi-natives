@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x312C8DA5170E5A4B
-void _ADD_FLEE_TARGET_COORDS(Entity p0, Vector3 p1, float p2);
+void _ADD_FLEE_TARGET_COORDS(Ped p0, Vector3 p1, float p2);
 ```
 
 ## Parameters

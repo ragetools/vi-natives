@@ -26,6 +26,6 @@ BOOL _CHANGE_ENTITY_AUDIO_MIX_GROUP(Entity p0, int p1, BOOL p2, BOOL p3);
  "return_cells": 1,
  "estimate": "AUDIO::_CHANGE_ENTITY_AUDIO_MIX_GROUP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, hash, bool, bool) -> bool: FUN_144c0e3f0 finds an audio object of type 0x36 in store FUN_144ddb100(2) and attaches it to the entity (FUN_142432680/142432760/14173bd90, or FUN_1407af4e0(DAT_14ab5cdf8)/14246fb50), the twin of 0xFCBF; called on vehicles and peds with hashes such as 0x808A7972; mix group is the earlier model guess; bracket CANCEL_MUSIC_EVENT < x < CLEAR_CONVER"
+ "estimate_evidence": "Resolves the entity and an audio game object of type 0x36 by hash and attaches it to the entity's audio entity (or via the audio manager); returns success; scripts apply hashes to mission vehicles."
 }
 ```

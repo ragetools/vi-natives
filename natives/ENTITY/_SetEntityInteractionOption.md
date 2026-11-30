@@ -23,6 +23,6 @@ void _SET_ENTITY_INTERACTION_OPTION(Entity p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_ENTITY_INTERACTION_OPTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, index<4, int): FUN_143c26c70 -> FUN_142ff25e0(entity, index, value, 0), the component-0x22 setter family (142ff2xxx) of this run; sorts _MODE (F3E7) < it < _PROMPT (B814)"
+ "estimate_evidence": "Dynamic entity, slot<4: writes int +0x70+slot*4 of component 0x22 (queued add when missing, 0 clears), the interaction-setter family; scripts pass (0,1)/(2,1) on carriables beside TASK_CARRIABLE. Noun is a guess."
 }
 ```

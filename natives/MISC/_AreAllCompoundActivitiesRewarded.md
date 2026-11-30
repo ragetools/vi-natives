@@ -23,6 +23,6 @@ BOOL _ARE_ALL_COMPOUND_ACTIVITIES_REWARDED(int p0);
  "return_cells": 1,
  "estimate": "MISC::_ARE_ALL_COMPOUND_ACTIVITIES_REWARDED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash) -> bool: 142afc150: same test as B55A on the second counter (+2) of each activity (142afc000/142afbe40); what the second counter means is a guess"
+ "estimate_evidence": "(compound) -> bool: same test as 0xB55A on a second per-activity counter (142afbe40). Script advances from stage 1 to 2 on it, after 0xB55A moved it from 0 to 1."
 }
 ```

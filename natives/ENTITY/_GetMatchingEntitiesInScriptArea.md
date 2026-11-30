@@ -1,21 +1,21 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _GET_MATCHING_ENTITIES_IN_SCRIPT_AREA
 
 ```c
 // 0xF264E6DA6193AEFB
-int _GET_MATCHING_ENTITIES_IN_SCRIPT_AREA(int p0, int p1, int p2, int p3, Any p4, Any p5);
+int _GET_MATCHING_ENTITIES_IN_SCRIPT_AREA(int scriptArea, ItemSet itemset, int entityType, int flags, Any p4, const char* decorator);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
-* **p3**:
+* **scriptArea**:
+* **itemset**:
+* **entityType**:
+* **flags**:
 * **p4**:
-* **p5**:
+* **decorator**:
 
 ## Return value
 
@@ -26,8 +26,6 @@ int _GET_MATCHING_ENTITIES_IN_SCRIPT_AREA(int p0, int p1, int p2, int p3, Any p4
  "calls": 1,
  "arg_cells": 6,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_MATCHING_ENTITIES_IN_SCRIPT_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int, itemset, int, int, i64, string) -> int via 141db0860: the 6-cell shape of GET_MATCHING_ENTITIES (volume, itemset, type, ..., string) with an int id first; the caller fills a new itemset then walks it; X_SUFFIX sorts directly before GET_MATCHING_ENTITIES; the area reading of argument 1 is unverified"
+ "evidence": "GET_MATCHING_ENTITIES's query machinery; with flags bit 0 arg 1 is looked up in the script-area table 0x14ab5d228 (shared with _IS_POINT_IN_SCRIPT_AREA/_CREATE_SCRIPT_AREA). Fills the itemset by type 1..3/decorator and returns the count; caller iterates it. | adjudicated (A)"
 }
 ```

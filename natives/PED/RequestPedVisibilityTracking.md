@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x67DFC8F39FF4422D
-void REQUEST_PED_VISIBILITY_TRACKING(Entity p0);
+void REQUEST_PED_VISIBILITY_TRACKING(Ped p0);
 ```
 
 ## Parameters

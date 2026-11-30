@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xEB91589DF2AD15B8
-void _SUPPRESS_PED_EVENT_TYPE(Entity p0, int p1);
+void _SUPPRESS_PED_EVENT_TYPE(Ped p0, int p1);
 ```
 
 ## Parameters

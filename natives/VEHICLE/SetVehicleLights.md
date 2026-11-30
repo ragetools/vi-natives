@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6AD351829D60F5F1
-void SET_VEHICLE_LIGHTS(Entity p0, int p1);
+void SET_VEHICLE_LIGHTS(Vehicle p0, int p1);
 ```
 
 ## Parameters

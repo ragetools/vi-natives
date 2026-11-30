@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x43C713462465671F
-BOOL _IS_VEHICLE_RUNNING_SCRIPT_TASK(Entity p0, int p1);
+BOOL _IS_VEHICLE_RUNNING_SCRIPT_TASK(Vehicle p0, int p1);
 ```
 
 ## Parameters

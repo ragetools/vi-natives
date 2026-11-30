@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB5664A396CABC709
-BOOL _IS_PED_RUNNING_ITEM_USE_TASK(Entity p0, BOOL p1);
+BOOL _IS_PED_RUNNING_ITEM_USE_TASK(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _IS_PED_RUNNING_ITEM_USE_TASK(Entity p0, BOOL p1);
  "return_cells": 1,
  "estimate": "TASK::_IS_PED_RUNNING_ITEM_USE_TASK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f4010(ped, bool): task 0x1c3 in tree +0x650 (or +0x658 when the bool is set), else the ped item interaction (FUN_144f3e9a0) with +0x770 == 0xb and FUN_1412a8910(i,1,1); story passes 1; sorts _IS_PED_RIDING_ON_VEHICLE..IS_PED_RUNNING_TASK_ITEM_INTERACTION, so IS_PED_RUNNING_[A-T]*"
+ "estimate_evidence": "FUN_1444f4010: task 0x1C3 in tree +0x650 (or +0x658 when the bool is set), else the ped item interaction with +0x770 == 0xB and FUN_1412a8910 true; story treats it as already done"
 }
 ```

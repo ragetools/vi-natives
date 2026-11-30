@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF9D91C4903ABA560
-void TASK_VEHICLE_FOLLOW(Entity p0, Entity p1, Entity p2, float p3, unsigned int p4, int p5, BOOL p6);
+void TASK_VEHICLE_FOLLOW(Ped p0, Vehicle p1, Entity p2, float p3, Hash p4, int p5, BOOL p6);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xEE4205B1CDCE0A87
-BOOL GET_IS_BOAT_CAPSIZED(Entity p0);
+BOOL GET_IS_BOAT_CAPSIZED(Vehicle p0);
 ```
 
 ## Parameters

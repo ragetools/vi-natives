@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xDBD39D942FA529E0
-void _SET_PED_VOICE_VOLUME(Entity p0, float p1);
+void _SET_PED_VOICE_VOLUME(Ped p0, float p1);
 ```
 
 ## Parameters

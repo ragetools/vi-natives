@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF5DC24FD0C884394
-BOOL _ROPE_ADD_ATTACHMENT(Entity p0, Any* p1, Any* p2);
+BOOL _ROPE_ADD_ATTACHMENT(Entity p0, Any p1, Any p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3F2BDF2ECE34FAD6
-void _CLEAN_PED_WEAPON(Entity p0);
+void _CLEAN_PED_WEAPON(Ped p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _CLEAN_PED_WEAPON(Entity p0);
  "return_cells": 0,
  "estimate": "PED::_CLEAN_PED_WEAPON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> 144beec70: component 144eda820, entity handle +0x18 (145ebef30) -> 141215fe0(entity, 2) and 1415267d0(id, 0, 0); kept from the earlier estimate, the entity and the effect are not identified; bracket CHANGE_PED_STAMINA..CLEAR_ALL"
+ "estimate_evidence": "ped component 144eda820 -> held object handle +0x18 (as GET_WEAPON_OBJECT_FROM_PED) -> stamps object component +0x18 with the current time; one shared.cs call on the player when not arrested"
 }
 ```

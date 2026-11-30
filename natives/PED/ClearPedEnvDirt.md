@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x597BAD5A9A7A26AA
-void CLEAR_PED_ENV_DIRT(Entity p0);
+void CLEAR_PED_ENV_DIRT(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xFC9F28BE7220A67E
-BOOL IS_PICKUP_WEAPON_OBJECT_VALID(Entity p0);
+BOOL IS_PICKUP_WEAPON_OBJECT_VALID(Object p0);
 ```
 
 ## Parameters

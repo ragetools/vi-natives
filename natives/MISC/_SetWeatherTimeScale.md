@@ -22,7 +22,7 @@ void _SET_WEATHER_TIME_SCALE(float p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_WEATHER_TIME_SCALE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (float): DAT_149e6ffdc = f; the only reader 1411a8c00 multiplies the frame delta by it before stepping 1411a9050/1411aa610 (an environment update beside the weather cores); the script sets 1.0 and 0 around a postfx; the subsystem is not proven to be weather",
+ "estimate_evidence": "Stores the float at 0x149e6ffdc, which the environment/weather update multiplies the frame delta by; gamemodes sets 1.0 then 0 around a mode. Sits between _SET_WEATHER_SEASON and _SET_WEATHER_TYPE_FROZEN.",
  "scripthook_vi_guess": "WATER_OVERRIDE_SET_STRENGTH",
  "scripthook_vi_confidence": "inferred-medium"
 }

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF99DEEC2BC37AE96
-void SET_PED_MAX_TIME_IN_WATER(Entity p0, float p1);
+void SET_PED_MAX_TIME_IN_WATER(Ped p0, float p1);
 ```
 
 ## Parameters

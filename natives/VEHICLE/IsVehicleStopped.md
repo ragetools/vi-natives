@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8CECADBE873CCEE5
-BOOL IS_VEHICLE_STOPPED(Entity p0);
+BOOL IS_VEHICLE_STOPPED(Vehicle p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x85DF36CC23E9EDD3
-BOOL GET_MAX_AMMO(Entity p0, Any* p1, unsigned int p2);
+BOOL GET_MAX_AMMO(Ped p0, int* p1, Hash p2);
 ```
 
 ## Parameters

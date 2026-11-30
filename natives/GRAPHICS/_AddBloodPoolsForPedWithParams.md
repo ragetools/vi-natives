@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9105B6B43CB611E1
-void _ADD_BLOOD_POOLS_FOR_PED_WITH_PARAMS(Entity p0, float p1, float p2, float p3, int p4);
+void _ADD_BLOOD_POOLS_FOR_PED_WITH_PARAMS(Ped p0, float p1, float p2, float p3, int p4);
 ```
 
 ## Parameters

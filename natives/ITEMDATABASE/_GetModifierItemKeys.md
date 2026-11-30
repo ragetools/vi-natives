@@ -24,6 +24,6 @@ BOOL _GET_MODIFIER_ITEM_KEYS(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "ITEMDATABASE::_GET_MODIFIER_ITEM_KEYS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key, &int[]) -> bool: table DAT_14a922f40, 1403744e0 fills a script array; noun guessed"
+ "estimate_evidence": "key -> table DAT_14a922f40 record, fills a script int array from the record's list (1403744e0), true when non-empty; used together with 0x505F442D9B201ACE over vehicle item lists; noun guessed"
 }
 ```

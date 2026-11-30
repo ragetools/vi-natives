@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE7A37576779202C1
-BOOL INVENTORY_GET_GUID_FROM_ITEMID(int p0, Any* p1, unsigned int p2, unsigned int p3, Any* p4);
+BOOL INVENTORY_GET_GUID_FROM_ITEMID(int p0, Any* p1, Hash p2, Hash p3, Any* p4);
 ```
 
 ## Parameters

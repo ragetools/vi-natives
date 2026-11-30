@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA7167B7E74C34F7E
-void _FAKE_SET_PED_LOCO_INJURED(Entity p0, BOOL p1, float p2);
+void _FAKE_SET_PED_LOCO_INJURED(Ped p0, BOOL p1, float p2);
 ```
 
 ## Parameters

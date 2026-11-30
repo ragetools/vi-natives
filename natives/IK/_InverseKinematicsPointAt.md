@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x13AFBB72F46085FE
-void _INVERSE_KINEMATICS_POINT_AT(Entity p0, Any* p1);
+void _INVERSE_KINEMATICS_POINT_AT(Ped p0, Any* p1);
 ```
 
 ## Parameters

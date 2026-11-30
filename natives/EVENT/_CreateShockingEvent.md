@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC465D7B835ECEA3C
-int _CREATE_SHOCKING_EVENT(Any* p0);
+ScrHandle _CREATE_SHOCKING_EVENT(Any* p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xDE8970004F3DF5DE
-int _GET_CURRENT_VEHICLE_ITEM(Entity p0);
+int _GET_CURRENT_VEHICLE_ITEM(Vehicle p0);
 ```
 
 ## Parameters

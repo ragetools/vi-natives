@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x219079AB3CB207EC
-BOOL IS_VEHICLE_HIGH_DETAIL(Entity p0);
+BOOL IS_VEHICLE_HIGH_DETAIL(Vehicle p0);
 ```
 
 ## Parameters

@@ -1,6 +1,6 @@
 ---
 ns: DECORATOR
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _DECOR_INIT_FOR_THIS_SCRIPT
 
@@ -16,8 +16,6 @@ void _DECOR_INIT_FOR_THIS_SCRIPT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "DECORATOR::_DECOR_INIT_FOR_THIS_SCRIPT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): 0x1457681b0 creates singleton 0x1492e0478 on first use (0x145768260) and registers callbacks (0x145769070, 0x1401167b0) for the current thread type registry (thread +0x270); one call at the top of a gamemodes function; bracket _DECOR_GET_STRING..DECOR_IS_REGISTERED_AS_TYPE; that it is a decorator object is not shown"
+ "evidence": "0x1457681b0 creates singleton 0x1492e0478 on first use and registers callbacks for the current thread's type registry (thread +0x270); one call at the start of a gamemodes function; window DECOR_GET_INT..DECOR_IS_REGISTERED_AS_TYPE | third blind reading agrees: _DECOR_INIT_FOR_SCRIPT"
 }
 ```

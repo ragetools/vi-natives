@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _HAS_CONTENT_LOADED
 
@@ -18,8 +18,6 @@ BOOL _HAS_CONTENT_LOADED();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_HAS_CONTENT_LOADED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: byte DAT_1492e0448 +0x61 (manager also read by 142eed590 next to the phone-data owner 142eee1d0); story000 returns -2 while it is false; word guessed"
+ "evidence": "Returns byte +0x61 of manager DAT_1492e0448; gamemodes.story000 returns -2 (not ready) while it is false, right after checking the player character hash. Word guessed. | third blind reading agrees: _HAS_CONTENT_DATA_LOADED"
 }
 ```

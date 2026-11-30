@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAE6600DA1235EB35
-unsigned int GET_WEAPONTYPE_GROUP(unsigned int p0);
+Hash GET_WEAPONTYPE_GROUP(Hash p0);
 ```
 
 ## Parameters

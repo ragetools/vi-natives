@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE4B883B7859ACA96
-void SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE(Entity p0, int p1);
+void SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE(Ped p0, int p1);
 ```
 
 ## Parameters

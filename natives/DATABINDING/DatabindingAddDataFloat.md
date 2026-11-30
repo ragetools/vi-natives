@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xC3856A76111FE6C8
-unsigned int DATABINDING_ADD_DATA_FLOAT(int p0, int p1, float p2);
+Hash DATABINDING_ADD_DATA_FLOAT(int p0, int p1, float p2);
 ```
 
 ## Parameters

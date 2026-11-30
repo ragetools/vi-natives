@@ -21,6 +21,6 @@ void _SET_LOOK_SENSITIVITY_SCALE(float p0);
  "return_cells": 0,
  "estimate": "CAMERA::_SET_LOOK_SENSITIVITY_SCALE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (float): 0x143cdd810 clamps to (0,3], 1.0 when <= 0, and 0x1441fa000 stores it at +0x334 of 0x1457910d0(); scripts reset it to 1.0 right after removing an input layer (0xB02B860C01D73770) and set 2.5 in clublaunchparty; what +0x334 scales is a guess"
+ "estimate_evidence": "clamps to (0,3] (1.0 when <= 0) and 0x1441fa000 stores it at +0x334 of 0x1457910d0(); clublaunchparty sets 2.5 then resets 1.0 after removing an input layer. Subject guessed."
 }
 ```

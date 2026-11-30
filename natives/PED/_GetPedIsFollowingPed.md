@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x73E621B80D6D9247
-Entity _GET_PED_IS_FOLLOWING_PED(Entity p0);
+Entity _GET_PED_IS_FOLLOWING_PED(Ped p0);
 ```
 
 ## Parameters

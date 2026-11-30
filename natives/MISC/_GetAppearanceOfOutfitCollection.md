@@ -23,6 +23,6 @@ Entity _GET_APPEARANCE_OF_OUTFIT_COLLECTION(int p0);
  "return_cells": 2,
  "estimate": "MISC::_GET_APPEARANCE_OF_OUTFIT_COLLECTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: int16 collection handle -> 12-byte value copied from the record by 142778aa0 (needs loaded flags +0x7c/+0x7d, default 14aaeb6ec); script stores it into ped-creation params with _GET_PERSCHAR_MODEL_NAME and releases with _RELEASE_OUTFIT_COLLECTION"
+ "estimate_evidence": "int16 outfit-collection handle -> 12-byte value copied from the collection record (needs loaded flags +0x7c/+0x7d), default from 14aaeb6ec. Script stores it into ped-creation data beside _GET_PERSCHAR_MODEL_NAME."
 }
 ```

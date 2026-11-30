@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x30D35713A7A8A53C
-unsigned int NETWORK_HASH_FROM_GAMER_HANDLE(Any* p0);
+Hash NETWORK_HASH_FROM_GAMER_HANDLE(Any* p0);
 ```
 
 ## Parameters

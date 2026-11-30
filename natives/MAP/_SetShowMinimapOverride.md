@@ -21,6 +21,6 @@ void _SET_SHOW_MINIMAP_OVERRIDE(BOOL p0);
  "return_cells": 0,
  "estimate": "MAP::_SET_SHOW_MINIMAP_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> FUN_1444ed850: minimap manager (FUN_14178a960) byte +0x488 = bool; scripts clear it beside _SET_PED_BLACKBOARD_BOOL resets; meaning a guess"
+ "estimate_evidence": "FUN_1444ed850: minimap manager FUN_14178a960 byte +0x488 = bool; scripts set 1 during a scripted sequence and clear it on cleanup; meaning a guess"
 }
 ```

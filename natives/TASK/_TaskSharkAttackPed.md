@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x590A808DDABEEE4A
-void _TASK_SHARK_ATTACK_PED(Entity p0, Entity p1, BOOL p2, float p3);
+void _TASK_SHARK_ATTACK_PED(Entity p0, Ped p1, BOOL p2, float p3);
 ```
 
 ## Parameters

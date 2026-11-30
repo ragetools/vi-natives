@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x24A8C3D71998EF09
-BOOL _IS_PED_INSIDE_VEHICLE_OF_TYPE(Entity p0, int p1);
+BOOL _IS_PED_INSIDE_VEHICLE_OF_TYPE(Ped p0, int p1);
 ```
 
 ## Parameters

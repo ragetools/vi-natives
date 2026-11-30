@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xACDB2FCC68E25FFA
-void SET_OBJECT_TINT_INDEX(Entity p0, int p1);
+void SET_OBJECT_TINT_INDEX(Object p0, int p1);
 ```
 
 ## Parameters

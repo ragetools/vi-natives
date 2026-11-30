@@ -1,17 +1,17 @@
 ---
 ns: INVENTORY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _INVENTORY_VALIDATE_ITEM_LIST
 
 ```c
 // 0xDB7F6CAE1493F80E
-int _INVENTORY_VALIDATE_ITEM_LIST(int p0, Any p1);
+int _INVENTORY_VALIDATE_ITEM_LIST(int inventoryId, Any items);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **inventoryId**:
+* **items**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ int _INVENTORY_VALIDATE_ITEM_LIST(int p0, Any p1);
  "calls": 75,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_VALIDATE_ITEM_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventoryId, array) -> int result hash: 0x956464B4 when the inventory is missing, 0x056DF61F when the array is null, 0 on success after a large per-element check (143ea0790); scripts go on to 0xDBEA/0x0F6E only when it returns 0 and cap the list at 64; sorts after _INVENTORY_USE_MISSION_INVENTORY"
+ "evidence": "(inventory, array) -> result code: 0x956464B4 with no inventory, 0x056DF61F with no array, 0 when every element passes 143ea0790; scripts proceed (0xDBEA) only on 0 | blind second reading: _INVENTORY_VALIDATE_ITEM_GUIDS"
 }
 ```

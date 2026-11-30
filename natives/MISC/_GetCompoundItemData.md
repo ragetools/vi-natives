@@ -24,6 +24,6 @@ Entity _GET_COMPOUND_ITEM_DATA(int p0, int p1);
  "return_cells": 2,
  "estimate": "MISC::_GET_COMPOUND_ITEM_DATA",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash, key) -> array view (ptr, count): 143c31440 searches the 24-byte entries at record +0xd0/+0xd8 (142af84b0) for key and returns its sub-array (+8 ptr, +0x10 count); one shared caller copies it into a script array; sorts GET_COLLISION_NORMAL_OF_LAST_HIT_FOR_ENTITY.._GET_CURRENT_GAME_MODE_HASH"
+ "estimate_evidence": "143c31440: record via the lookup _GET_COMPOUND_NUM_COMPLETED_TASKS uses; scans 24-byte entries at +0xd0 (count +0xd8) for key and returns its sub-array (ptr +8, count +0x10, elem size 8). One shared.cs caller copies the array into a struct list."
 }
 ```

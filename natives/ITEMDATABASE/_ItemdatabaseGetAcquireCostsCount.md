@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x6D2FBEBBFE02252C
-unsigned int _ITEMDATABASE_GET_ACQUIRE_COSTS_COUNT(int p0, unsigned int p1);
+Hash _ITEMDATABASE_GET_ACQUIRE_COSTS_COUNT(int p0, Hash p1);
 ```
 
 ## Parameters

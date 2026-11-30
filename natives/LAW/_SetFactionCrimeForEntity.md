@@ -28,6 +28,6 @@ void _SET_FACTION_CRIME_FOR_ENTITY(Entity p0, int p1, Entity p2, int p3, BOOL p4
  "return_cells": 0,
  "estimate": "LAW::_SET_FACTION_CRIME_FOR_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, faction hash, ped, hash, BOOL, BOOL, float minutes, BOOL): FUN_143c250a0 resolves both handles, converts the float to time (x60000/rate, -1 = none) and submits a record tagged 0xFE21D0CD through FUN_142af4580, the crime/law code that _CLEAR_PED_CRIMES_FOR_FACTION also uses; first hash is \"law\" (0x11CA4541); robbergetawaydriver"
+ "estimate_evidence": "Resolves both handles, converts the float to time (-1 = none) and submits a crime record. Scripts pass Hash(\"law\"), the player, a crime hash after REPORT_CRIME and _CLEAR_PED_CRIMES_FOR_FACTION."
 }
 ```

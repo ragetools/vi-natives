@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8D59EC9B56DBFD7D
-void SET_CAM_NEAR_CLIP(int p0, float p1);
+void SET_CAM_NEAR_CLIP(Cam p0, float p1);
 ```
 
 ## Parameters

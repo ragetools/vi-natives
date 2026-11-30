@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xD6344483D0CD661B
-BOOL ROTATE_OBJECT(Entity p0, float p1, float p2, BOOL p3);
+BOOL ROTATE_OBJECT(Object p0, float p1, float p2, BOOL p3);
 ```
 
 ## Parameters

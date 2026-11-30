@@ -23,6 +23,6 @@ BOOL _IS_WORLD_ITEM_BUSY(Entity p0);
  "return_cells": 1,
  "estimate": "OBJECT::_IS_WORLD_ITEM_BUSY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f39f0(entity): object only, FUN_14059ed10: same item component FUN_144fa4e80, state from +0x278/+0x290 via FUN_14059e9a0; used with ITEMDATABASE tags and _GET_OBJECT_ITEM_HASH on item entities"
+ "estimate_evidence": "FUN_1444f39f0: object entities only (type 4), state test FUN_14059ed10 on the item component; scripts check it after _IS_WORLD_ITEM_USED_BY_PED and with ITEMDATABASE tags before using an item"
 }
 ```

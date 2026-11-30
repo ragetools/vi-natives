@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x42781B0042461BAD
-BOOL _GET_ENTITY_ROBBERY_INFO(Entity p0, Any p1);
+BOOL _GET_ENTITY_ROBBERY_INFO(Object p0, Any* p1);
 ```
 
 ## Parameters

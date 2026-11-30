@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xF11E7CCD193A47CC
-void _STOP_VEHICLE_HORN(Entity p0);
+void _STOP_VEHICLE_HORN(Vehicle p0);
 ```
 
 ## Parameters

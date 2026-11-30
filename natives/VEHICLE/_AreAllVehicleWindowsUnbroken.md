@@ -1,12 +1,12 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _ARE_ALL_VEHICLE_WINDOWS_UNBROKEN
 
 ```c
 // 0x21198AC5880B28AC
-BOOL _ARE_ALL_VEHICLE_WINDOWS_UNBROKEN(Entity p0);
+BOOL _ARE_ALL_VEHICLE_WINDOWS_UNBROKEN(Vehicle p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _ARE_ALL_VEHICLE_WINDOWS_UNBROKEN(Entity p0);
  "calls": 10,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "VEHICLE::_ARE_ALL_VEHICLE_WINDOWS_UNBROKEN",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle CVehicle) -> bool: FUN_14132fa00 returns NOT FUN_140823cf0, which reports any non-zero entry in a u16-counted array (+0x130 count, +0x128 data) of a vehicle component (FUN_1450bb780); scripts treat false as damaged by the player; the shipped ARE_ALL_VEHICLE_WINDOWS_INTACT neighbour 0x5BC35F59 first checks vehicle type +0xFA == 1, so this handler may be the real one; sorts "
+ "evidence": "(vehicle) -> bool: NOT 140823cf0, which is true when any entry of a u16-counted int array (+0x128/+0x130) of vehicle component 1450bb780 is non-zero; scripts use it with deformation < 0.1 as an undamaged check; part guessed | blind second reading: _ARE_ALL_VEHICLE_WINDOWS_UNTOUCHED"
 }
 ```

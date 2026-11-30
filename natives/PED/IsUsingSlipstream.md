@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0x03F6C255F1B3A65F
-BOOL IS_USING_SLIPSTREAM(Entity p0);
+BOOL IS_USING_SLIPSTREAM(Ped p0);
 ```
 
 ## Parameters

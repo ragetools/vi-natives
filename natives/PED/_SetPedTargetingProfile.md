@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_PED_TARGETING_PROFILE
 
 ```c
 // 0xAAB2F810D2AA2CDC
-void _SET_PED_TARGETING_PROFILE(Entity p0, unsigned int p1);
+void _SET_PED_TARGETING_PROFILE(Ped p0, Hash profileHash);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **profileHash**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_PED_TARGETING_PROFILE(Entity p0, unsigned int p1);
  "calls": 17,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_TARGETING_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (CPed, hash): FUN_143cdcec0 stores the hash at +0x180c of component 0x2000f (FUN_1452da260); scripts pass 0xCAE62C56 / 0xA7F276BB on the player ped; bracket SET_PED_TARGET_LOSS_RESPONSE..; follows the earlier estimate, unverified"
+ "evidence": "stores the hash at +0x180c of the ped combat component (also filled by the 0xBE1B preset); scripts set it on the player ped with _SET_ACCURACY_AGAINST_LOCAL_PLAYER_MODIFIER and on a target-priority ped. | third blind reading agrees: _SET_PED_TARGETING_PROFILE"
 }
 ```

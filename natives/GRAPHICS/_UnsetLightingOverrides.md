@@ -19,7 +19,7 @@ void _UNSET_LIGHTING_OVERRIDES();
  "return_cells": 0,
  "estimate": "GRAPHICS::_UNSET_LIGHTING_OVERRIDES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 143c21ca0: clears list 0x1499a3008 (1440575e0) and, when feature hash 0x3e1bafe6 (1409d3e80, cached) is on, runs 1433598c0; the script calls it on cleanup just before _DISABLE_FAR_ARTIFICIAL_LIGHTS(0); purpose unknown; bracket after BB70",
+ "estimate_evidence": "143c21ca0: clears list 0x1499a3008 (1440575e0) and, when feature 0x3e1bafe6 is on, flushes a pending lights pool; the script calls it on cleanup (else of 0xA23F519231AA0FDD) just before DISABLE_LODLIGHTS(0)",
  "scripthook_vi_guess": "UI3DSCENE_CLEAR_PATCHED_DATA",
  "scripthook_vi_confidence": "inferred-medium"
 }

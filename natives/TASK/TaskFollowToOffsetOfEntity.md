@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCA847381CFB51BD1
-void TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Entity p0, Entity p1, Vector3 p2, float p3, int p4, float p5, BOOL p6, BOOL p7, BOOL p8, BOOL p9, BOOL p10);
+void TASK_FOLLOW_TO_OFFSET_OF_ENTITY(Ped p0, Entity p1, Vector3 p2, float p3, int p4, float p5, BOOL p6, BOOL p7, BOOL p8, BOOL p9, BOOL p10);
 ```
 
 ## Parameters

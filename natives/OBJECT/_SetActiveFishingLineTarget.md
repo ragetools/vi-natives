@@ -24,6 +24,6 @@ void _SET_ACTIVE_FISHING_LINE_TARGET(Entity p0, Entity p1, float p2, float p3);
  "return_cells": 0,
  "estimate": "OBJECT::_SET_ACTIVE_FISHING_LINE_TARGET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (rod entity or ped, entity, float, float) -> 144a98e00 (object, or a ped's weapon object), weapon component 14523f870, extension 0xF8C4FCF4 (the fishing-rod extension of _SET_FISHING_ROD_FLAGS), 142553e40 stores the second entity at +0x88 with the floats; fishing script (FISHING_BAIT); must sort below SET_AIRCRAFT_; the model's estimate"
+ "estimate_evidence": "(rod or ped, entity, float, float) -> 144a98e00 (object or the ped's weapon object), weapon component 14523f870 and the fishing-rod extension shared with _SET_FISHING_BAIT; one shared.story000 call"
 }
 ```

@@ -1,16 +1,16 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _UNREGISTER_DOOR_EVENT_HANDLER
 
 ```c
 // 0xCBD31FB762AAE2C8
-void _UNREGISTER_DOOR_EVENT_HANDLER(Any p0);
+void _UNREGISTER_DOOR_EVENT_HANDLER(Any door);
 ```
 
 ## Parameters
-* **p0**:
+* **door**:
 
 ## Research
 ```json
@@ -19,8 +19,6 @@ void _UNREGISTER_DOOR_EVENT_HANDLER(Any p0);
  "calls": 41,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "OBJECT::_UNREGISTER_DOOR_EVENT_HANDLER",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (64-bit door id): 0x142c17070 -> 0x140bed0c0 removes the entry from list DAT_147c22a40 that adder 0x8D486C72956C89A0 fills; dispatched by 0x145ec5080 (door +0x27 count, entity +0x2c); event unknown"
+ "evidence": "(door id) 0x143cdb3b0 resolves the door, decrements handler count +0x27 and removes the script entry from list 0x147c229d0; sibling of 0x8508 and the door flag/open-ratio unregisters; scripts pass _GET_DOOR_FROM_HASH | third blind reading agrees: _UNREGISTER_DOOR_CLOSED_HANDLER"
 }
 ```

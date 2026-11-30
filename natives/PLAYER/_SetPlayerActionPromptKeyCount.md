@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_PROMPT_KEY_COUNT(int p0, int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_KEY_COUNT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (action,int) -> FUN_144511490 cancels command type 0xfecd3795 and queues vtable 0x146625c30 {int}; callers pass 16/28; a prompt input mode, parameter unknown"
+ "estimate_evidence": "FUN_144511490 cancels option type 0xfecd3795 and queues command 0x146625c30 {int} on the action; moneykidnap passes 16 or 28; a prompt input mode, parameter meaning unknown"
 }
 ```

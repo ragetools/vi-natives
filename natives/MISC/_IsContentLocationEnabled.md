@@ -23,6 +23,6 @@ BOOL _IS_CONTENT_LOCATION_ENABLED(int p0);
  "return_cells": 1,
  "estimate": "MISC::_IS_CONTENT_LOCATION_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: kept: entry byte +0x28 of the 0x149e25070 table (flag 0); ids resolve to mtl_mud, ft_motel_shop, com_mech_intr, clb_party; bracket IS_CINEMATIC_CAM_SHAKING..IS_DOOR_CLOSED; engine word for the table not found (manager vtable 0x1463a1f60 has no RTTI)"
+ "estimate_evidence": "Content-location table DAT_149e25070 (0xd10 entries) lookup by hash, reads an entry flag byte; scripts do if this(h)==0 then 0x4800(h,1), a check-then-set pair on locations such as gym/motel/club"
 }
 ```

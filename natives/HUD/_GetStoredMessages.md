@@ -25,6 +25,6 @@ Any _GET_STORED_MESSAGES(int p0, int p1, int p2);
  "return_cells": 1,
  "estimate": "HUD::_GET_STORED_MESSAGES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_142f6fb40(DAT_149e24dc8, from, to, type): walks the same 100-entry ring and returns a script array of entry objects (FUN_140aeb590; FUN_1414a2400 copies each 16-byte entry), type 0 takes all; gamemodes reads them newest first into a log list (types 2/3/4 boxed by 0x14EE); sorts after the count getter"
+ "estimate_evidence": "FUN_1444f4ee0(from, to, type): walks the same 100-entry ring (+0xd0, head +0x714, count +0x718) and returns a script array of 16-byte entries, filtered by type (or 5) when type != 0; gamemodes calls it after 0xF568 counts."
 }
 ```

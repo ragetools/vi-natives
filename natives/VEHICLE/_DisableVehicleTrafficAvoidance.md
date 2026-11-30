@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2028E822EB5D2B44
-void _DISABLE_VEHICLE_TRAFFIC_AVOIDANCE(Entity p0, BOOL p1);
+void _DISABLE_VEHICLE_TRAFFIC_AVOIDANCE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _DISABLE_VEHICLE_TRAFFIC_AVOIDANCE(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_DISABLE_VEHICLE_TRAFFIC_AVOIDANCE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) toggles bit 28 of +0x10 of the driver-AI component 0x30011 (144e24670) with a change callback, same pattern as SET_VEHICLE_WILL_FORCE_OTHER_VEHICLES_TO_STOP (bit 9); set while the vehicle is inside a volume; follows the DISABLE_VEHICLE_* run (listed as SET_DISABLE_*) so DISABLE_ is the likely verb; noun guessed"
+ "estimate_evidence": "Toggles bit 28 of +0x10 of the driver-AI component (144e24670) with change event 0x1c; scripts set it with SET_VEHICLE_IS_RACING on chase vehicles and toggle it by whether the vehicle is inside a volume."
 }
 ```

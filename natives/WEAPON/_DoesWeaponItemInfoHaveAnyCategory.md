@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x053DFCF9204C3328
-BOOL _DOES_WEAPON_ITEM_INFO_HAVE_ANY_CATEGORY(int p0, Any* p1, int p2);
+BOOL _DOES_WEAPON_ITEM_INFO_HAVE_ANY_CATEGORY(int p0, Any p1, int p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _DOES_WEAPON_ITEM_INFO_HAVE_ANY_CATEGORY(int p0, Any* p1, int p2);
  "return_cells": 1,
  "estimate": "WEAPON::_DOES_WEAPON_ITEM_INFO_HAVE_ANY_CATEGORY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventory id, item key, int flags) -> bool: same inventory and item lookup as 0xC125, then 144aa9d50 on item+0x78 (weapon info): flag 1 weapon tag 1, flag 2 1401ea7b0, flag 4 weapon tag 0x22 (tag bitset 1450e1330); scripts pass 4 and 1 beside GET_WEAPONTYPE_GROUP and IS_WEAPON_A_GUN"
+ "estimate_evidence": "Same inventory and item lookup as 0xC125, but tests the item's weapon info (+0x78) with 144aa9d50 against flags; scripts call it with flag 4 after IS_WEAPON_RIFLE or a group_rifle check, the inventory id from _INVENTORY_GET_INVENTORY_ID_FROM_PED."
 }
 ```

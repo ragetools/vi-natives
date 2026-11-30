@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD9461ED4177AB5BC
-void OPEN_SEQUENCE_TASK(Any* p0);
+void OPEN_SEQUENCE_TASK(int* p0);
 ```
 
 ## Parameters

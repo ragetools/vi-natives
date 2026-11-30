@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1EBDCA38FB69A046
-BOOL IS_PROJECTILE_TYPE_IN_AREA(Vector3 p0, Vector3 p1, unsigned int p2, BOOL p3);
+BOOL IS_PROJECTILE_TYPE_IN_AREA(Vector3 p0, Vector3 p1, Hash p2, BOOL p3);
 ```
 
 ## Parameters

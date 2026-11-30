@@ -1,16 +1,16 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GRANT_INTERACTION
 
 ```c
 // 0x1E2183CFA8476A5B
-void _GRANT_INTERACTION(int p0);
+void _GRANT_INTERACTION(int interaction);
 ```
 
 ## Parameters
-* **p0**:
+* **interaction**:
 
 ## Research
 ```json
@@ -19,8 +19,6 @@ void _GRANT_INTERACTION(int p0);
  "calls": 843,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_GRANT_INTERACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction handle): clears bit 1 of +0x8C; counterpart of 0xE269; scripts call it once _GET_HAS_INTERACTION_BEEN_COMPLETED of the previous step holds; verb invented"
+ "evidence": "(interaction) -> clears bit 1 of +0x8C of the interaction (class 0xD5CBB7E8); scripts call it when the ped is alive and not in a vehicle, and 0xE269 (sets it) otherwise. Verb invented. | third blind reading agrees: _GRANT_INTERACTION"
 }
 ```

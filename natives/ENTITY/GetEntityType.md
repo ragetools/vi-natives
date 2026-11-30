@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5B994B1F68096953
-unsigned int GET_ENTITY_TYPE(Entity p0);
+Hash GET_ENTITY_TYPE(Entity p0);
 ```
 
 ## Parameters

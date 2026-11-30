@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x988D727BD996A138
-void SET_RAGDOLL_BLOCKING_FLAGS(Entity p0, int p1);
+void SET_RAGDOLL_BLOCKING_FLAGS(Ped p0, int p1);
 ```
 
 ## Parameters

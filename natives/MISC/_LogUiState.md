@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB632FA114CF4ED4F
-void _LOG_UI_STATE(Any* p0);
+void _LOG_UI_STATE(Any p0);
 ```
 
 ## Parameters

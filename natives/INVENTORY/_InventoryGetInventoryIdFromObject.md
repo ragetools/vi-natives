@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x406BB357E4B54984
-int _INVENTORY_GET_INVENTORY_ID_FROM_OBJECT(Entity p0);
+int _INVENTORY_GET_INVENTORY_ID_FROM_OBJECT(Object p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xB6EC5FB8C59A0B7B
-int _COLLECTABLE_CATEGORY_GET_NUM_TURNED_IN(unsigned int p0, unsigned int p1);
+int _COLLECTABLE_CATEGORY_GET_NUM_TURNED_IN(Hash p0, Hash p1);
 ```
 
 ## Parameters

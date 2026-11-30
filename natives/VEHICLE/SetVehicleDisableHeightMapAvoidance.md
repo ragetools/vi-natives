@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x4BBD850EEB898E4A
-void SET_VEHICLE_DISABLE_HEIGHT_MAP_AVOIDANCE(Entity p0, BOOL p1);
+void SET_VEHICLE_DISABLE_HEIGHT_MAP_AVOIDANCE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

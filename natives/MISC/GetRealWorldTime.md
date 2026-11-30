@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7F4740FDD1FC90FB
-unsigned int GET_REAL_WORLD_TIME();
+Hash GET_REAL_WORLD_TIME();
 ```
 
 ## Return value

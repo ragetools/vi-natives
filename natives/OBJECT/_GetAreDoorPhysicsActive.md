@@ -23,6 +23,6 @@ BOOL _GET_ARE_DOOR_PHYSICS_ACTIVE(Any p0);
  "return_cells": 1,
  "estimate": "OBJECT::_GET_ARE_DOOR_PHYSICS_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (door id 64-bit) -> bool: FUN_143ce3230 = door record (FUN_140686700) byte +0x37 (after flags dword +0x34); scripts test it right after _SET_DOOR_OPEN_RATIO(door, -1.0, 1, 0) before setting door flag structs; must sort before GET_CAM_COORD so it cannot take the GET_DOOR_ vocabulary; meaning of +0x37 unresolved"
+ "estimate_evidence": "Door record (FUN_140686700) byte +0x37; club scripts test it after _SET_DOOR_OPEN_RATIO(door,-1,1,0) before setting door flags 0x01000000."
 }
 ```

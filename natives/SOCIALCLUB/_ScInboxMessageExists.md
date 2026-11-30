@@ -1,6 +1,6 @@
 ---
 ns: SOCIALCLUB
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SC_INBOX_MESSAGE_EXISTS
 
@@ -21,8 +21,6 @@ BOOL _SC_INBOX_MESSAGE_EXISTS(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "SOCIALCLUB::_SC_INBOX_MESSAGE_EXISTS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (message Guid) -> 143240140: find by Guid (14323eb60) and the availability test 143240180 used before every claim; one caller loops past Guids for which it is true"
+ "evidence": "143240140: finds the message by Guid, checks its feed and the availability/flag masks (+0x75c) and child messages; one caller breaks out when a non-empty Guid fails it. | blind second reading: _SC_INBOX_MESSAGE_IS_READ"
 }
 ```

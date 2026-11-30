@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x86DCF03D57F755E2
-BOOL IS_PED_SITTING_IN_VEHICLE(Entity p0, Entity p1);
+BOOL IS_PED_SITTING_IN_VEHICLE(Ped p0, Vehicle p1);
 ```
 
 ## Parameters

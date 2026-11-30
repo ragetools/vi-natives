@@ -1,17 +1,17 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_SHOP_TYPES_FOR_VEHICLE_ITEM
 
 ```c
 // 0xE9DBC6AEE3CA9477
-void _GET_SHOP_TYPES_FOR_VEHICLE_ITEM(int p0, Any* p1);
+void _GET_SHOP_TYPES_FOR_VEHICLE_ITEM(int vehicleItem, Any* outTypes);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **vehicleItem**:
+* **outTypes**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _GET_SHOP_TYPES_FOR_VEHICLE_ITEM(int p0, Any* p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "VEHICLE::_GET_SHOP_TYPES_FOR_VEHICLE_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle item, &array) -> 144aaca30: vehicle item table DAT_14a922f20, info +0x10 -> 142a60f90 (+0xb8) 44-bit set, set indices into an array; callers pass _GET_CURRENT_VEHICLE_ITEM and map indices to location types for the nearest-location search; FOR_MOD_ITEM sorts before FOR_VEHICLE_ITEM"
+ "evidence": "Vehicle item table DAT_14a922f20, info +0xb8 44-bit set copied as indices into array; callers pass it with entity coords to a find-nearest helper, empty list -> 'not available' text. Twin of EDF4. | third blind reading agrees: _GET_SHOP_TYPES_FOR_VEHICLE_SETUP"
 }
 ```

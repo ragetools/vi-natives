@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9A7476CB0B95515E
-unsigned int _GET_WEAPON_CATEGORY_FROM_GUID(int p0, Any* p1);
+Hash _GET_WEAPON_CATEGORY_FROM_GUID(int p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ unsigned int _GET_WEAPON_CATEGORY_FROM_GUID(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "WEAPON::_GET_WEAPON_CATEGORY_FROM_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventory id, &guid) -> 0/1/2/4: map DAT_14a922bd8 by inventory id (from _INVENTORY_GET_INVENTORY_ID_FROM_PED), weapon item by GUID (1410ff7b0, 140c59a70), 144aa9d50 tests weapon tag 1 (1450e1330), a group check (+0x40), tag 0x22; the script acts when it is 4 and the ped is not shooting"
+ "estimate_evidence": "Inventory map DAT_14a922bd8 by id (from _INVENTORY_GET_INVENTORY_ID_FROM_PED), weapon item by GUID, returns 1/2/4 by which weapon tag bit 144aa9d50 finds, else 0; script compares with 4."
 }
 ```

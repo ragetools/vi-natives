@@ -24,6 +24,6 @@ BOOL _SET_AMBIENT_EMITTER_RADIO_FADE_TIME(int p0, int p1);
  "return_cells": 1,
  "estimate": "AUDIO::_SET_AMBIENT_EMITTER_RADIO_FADE_TIME",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (emitter hash, int ms) -> bool: ddb type-0 object (140194450), owner 8; int < 0 -> 142470730 clears, else 1424700a0 sets the int field 144c05810 also writes; scripts pass 0 and 2000; emitter family of 0D4C/C7AD; field meaning guessed"
+ "estimate_evidence": "resolves a data object by hash (140194450, as SET_AMBIENT_ZONE_STATE), owner 8; ms < 0 clears (142470730) else sets an int field on its instances (1424700a0); returns found; scripts pass 0 and 2000"
 }
 ```

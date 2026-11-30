@@ -22,6 +22,6 @@ void _OVERRIDE_NEXT_GAMEPLAY_CAM_HEADING_AND_PITCH(float p0, float p1);
  "return_cells": 0,
  "estimate": "CAMERA::_OVERRIDE_NEXT_GAMEPLAY_CAM_HEADING_AND_PITCH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (float heading, float): heading wrapped to -pi..pi stored at 0x1476d4bf4, second float at 0x1476d4bf8 (switch manager block); reader 1442757d0 copies it into a camera's +0x470/+0x480/+0x1b8; scripts pass (-0.5, pi/2) and (0.91, pi/2) at mission starts; bracket OVERRIDE_LODSCALE_THIS_FRAME..PED_HAS_USE_SCENARIO_TASK, twin of 0x712B"
+ "estimate_evidence": "Wraps the heading to -pi..pi and stores it and the second float (pi/2 or 0 from scripts) at 1476d4bf4/bf8 in the switch manager block; a reader copies them into a gameplay camera"
 }
 ```

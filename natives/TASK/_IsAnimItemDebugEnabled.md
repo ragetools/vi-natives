@@ -20,6 +20,6 @@ int _IS_ANIM_ITEM_DEBUG_ENABLED();
  "return_cells": 1,
  "estimate": "TASK::_IS_ANIM_ITEM_DEBUG_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 0: constant-0 stub (no Ghidra function; bytes MOV qword [ret],0; RET); B407AF85 branches on == 0; siblings 0x883D8E17 (0) and 0x883D8E18 (1)"
+ "estimate_evidence": "stub: MOV qword [ret],0; RET (constant 0); script branches on == 0; siblings 0x883D8E17 (0) and 0x883D8E18 (1) in the anim-item group"
 }
 ```

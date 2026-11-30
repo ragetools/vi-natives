@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE2C0533AD878339E
-BOOL _UI_PROMPT_IS_JUST_PRESSED(int p0);
+BOOL _UI_PROMPT_IS_JUST_PRESSED(Prompt p0);
 ```
 
 ## Parameters

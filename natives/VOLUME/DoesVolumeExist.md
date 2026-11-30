@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x124CCD5C6D5872F4
-BOOL DOES_VOLUME_EXIST(int p0);
+BOOL DOES_VOLUME_EXIST(Volume p0);
 ```
 
 ## Parameters

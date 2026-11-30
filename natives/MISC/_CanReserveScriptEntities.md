@@ -23,6 +23,6 @@ BOOL _CAN_RESERVE_SCRIPT_ENTITIES(int p0);
  "return_cells": 1,
  "estimate": "MISC::_CAN_RESERVE_SCRIPT_ENTITIES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int count) -> bool: FUN_141642a70 returns (count + DAT_14a922f10->+0x64 + DAT_14a4aca50) < 101; scripts call it with an item count right before allocating that many entries and spawning entities; the pool is not identified"
+ "estimate_evidence": "(int count) -> bool: FUN_141642a70 returns count + DAT_14a922f10->+0x64 + DAT_14a4aca50 < 101, a capacity check against a limit of 100; worldevents calls it with an item count before allocating that many entries; pool identity guessed"
 }
 ```

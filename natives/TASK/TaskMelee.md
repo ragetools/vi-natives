@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4C72E4F5B7D3662F
-int TASK_MELEE(Any* p0);
+int TASK_MELEE(Any p0);
 ```
 
 ## Parameters

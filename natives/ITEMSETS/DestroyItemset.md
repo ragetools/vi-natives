@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEFAB646D8ED43960
-void DESTROY_ITEMSET(int p0);
+void DESTROY_ITEMSET(ScrHandle p0);
 ```
 
 ## Parameters

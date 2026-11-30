@@ -21,6 +21,6 @@ void _UNREGISTER_TAGGED_AREA_ALLOWANCES_FOR_PED(int p0);
  "return_cells": 0,
  "estimate": "MISC::_UNREGISTER_TAGGED_AREA_ALLOWANCES_FOR_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: renamed for order (see 3416); code unchanged: removes every entity-list entry (+8/+0x10) of the requester; pairs with 0x73AF"
+ "estimate_evidence": "143c1c240: for a nonzero requester hash gets manager 0x1452005b0(0x9c) and removes every entry of that requester; scripts pass GET_HASH_OF_THIS_SCRIPT_NAME at cleanup; pairs with 0x7BC0 (requester, entity). Exact noun a guess."
 }
 ```

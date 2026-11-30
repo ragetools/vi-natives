@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _ENABLE_PED_GROUP_INDEPENDENCE
 
 ```c
 // 0xAF4381759A6B481F
-void _ENABLE_PED_GROUP_INDEPENDENCE(Entity p0);
+void _ENABLE_PED_GROUP_INDEPENDENCE(Ped p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _ENABLE_PED_GROUP_INDEPENDENCE(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PED::_ENABLE_PED_GROUP_INDEPENDENCE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped CPed) -> 143c34550: builds a membership key (144f92f10), finds the collection (1404df9f0) and removes the ped from its member list (1404dfa50 -> 144153660, count +0xc, items +0x10), then 1450422a0; one call, right after REMOVE_PED_FROM_GROUP; must sort ENABLE_ENTITYMASK..CBF6; wording a guess"
+ "evidence": "builds a membership key for the ped, finds its collection (as CREATE_GROUP's lookup) and removes the ped from its member list, then releases the key; called right after REMOVE_PED_FROM_GROUP in a law aftermath script | blind second reading: _ENABLE_GROUP_BEHAVIOR_FOR_PED"
 }
 ```

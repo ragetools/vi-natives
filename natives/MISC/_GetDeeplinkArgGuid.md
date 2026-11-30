@@ -24,6 +24,6 @@ BOOL _GET_DEEPLINK_ARG_GUID(int p0, Any p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_DEEPLINK_ARG_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key, &out) -> found: same argument store, 1429304d0 converts through 143dfd980 into a 16-byte value the script turns into a 20-byte struct; type order BOOL < GUID < HASH < INT as in the collectable getters"
+ "estimate_evidence": "Same argument store as 0x9887; 1429304d0 converts the text through 143dfd980 into a 16-byte value the script turns into a 20-byte struct; returns found. Second of the four typed getters (BOOL < GUID < HASH < INT)."
 }
 ```

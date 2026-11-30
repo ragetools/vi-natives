@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB8EC41AD9BE24AB8
-void _TAG_CLEANUP_SCOPE_LIST_WITH_FILTER(unsigned int p0, int p1, int p2, Any p3, Any p4, Any p5, Any p6);
+void _TAG_CLEANUP_SCOPE_LIST_WITH_FILTER(Hash p0, int p1, int p2, Any p3, Any p4, Any p5, Any p6);
 ```
 
 ## Parameters

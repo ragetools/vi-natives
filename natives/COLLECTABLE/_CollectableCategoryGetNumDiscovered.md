@@ -1,17 +1,17 @@
 ---
 ns: COLLECTABLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _COLLECTABLE_CATEGORY_GET_NUM_DISCOVERED
 
 ```c
 // 0x77594609CC7DA58C
-int _COLLECTABLE_CATEGORY_GET_NUM_DISCOVERED(unsigned int p0, int p1);
+int _COLLECTABLE_CATEGORY_GET_NUM_DISCOVERED(Hash category, int subcategory);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **category**:
+* **subcategory**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ int _COLLECTABLE_CATEGORY_GET_NUM_DISCOVERED(unsigned int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "COLLECTABLE::_COLLECTABLE_CATEGORY_GET_NUM_DISCOVERED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (category, subcategory) -> int: 143cea200 returns vfunc +0x108 of 1412d1fc0(cat, sub) (NUM_FOUND uses +0x80, NUM_TURNED_IN +0xa0); one call tests (0x715E7F2C, 0) <= 0 before starting content; which count is a guess"
+ "evidence": "143cea200 finds the (category, subcategory) record with the lookup _COLLECTABLE_CATEGORY_GET_COUNT uses and returns its vfunc +0x108 count, a counter beside NUM_FOUND (+0x80) and NUM_TURNED_IN; the one script tests > 0. | third blind reading agrees: _COLLECTABLE_CATEGORY_GET_NUM_DISCOVERED"
 }
 ```

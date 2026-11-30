@@ -23,6 +23,6 @@ void _UPDATE_VISUAL_STATE_ON_ENTITY(Entity p0, Any p1, BOOL p2);
  "return_cells": 0,
  "estimate": "ENTITY::_UPDATE_VISUAL_STATE_ON_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: unchanged: entity, 64-bit hash, bool -> swiss table DAT_147661240 keyed by entity handle; 0xCC0AED87BEF84057 and the other 64-bit literals do not resolve in names-text64; real bracket UPDATE_PARTICLE_FX_LOOPED_SCALE..USE_PARTICLE_FX_ASSET"
+ "estimate_evidence": "Entity handle key into a swiss table under the entity render lock; 64-bit state hashes passed per variant, followed by _SET_ENTITY_LIGHTS_ENABLED; also used on a cellphone object."
 }
 ```

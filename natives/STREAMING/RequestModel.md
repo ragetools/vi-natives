@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9DB903CF05D701C5
-void REQUEST_MODEL(unsigned int p0, BOOL p1);
+void REQUEST_MODEL(Hash p0, BOOL p1);
 ```
 
 ## Parameters

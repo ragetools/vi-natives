@@ -20,6 +20,6 @@ BOOL _IS_MISSION_HUD_ITEM_VISIBLE();
  "return_cells": 1,
  "estimate": "HUD::_IS_MISSION_HUD_ITEM_VISIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: 1444d1670 reads mission HUD DAT_149e24de0 byte +0x197 (model +0x18f, binding +0x98, the flag 0xE7D98FE45D1F8AA9 sets) when the HUD is in mode 1/0; one site gates a timer check on it"
+ "estimate_evidence": "() -> bool: 1444d1670 reads mission HUD DAT_149e24de0 byte +0x197 when +0x1bc==1 and owner +0x1b8==0 (same object as _RELEASE_MISSION_HUD); basketball script tests it with a timer before calling setter 0xE7D9(0). Field meaning guessed."
 }
 ```

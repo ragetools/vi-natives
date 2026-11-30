@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x86627FEF930149FE
-void _SET_DIRECTOR_HINT_PED(int p0, Entity p1);
+void _SET_DIRECTOR_HINT_PED(int p0, Ped p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_DIRECTOR_HINT_PED(int p0, Entity p1);
  "return_cells": 0,
  "estimate": "CAMERA::_SET_DIRECTOR_HINT_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int, ped) -> void: 144210b60 on the gameplay camera director (145073c10) writes u16 +0xbfc and tracks the ped at +0xc00; every site is if IS_GAMEPLAY_HINT_ACTIVE (+0xbfa) then this(0, null); sorts between 0xC3A4 and _SET_DOOR_FLAG"
+ "estimate_evidence": "On the gameplay camera director (145073c10) writes u16 +0xbfc and swaps the tracked ped ref at +0xc08; every site calls it (0, null) when IS_GAMEPLAY_HINT_ACTIVE."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0D705C30D6E46F42
-Any _REQUEST_OUTFIT_FROM_PED(Entity p0, int p1, Any p2, int p3);
+Any _REQUEST_OUTFIT_FROM_PED(Ped p0, int p1, Any p2, int p3);
 ```
 
 ## Parameters

@@ -21,6 +21,6 @@ void _REMOVE_HASHED_REQUEST(int p0);
  "return_cells": 0,
  "estimate": "MISC::_REMOVE_HASHED_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (enum hash) -> under lock 0x149e40d98, FUN_140a0f4b0 finds an entry in table 0x149e40c58 and FUN_142e855e0(entry, 0) stops it; 0x4EB19B40E527C81E (lookup != 0) guards it in scripts; subsystem not identified; must sort before REMOVE_PED_DEFENSIVE_AREA"
+ "estimate_evidence": "Under lock 0x149e40d98 finds entry by hash in table 0x149e40c58 and stops it with FUN_142e855e0(entry,0); scripts pass enum hashes converted to int when a flag bit is set."
 }
 ```

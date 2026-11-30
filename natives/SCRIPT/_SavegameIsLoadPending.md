@@ -20,6 +20,6 @@ BOOL _SAVEGAME_IS_LOAD_PENDING();
  "return_cells": 1,
  "estimate": "SCRIPT::_SAVEGAME_IS_LOAD_PENDING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: returns DAT_149df77c0, set to 1 by state machine 142afe850 (states +0x7c 2/3) and read by 1406ae8c0; scripts skip player-character checks while it is set; words invented"
+ "estimate_evidence": "Returns global 149df77c0, set by a load state machine (142afe850); bankheistfinale and shared skip player-character checks and the 0x32F9 query while it is set; wording guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xFCD1F30D09AB4611
-void _NETWORK_SPAWN_SEARCH_GET_RESULT(int p0, int p1, Any* p2);
+void _NETWORK_SPAWN_SEARCH_GET_RESULT(int p0, int p1, Vector3* p2);
 ```
 
 ## Parameters

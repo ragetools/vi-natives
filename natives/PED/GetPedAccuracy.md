@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1343F329C80B52A9
-int GET_PED_ACCURACY(Entity p0);
+int GET_PED_ACCURACY(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x0FF237CD046BCD0F
-void SET_VEHICLE_CAN_LEAK_PETROL(Entity p0, BOOL p1);
+void SET_VEHICLE_CAN_LEAK_PETROL(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

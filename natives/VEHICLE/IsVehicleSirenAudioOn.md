@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0xC32047AEEAF9E21B
-BOOL IS_VEHICLE_SIREN_AUDIO_ON(Entity p0);
+BOOL IS_VEHICLE_SIREN_AUDIO_ON(Vehicle p0);
 ```
 
 ## Parameters

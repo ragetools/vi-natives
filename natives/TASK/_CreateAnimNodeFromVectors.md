@@ -27,6 +27,6 @@ Any _CREATE_ANIM_NODE_FROM_VECTORS(Vector3 p0, Vector3 p1, float p2, float p3, B
  "return_cells": 1,
  "estimate": "TASK::_CREATE_ANIM_NODE_FROM_VECTORS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vector, vector, int, int, bool) -> node: 142130d70 builds a 0xa0-byte node (vtable 14669eda8) from two vectors scaled by 1/32 and two ints; B407AF85 sets it as parameter 0xD5FA479C; meaning guessed"
+ "estimate_evidence": "(vector, vector, 2 values, bool) -> 142130d70 builds a 0xa0-byte node (vtable 14669eda8) from the two vectors scaled by 1/32; used as an anim parameter node"
 }
 ```

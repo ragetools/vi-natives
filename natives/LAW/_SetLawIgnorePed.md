@@ -1,17 +1,17 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_LAW_IGNORE_PED
 
 ```c
 // 0x3C5C1656AED113D2
-void _SET_LAW_IGNORE_PED(Entity p0, BOOL p1);
+void _SET_LAW_IGNORE_PED(Ped p0, BOOL toggle);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **toggle**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_LAW_IGNORE_PED(Entity p0, BOOL p1);
  "calls": 17,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_SET_LAW_IGNORE_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, bool): FUN_143e960e0 sets bit 26 of ped law component +0x10; scripts clear it on tagged peds next to 0x8A9E; meaning unread; between _SET_ITEM_PROMPT_INFO_REQUEST and _SET_LOOT_CASH_AMOUNT"
+ "evidence": "143e960e0 sets/clears bit 26 of +0x10 of the ped law component (1420a0320); airportheistfinale and robberdeathambush set it on tagged perschar peds beside config flags; meaning unread | third blind reading agrees: _SET_LAW_IGNORE_PED"
 }
 ```

@@ -1,20 +1,20 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-medium
 ---
 ## _INSTRUCT_ELEVATOR_TO_HOLD
 
 ```c
 // 0x5AA9D48EB12EA410
-void _INSTRUCT_ELEVATOR_TO_HOLD(int p0, int p1, BOOL p2, float p3, int p4);
+void _INSTRUCT_ELEVATOR_TO_HOLD(int elevator, Hash requester, BOOL toggle, float duration, int floor);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
-* **p3**:
-* **p4**:
+* **elevator**:
+* **requester**:
+* **toggle**:
+* **duration**:
+* **floor**:
 
 ## Research
 ```json
@@ -23,6 +23,7 @@ void _INSTRUCT_ELEVATOR_TO_HOLD(int p0, int p1, BOOL p2, float p3, int p4);
  "calls": 142,
  "arg_cells": 5,
  "return_cells": 0,
+ "evidence": "143c1e410: request type 2 into the elevator request list (same path as the other three request natives); scripts clear it next to C2C6/E383/_CLEAR_ELEVATOR_QUEUE. HOLD is a guess for type 2.",
  "estimate": "MISC::_INSTRUCT_ELEVATOR_TO_HOLD",
  "estimate_confidence": "low",
  "estimate_evidence": "confidence:low: unchanged: request type 2; the meaning of type 2 is a guess"

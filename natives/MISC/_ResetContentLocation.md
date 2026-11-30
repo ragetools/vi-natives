@@ -21,6 +21,6 @@ void _RESET_CONTENT_LOCATION(int p0);
  "return_cells": 0,
  "estimate": "MISC::_RESET_CONTENT_LOCATION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location hash) -> void: 142f6d330 looks the location up (141522d20) and re-evaluates it with 140314900(DAT_149e24fe0, loc, 0, 0, 0), the refresh _ADD_CONTENT_LOCATION_TAG ends with; called at script cleanup; REFRESH would not sort, RESET does"
+ "estimate_evidence": "Finds the content location record in 0x149e25070 and re-evaluates it with FUN_140314900(mgr, loc, 0,0,0), the refresh _ADD_CONTENT_LOCATION_TAG ends with; introprison passes Hash(\"int_priso\")."
 }
 ```

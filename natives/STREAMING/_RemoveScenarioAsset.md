@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x35A5067AB1222616
-BOOL _REMOVE_SCENARIO_ASSET(unsigned int p0);
+BOOL _REMOVE_SCENARIO_ASSET(Hash p0);
 ```
 
 ## Parameters

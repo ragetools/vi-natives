@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CAN_PED_PICK_UP_ITEM_BY_HASH
 
 ```c
 // 0x249E9AA3C3874C8E
-BOOL _CAN_PED_PICK_UP_ITEM_BY_HASH(Entity p0, int p1);
+BOOL _CAN_PED_PICK_UP_ITEM_BY_HASH(Ped p0, Hash item);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **item**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _CAN_PED_PICK_UP_ITEM_BY_HASH(Entity p0, int p1);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_CAN_PED_PICK_UP_ITEM_BY_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, hash) -> bool: 144bef020: 143048370(DAT_14ab7f988, hash) gives a definition index, 144beef50 runs 141b472d0(ped, 0, def) and the flag 0x18 test; sorts between 0xFA97 and 0x8867"
+ "evidence": "hash -> carriable definition index in DAT_14ab7f988 (143048370), then the same 141b472d0(ped, 0, def) and flag 0x18 test as 0x8867; one gamemodes call for the player | blind second reading: _CAN_PED_PICK_UP_CARRIABLE_BY_HASH"
 }
 ```

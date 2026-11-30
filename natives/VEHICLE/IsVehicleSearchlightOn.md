@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x75184D8663916D1F
-BOOL IS_VEHICLE_SEARCHLIGHT_ON(Entity p0);
+BOOL IS_VEHICLE_SEARCHLIGHT_ON(Vehicle p0);
 ```
 
 ## Parameters

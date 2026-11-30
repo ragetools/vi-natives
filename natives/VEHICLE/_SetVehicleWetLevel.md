@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9042E078A5544F60
-void _SET_VEHICLE_WET_LEVEL(Entity p0, float p1);
+void _SET_VEHICLE_WET_LEVEL(Vehicle p0, float p1);
 ```
 
 ## Parameters

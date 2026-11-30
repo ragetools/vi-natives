@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x478CCB452B238A2B
-Entity _TAG_GET_WEAPON_PICKUP(unsigned int p0);
+Entity _TAG_GET_WEAPON_PICKUP(Hash p0);
 ```
 
 ## Parameters

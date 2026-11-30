@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x44910DF88ADCA835
-void _SET_VEHICLE_ARTICULATED_JOINT_LIMITS(Entity p0, int p1, float p2, float p3);
+void _SET_VEHICLE_ARTICULATED_JOINT_LIMITS(Vehicle p0, int p1, float p2, float p3);
 ```
 
 ## Parameters

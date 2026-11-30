@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xEA2BB98924C11E6C
-void _REMOVE_PED_WEAPONS_OF_TYPE(Entity p0, int p1, unsigned int p2);
+void _REMOVE_PED_WEAPONS_OF_TYPE(Ped p0, int p1, Any p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB633BC1D754048F3
-BOOL HAS_OBJECT_BEEN_BROKEN(Entity p0, BOOL p1);
+BOOL HAS_OBJECT_BEEN_BROKEN(Object p0, BOOL p1);
 ```
 
 ## Parameters

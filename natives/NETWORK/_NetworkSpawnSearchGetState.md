@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x98DD817C6CDB3EDC
-unsigned int _NETWORK_SPAWN_SEARCH_GET_STATE(int p0);
+Hash _NETWORK_SPAWN_SEARCH_GET_STATE(int p0);
 ```
 
 ## Parameters

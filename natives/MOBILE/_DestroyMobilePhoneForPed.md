@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x90BBF18029130F9D
-void _DESTROY_MOBILE_PHONE_FOR_PED(Entity p0, BOOL p1, BOOL p2);
+void _DESTROY_MOBILE_PHONE_FOR_PED(Ped p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

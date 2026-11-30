@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6CAB093019D8AB2F
-int _GET_DRIVER_SEAT_INDEX(Entity p0);
+int _GET_DRIVER_SEAT_INDEX(Vehicle p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7EB09FAAF802E5F4
-void UNPIN_INTERIOR(int p0);
+void UNPIN_INTERIOR(Interior p0);
 ```
 
 ## Parameters

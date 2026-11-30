@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x648EE3CB2A7716DB
-BOOL _DOES_VARIATION_FILTER_MATCH_PED(Entity p0, Any* p1);
+BOOL _DOES_VARIATION_FILTER_MATCH_PED(Ped p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _DOES_VARIATION_FILTER_MATCH_PED(Entity p0, Any* p1);
  "return_cells": 1,
  "estimate": "PED::_DOES_VARIATION_FILTER_MATCH_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, filter struct) -> bool: FUN_144beccc0 builds a query from the struct (+8 type 0/1, +0xc enum 1..5 -> bit, +0x10 index into DAT_1466e54d4, hash lists +0x18/+0x20/+0x28) and tests it on the ped info comp FUN_144e59150; script loops over hashes until one matches; what the filter selects is unknown"
+ "estimate_evidence": "builds a query from a script struct (+8 gender 0/1, +0xc enum 1..5, +0x10 index, hash lists +0x18/+0x20/+0x28) and tests the ped's info against it; scripts fill gender from IS_PED_MALE and tags like 'shouter'"
 }
 ```

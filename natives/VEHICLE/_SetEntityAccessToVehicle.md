@@ -23,6 +23,6 @@ void _SET_ENTITY_ACCESS_TO_VEHICLE(Entity p0, Entity p1, int p2);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_ENTITY_ACCESS_TO_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, entity, int) ensures component 0x3000A (FUN_144dc4490), FUN_144dc43e0 adds or updates {entity id, value, priority 2} in the per-entity list +0x3C04; values 1..10 match lock statuses; sorts REQUEST_WEAPON_HIGH_DETAIL_MODEL..SET_PED_DROPS_INVENTORY_WEAPON; no list name fits"
+ "estimate_evidence": "Ensures vehicle component 0x3000A then adds/updates {entity, value, priority 2} in its per-entity list; scripts pass lock-state values 1..10 (as SET_VEHICLE_DOORS_LOCKED) per other vehicle/ped; 496 call sites."
 }
 ```

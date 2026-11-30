@@ -1,17 +1,17 @@
 ---
 ns: COLLECTABLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _COLLECTABLE_GET_REWARD_FOR_TYPE
 
 ```c
 // 0xF591D61635435CB3
-int _COLLECTABLE_GET_REWARD_FOR_TYPE(int p0, int p1);
+int _COLLECTABLE_GET_REWARD_FOR_TYPE(Hash collectable, Hash type);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **collectable**:
+* **type**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ int _COLLECTABLE_GET_REWARD_FOR_TYPE(int p0, int p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "COLLECTABLE::_COLLECTABLE_GET_REWARD_FOR_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (collectable, hash) -> int: record vfunc +0x48 (bool) then vfunc +0x50(&out, hash); the one call passes a hash read from the collectable's data (key 0x9E1CD88E, enum type 30535) and hands the result to a reward/notification struct; noun a guess, bracket _COLLECTABLE_GET_NUM_FOUND..COLLECTABLE_GET_SUBCATEGORY"
+ "evidence": "143ce9dd0 resolves the collectable record; if its vfunc +0x48 is true it calls vfunc +0x50(&out, type) and returns the value, else 0; the one call precedes _COLLECTABLE_INCREMENT_NUM_FOUND_WITH_FLAG. | third blind reading agrees: _COLLECTABLE_GET_REWARD"
 }
 ```

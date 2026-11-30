@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x50DA6AD7E0691AF6
-void SET_VEHICLE_BRAKE_LIGHTS(Entity p0, BOOL p1);
+void SET_VEHICLE_BRAKE_LIGHTS(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

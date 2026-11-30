@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9EA3CC21ABE47A89
-BOOL SET_VOLUME_COORDS(int p0, Vector3 p1);
+BOOL SET_VOLUME_COORDS(Volume p0, Vector3 p1);
 ```
 
 ## Parameters

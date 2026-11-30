@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7EBB327E03C24663
-void SET_PED_DEFENSIVE_AREA_VOLUME(Entity p0, int p1, BOOL p2, BOOL p3, BOOL p4);
+void SET_PED_DEFENSIVE_AREA_VOLUME(Ped p0, Volume p1, BOOL p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

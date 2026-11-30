@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x49332DB0E89E355E
-BOOL _GET_VEHICLE_MOD_FLAG(Entity p0, int p1);
+BOOL _GET_VEHICLE_MOD_FLAG(Vehicle p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _GET_VEHICLE_MOD_FLAG(Entity p0, int p1);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_VEHICLE_MOD_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, hash) -> bool: inventory component 0x1E (144e68150), 143d45710 maps the hash to an index < 0x420 in table DAT_1493f35b8 and tests that bit of +0x3d0; scripts test 0xE6C55472 and item ids; must sort before _GET_VEHICLE_MOD_ITEM_SLOT"
+ "estimate_evidence": "Vehicle inventory component, hash mapped to index <0x420 via table DAT_1493f35b8, tests that bit of +0x3d0 bitset; scripts test 0xE6C55472 before a lookup."
 }
 ```

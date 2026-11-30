@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7F07AEBCA854B5CF
-BOOL IS_PED_USING_ANY_SCENARIO(Entity p0, BOOL p1);
+BOOL IS_PED_USING_ANY_SCENARIO(Ped p0, BOOL p1);
 ```
 
 ## Parameters

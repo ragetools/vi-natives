@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x895CEAF912BFC7FF
-void SET_PLAYER_MODEL(int p0, unsigned int p1, BOOL p2);
+void SET_PLAYER_MODEL(int p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

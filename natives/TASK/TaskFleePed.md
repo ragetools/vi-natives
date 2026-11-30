@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9202831602BAE8A5
-void TASK_FLEE_PED(Entity p0, Entity p1, int p2, int p3);
+void TASK_FLEE_PED(Ped p0, Ped p1, int p2, int p3);
 ```
 
 ## Parameters

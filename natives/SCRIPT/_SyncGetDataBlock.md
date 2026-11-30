@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x6A0BD979BF17687F
-BOOL _SYNC_GET_DATA_BLOCK(int p0, int p1, Any p2);
+BOOL _SYNC_GET_DATA_BLOCK(int p0, int p1, Any* p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _SYNC_GET_DATA_BLOCK(int p0, int p1, Any p2);
  "return_cells": 1,
  "estimate": "SCRIPT::_SYNC_GET_DATA_BLOCK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int, int, &out) -> bool: 14447b210 (0 -> false) -> 142b23870, same module; called after the 0xD0D3 active-hash check; placeholder"
+ "estimate_evidence": "(int, int, &out) -> bool: 14447b210 (0 -> false), resolves the player's record (142b22440/142b22760 via inventory item) and reads an int value for key (type 0xDD245B9C entry +0x14); called after a 0xD0D3 active-hash check; placeholder"
 }
 ```

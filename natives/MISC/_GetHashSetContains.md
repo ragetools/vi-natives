@@ -23,6 +23,6 @@ BOOL _GET_HASH_SET_CONTAINS(int p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_HASH_SET_CONTAINS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> bool: FUN_1402f4220 tests the hash in set DAT_149e2539c/253a0 (beside the location table); scripts read 0x9559B6BD/0xBD25851A then set them with 0x6DA2FD9E44C7B556(hash, 1); bracket _GET_HASH_OF_LOCATION_TYPE.._GET_HOURS_FROM_SECONDS"
+ "estimate_evidence": "143ce1f70 searches the int array 0x149e253a0 (count 0x149e2539c, beside the location table) for the hash; gamemodes reads 0x9559B6BD/0xBD25851A then sets them with 0x6DA2FD9E44C7B556(hash, 1)."
 }
 ```

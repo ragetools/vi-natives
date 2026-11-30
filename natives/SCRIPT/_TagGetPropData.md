@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xD8EC7AB144E0E2FC
-BOOL _TAG_GET_PROP_DATA(unsigned int p0, unsigned int p1, Any* p2);
+BOOL _TAG_GET_PROP_DATA(Hash p0, Hash p1, Any p2);
 ```
 
 ## Parameters

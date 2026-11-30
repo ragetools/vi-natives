@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA65F76A47DA0922A
-float _GET_STAMINA_DEPLETION_MULTIPLIER(Entity p0);
+float _GET_STAMINA_DEPLETION_MULTIPLIER(Ped p0);
 ```
 
 ## Parameters

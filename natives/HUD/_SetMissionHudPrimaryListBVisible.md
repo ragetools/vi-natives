@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_PRIMARY_LIST_B_VISIBLE(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_PRIMARY_LIST_B_VISIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): gated setter -> FUN_142396480 writes byte +0x193; shared.cs sets it 1 when the second list (f_18) gets its first entry, the twin of 0xA863; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x19b; shared.cs sets it 1 when the second list (f_18) is empty before its first entry; twin of 0xA863"
 }
 ```

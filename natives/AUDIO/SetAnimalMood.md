@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x80EDDF9E68B3948F
-void SET_ANIMAL_MOOD(Entity p0, BOOL p1);
+void SET_ANIMAL_MOOD(Ped p0, BOOL p1);
 ```
 
 ## Parameters

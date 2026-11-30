@@ -23,6 +23,6 @@ void _ABSOLVE_PED_WITNESS_RECORDS(Entity p0, int p1, Entity p2);
  "return_cells": 0,
  "estimate": "LAW::_ABSOLVE_PED_WITNESS_RECORDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, jurisdiction hash, other ped or null): 143c395b0 -> 142af5650 walks the law record map (lock DAT_1492c73e8) for the hash and calls 145ab5180 on matching records (null = all); scripts call it after 0x0E31(player,\"law\") and before 0xA5A3; bracket _ABSOLVE_PED_FROM_WITNESSES..ACTIVATE_GOAL_CONTEXT"
+ "estimate_evidence": "Sorts after _ABSOLVE_PED_FROM_WITNESSES. Under the law lock walks the ped's record map for the jurisdiction hash and clears records matching the other ped (null = all). Scripts call it with \"law\" right after 0x0E31 clears crimes."
 }
 ```

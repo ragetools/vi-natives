@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x562E4C2A72A20A2F
-Entity _GET_ENTITY_ATTACHED_TO_PED_RIGHT_HAND(Entity p0);
+Entity _GET_ENTITY_ATTACHED_TO_PED_RIGHT_HAND(Ped p0);
 ```
 
 ## Parameters

@@ -23,6 +23,6 @@ void _SET_ENTITY_INTERACTION_REQUIREMENT(Entity p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_ENTITY_INTERACTION_REQUIREMENT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, index<4, int): FUN_143c26bc0 -> FUN_142ff27a0(entity, index, value), second index<4 setter of the same family; sorts after _PROMPT (B814) and before 204C"
+ "estimate_evidence": "Dynamic entity, slot<4: writes int +0x8c+slot*4 of component 0x22, -1 resets; scripts pass (2,0) on a carriable and on an ally ped. Same family as 47D1/B814; exact noun unknown."
 }
 ```

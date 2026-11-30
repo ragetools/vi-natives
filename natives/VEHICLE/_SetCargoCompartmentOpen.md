@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x962F0852091C2C77
-void _SET_CARGO_COMPARTMENT_OPEN(Entity p0, BOOL p1, BOOL p2, int p3);
+void _SET_CARGO_COMPARTMENT_OPEN(Vehicle p0, BOOL p1, BOOL p2, int p3);
 ```
 
 ## Parameters

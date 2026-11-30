@@ -21,6 +21,6 @@ void _CLEAR_PED_EMOTIONAL_STATE(Entity p0);
  "return_cells": 0,
  "estimate": "PED::_CLEAR_PED_EMOTIONAL_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity): FUN_140350170 resolves any entity, component FUN_14179bba0 and FUN_1403c9020 on its +0x28; follows the earlier estimate; bracket CLEAR_OVERRIDE_WEATHER..CLEAR_ROOM_FOR_ENTITY, before 0x0E31"
+ "estimate_evidence": "resolves entity, takes its ECS component (0x14179bba0 on +0x9c), frees the object at +0x28 and zeroes +0x28/+0x30; scripts call it on tagged peds after 0x4B82B05DFBDE3A99(ped,0) and before 0xB565357909C05D62(ped,hash)"
 }
 ```

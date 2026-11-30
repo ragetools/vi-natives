@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x17C5DC7CEAB64580
-void SET_VEHICLE_KEEP_ENGINE_ON_WHEN_ABANDONED(Entity p0, BOOL p1);
+void SET_VEHICLE_KEEP_ENGINE_ON_WHEN_ABANDONED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

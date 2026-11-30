@@ -25,6 +25,6 @@ Any _FETCH_OUTFIT_COLLECTION_KITS_ASYNC(int p0, Any p1, int p2);
  "return_cells": 1,
  "estimate": "MISC::_FETCH_OUTFIT_COLLECTION_KITS_ASYNC",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: int16 collection handle (lock 147895ab8, resolver 142772490), CancellationToken, 32091 -> System.Threading.Tasks.Task (script awaits get_IsCompleted), then F58B reads the ItemKitData array of the same handle"
+ "estimate_evidence": "int16 outfit-collection handle (-1 rejected), cancellation token and task type handle; builds an async task over the collection's kit table. Scripts await it after _REQUEST_OUTFIT_COLLECTION/_UPDATE_OUTFIT_COLLECTION_ITEM, before _ADD_INVENTORY_ITEM_TO_PED."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x07956039D15A7F34
-void RELEASE_PED_VISIBILITY_TRACKING(Entity p0);
+void RELEASE_PED_VISIBILITY_TRACKING(Ped p0);
 ```
 
 ## Parameters

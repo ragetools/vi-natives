@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x93E1FB3064ED723C
-Entity GET_PEDS_JACKER(Entity p0);
+Ped GET_PEDS_JACKER(Ped p0);
 ```
 
 ## Parameters

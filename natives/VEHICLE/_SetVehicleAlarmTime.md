@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x10F7701F2CDFDC59
-void _SET_VEHICLE_ALARM_TIME(Entity p0, int p1);
+void _SET_VEHICLE_ALARM_TIME(Vehicle p0, int p1);
 ```
 
 ## Parameters

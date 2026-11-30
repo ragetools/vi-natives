@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE80895E54AD301C5
-void _SET_LEAVE_ENGINE_RUNNING(Entity p0, BOOL p1);
+void _SET_LEAVE_ENGINE_RUNNING(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_LEAVE_ENGINE_RUNNING(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_LEAVE_ENGINE_RUNNING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> driver AI 0x30011 +0x14 bit 26 with notification 0x3a (the flag set _SET_LAW_IGNORE_VEHICLE uses at bit 10 / 0x2a); dealershiptheft calls (veh, 1) right before SET_VEHICLE_ENGINE_ON; the model's estimate"
+ "estimate_evidence": "(vehicle, bool) -> component 0x30011 flags +0x14 bit26, notify 0x3a (same set as 0xA802); dealershiptheft calls (veh, 1) right before SET_VEHICLE_ENGINE_ON(veh,1,1,0)"
 }
 ```

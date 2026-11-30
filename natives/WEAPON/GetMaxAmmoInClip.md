@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x15769D055C723003
-int GET_MAX_AMMO_IN_CLIP(Entity p0, unsigned int p1);
+int GET_MAX_AMMO_IN_CLIP(Ped p0, Hash p1);
 ```
 
 ## Parameters

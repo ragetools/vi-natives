@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x078513A3232AE227
-void NETWORK_HANDLE_FROM_USER_ID(Any p0, int p1);
+void NETWORK_HANDLE_FROM_USER_ID(const char* p0, int p1);
 ```
 
 ## Parameters

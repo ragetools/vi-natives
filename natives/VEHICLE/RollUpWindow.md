@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0xDA11EA31D6B94BA3
-void ROLL_UP_WINDOW(Entity p0, int p1);
+void ROLL_UP_WINDOW(Vehicle p0, int p1);
 ```
 
 ## Parameters

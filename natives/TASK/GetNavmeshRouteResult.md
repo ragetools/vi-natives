@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC7D5F0579CD17CE0
-unsigned int GET_NAVMESH_ROUTE_RESULT(Entity p0);
+Hash GET_NAVMESH_ROUTE_RESULT(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x4EE5B0CDE747CC22
-void _CONCEAL_PED_WEAPON(Entity p0, BOOL p1);
+void _CONCEAL_PED_WEAPON(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _CONCEAL_PED_WEAPON(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "WEAPON::_CONCEAL_PED_WEAPON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, bool) FUN_144abb5d0: weapon component FUN_1450e1520, FUN_141a899a0 request {0 if bool else 2, 3}: the request 0x91C88489/0xF3EC1BE5 issue without their +0x10 bit 25; sorts CLEAR_VEHICLE_ROUTE_HISTORY..CONTROL_LANDING_GEAR; no new evidence"
+ "estimate_evidence": "Ped weapon component (1450e1520) -> 141a899a0 issues a weapon-state request {bool ? 0 : 2, 3}; paths shared with _MAKE_PED_DROP_ALL_WEAPONS/MAKE_PED_DROP_WEAPON; scripts call (ped,0) when the current weapon is usable on parachute, 116 sites."
 }
 ```

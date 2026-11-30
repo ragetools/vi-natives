@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x80464BCE82C6C3DB
-void _UI_PROMPT_SET_MASH_MANUAL_MODE_DECAY_SPEED(int p0, float p1);
+void _UI_PROMPT_SET_MASH_MANUAL_MODE_DECAY_SPEED(Prompt p0, float p1);
 ```
 
 ## Parameters

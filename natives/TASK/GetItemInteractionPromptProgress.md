@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0x31226DE2E6DC2476
-int GET_ITEM_INTERACTION_PROMPT_PROGRESS(Entity p0, BOOL p1);
+int GET_ITEM_INTERACTION_PROMPT_PROGRESS(Ped p0, BOOL p1);
 ```
 
 ## Parameters

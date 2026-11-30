@@ -1,13 +1,12 @@
 ---
 ns: PED
-aliases: ["_IS_PED_KNOCKED_DOWN"]
 confidence: rage.tools exe-behaviour+list-medium
 ---
 ## IS_PED_LANDING
 
 ```c
 // 0x809AA2B646E54C41
-BOOL IS_PED_LANDING(Entity p0);
+BOOL IS_PED_LANDING(Ped p0);
 ```
 
 ## Parameters

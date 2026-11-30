@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x6E60C14FB1196778
-Any CREATE_ANIM_SCENE(int p0, int p1, int p2, BOOL p3, BOOL p4);
+Any CREATE_ANIM_SCENE(int p0, Any p1, int p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

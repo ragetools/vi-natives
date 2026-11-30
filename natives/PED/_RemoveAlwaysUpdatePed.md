@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEA9F883BDDE03F25
-BOOL _REMOVE_ALWAYS_UPDATE_PED(Entity p0);
+BOOL _REMOVE_ALWAYS_UPDATE_PED(Ped p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _REMOVE_ALWAYS_UPDATE_PED(Entity p0);
  "return_cells": 1,
  "estimate": "PED::_REMOVE_ALWAYS_UPDATE_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> BOOL: 1428e0390 removes the ped pool handle from the list DAT_147b942c0 (count DAT_147b942bc) and returns whether it was there; 0xCBB3608EE82081CE (ADD_ range after ACTIVATE_GOAL_CONTEXT) adds it via 1428e0290; 1451ac390 visits these peds after its per-category ped scan; noun guessed"
+ "estimate_evidence": "Resolves ped, removes its pool handle from the global list 0x147b942c0 (count 0x147b942bc) by memmove and returns whether it was there; scripts call it on mission peds at cleanup."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xECDECAA4EBA97F19
-void GIVE_PED_HASH_COMMAND(Entity p0, BOOL p1, int p2);
+void GIVE_PED_HASH_COMMAND(Ped p0, BOOL p1, int p2);
 ```
 
 ## Parameters

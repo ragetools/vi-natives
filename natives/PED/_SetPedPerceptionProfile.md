@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_PED_PERCEPTION_PROFILE
 
 ```c
 // 0x6B61356A2F44E035
-void _SET_PED_PERCEPTION_PROFILE(Entity p0, unsigned int p1);
+void _SET_PED_PERCEPTION_PROFILE(Ped p0, Hash profile);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **profile**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_PED_PERCEPTION_PROFILE(Entity p0, unsigned int p1);
  "calls": 98,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_PERCEPTION_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,hash): targeting component FUN_144ef6280 profile slot +0x158 (FUN_141cc8460; overrides the model default +0x258), rebuilds component slot 0xb via FUN_14136b7b0; always set just before 0xA2EC (slot +0x160); bracket (_SET_PED_PATH_PROFILE, _SET_PED_PERSONALITY); profile kind guessed"
+ "evidence": "Targeting component +0x158 = hash (overrides model default +0x258); a table keyed by it supplies defaults for the four sub-profiles +0x15c..+0x168 before rebuilding (FUN_14136b860, shared with _SET_PED_DRUNKNESS). Set on combat peds beside combat attributes. | blind second reading: _SET_PED_PERCEPTION_PROFILE"
 }
 ```

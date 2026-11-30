@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4DDFB6DC7BD01457
-unsigned int _GET_PED_BLACKBOARD_SCRIPT_TIME(Entity p0, int p1);
+Hash _GET_PED_BLACKBOARD_SCRIPT_TIME(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0xD33613CFE552CF8A
-BOOL GET_IS_VEHICLE_ENGINE_RUNNING(Entity p0);
+BOOL GET_IS_VEHICLE_ENGINE_RUNNING(Vehicle p0);
 ```
 
 ## Parameters

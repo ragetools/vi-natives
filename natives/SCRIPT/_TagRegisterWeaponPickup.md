@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xB9CEA79AAB8FE916
-BOOL _TAG_REGISTER_WEAPON_PICKUP(unsigned int p0, Entity p1);
+BOOL _TAG_REGISTER_WEAPON_PICKUP(Hash p0, Entity p1);
 ```
 
 ## Parameters

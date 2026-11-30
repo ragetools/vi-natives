@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xB355AA74DF65D1B5
-void SET_VEHICLE_TURNS_TO_FACE_COORD(Entity p0, Any p1, Any p2);
+void SET_VEHICLE_TURNS_TO_FACE_COORD(Vehicle p0, Any p1, Any p2);
 ```
 
 ## Parameters

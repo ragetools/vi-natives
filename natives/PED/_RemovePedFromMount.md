@@ -7,7 +7,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x3AE77C56ACC848DE
-void _REMOVE_PED_FROM_MOUNT(Entity p0, BOOL p1, BOOL p2);
+void _REMOVE_PED_FROM_MOUNT(Ped p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

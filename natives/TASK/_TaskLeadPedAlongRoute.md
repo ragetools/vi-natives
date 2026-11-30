@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x593B20376E51EA4A
-void _TASK_LEAD_PED_ALONG_ROUTE(Entity p0, Entity p1, Any p2, Any p3, Any p4, Any p5, Any p6, Any p7, Any p8, Any p9, Any p10, Any p11, Any p12, Any p13, Any p14, Any p15, Any p16, Any p17, Entity p18, Any p19, Any* p20);
+void _TASK_LEAD_PED_ALONG_ROUTE(Entity p0, Ped p1, Any p2, Any p3, Any p4, Any p5, Any* p6, Any p7, Any p8, Any p9, Any* p10, Any p11, Any p12, Any p13, Any* p14, Any p15, Any p16, Any p17, Entity p18, Any* p19, Any p20);
 ```
 
 ## Parameters
@@ -41,6 +41,6 @@ void _TASK_LEAD_PED_ALONG_ROUTE(Entity p0, Entity p1, Any p2, Any p3, Any p4, An
  "return_cells": 0,
  "estimate": "TASK::_TASK_LEAD_PED_ALONG_ROUTE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 24 cells (ped, ped, ..., route struct, settings object) -> script task 0x74, the same task as TASK_LEAD_AND_CONVERSE (0x74) and the same route helper FUN_144b78800; one call leads the player; sorts after TASK_LEAD_AND_CONVERSE, before 0xC16F"
+ "estimate_evidence": "24 cells (ped, ped, route struct, settings) -> script task 0x74 like TASK_LEAD_AND_CONVERSE, sharing its route helpers FUN_144b78800/FUN_144b6edb0; one call in farmhouseemergency leads the player"
 }
 ```

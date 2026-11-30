@@ -24,6 +24,6 @@ int _GET_COUNT_OF_COMPLETABLE_ITEMS_IN_STATE(int p0, int p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_COUNT_OF_COMPLETABLE_ITEMS_IN_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id, state hash) -> int: 142b36060 finds the id in map 0x1492dff90/98 (0x50-byte entries) and counts through 142b33090(entry+8, state); activityhub passes state hashes 0x8E75A817/0xC9640383/0x9D6D8FB4 next to 0xA0A8's total"
+ "estimate_evidence": "143ce3010 finds the id in SwissTable 0x1492dff90/98; state 0 returns the total +0x1c, otherwise counts entries of list +0x20 in that state. activityhub sums it over items with state hashes 0x8E75A817/0xC9640383."
 }
 ```

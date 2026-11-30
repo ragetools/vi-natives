@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x55F9012AF0CBDAB9
-void WAYPOINT_PLAYBACK_PAUSE(Entity p0, BOOL p1, BOOL p2, BOOL p3);
+void WAYPOINT_PLAYBACK_PAUSE(Ped p0, BOOL p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

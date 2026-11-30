@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _IS_ANY_COMPOUND_EVENT_ACTIVE
 
@@ -18,8 +18,6 @@ BOOL _IS_ANY_COMPOUND_EVENT_ACTIVE();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "MISC::_IS_ANY_COMPOUND_EVENT_ACTIVE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> DAT_147bd1c9c > 0, a counter in the compound singleton block (DAT_147bd1b90..c9c); hangoutpartnertattoo returns early when true; what is counted is unread"
+ "evidence": "() -> DAT_147bd1c9c > 0, a counter in the compound singleton block (DAT_147bd1b90..). hangoutpartnertattoo returns early when true; shared deactivates goal context 0xC5039ECD only when false. What is counted is unread. | third blind reading agrees: _IS_ANY_COMPOUND_ACTIVE"
 }
 ```

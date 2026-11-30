@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_PRIMARY_COUNTDOWN_VISIBLE(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_PRIMARY_COUNTDOWN_VISIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): gated setter -> FUN_142396800 writes byte +0x191; script mirror f_98, always set together with _SET_MISSION_HUD_SHOW_TIMER (0x0FEB) in HUD-mode cases 1..3; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x199; script mirror f_98, always set together with _SET_MISSION_HUD_SHOW_TIMER in HUD mode cases 1..3; meaning guessed"
 }
 ```

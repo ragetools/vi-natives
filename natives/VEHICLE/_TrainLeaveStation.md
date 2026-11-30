@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x88B978908781BCB8
-void _TRAIN_LEAVE_STATION(Entity p0);
+void _TRAIN_LEAVE_STATION(Vehicle p0);
 ```
 
 ## Parameters

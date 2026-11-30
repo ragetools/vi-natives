@@ -21,6 +21,6 @@ void _REQUEST_INTERACTION_DATA_RELEASE(Any p0);
  "return_cells": 0,
  "estimate": "PLAYER::_REQUEST_INTERACTION_DATA_RELEASE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (u64 key): FUN_141626660 removes the entry keyed by the 64-bit value from the interaction library's hash map +0x7BE0/+0x7BE8 (count +0x7BF0); scripts pass 64-bit literals right after 0x5D7F2C20(delegate), or an entity model hash; what the map holds is unknown"
+ "estimate_evidence": "FUN_141626650 removes the entry keyed by the 64-bit value from the interaction library hash map +0x7be0 (count +0x7bf0); scripts pass 64-bit literals or GET_ENTITY_MODEL results at cleanup."
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x865806EF0D154CE6
-void TASK_HANDS_UP(Entity p0, int p1, Entity p2, int p3, int p4);
+void TASK_HANDS_UP(Ped p0, int p1, Ped p2, int p3, int p4);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD34A375954DCB0DA
-void _CLEAR_PED_SPECIFIC_DAMAGE_PACK(Entity p0, unsigned int p1, BOOL p2);
+void _CLEAR_PED_SPECIFIC_DAMAGE_PACK(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

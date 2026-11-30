@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x32EE013EC1515AEE
-void SET_COVER_TASK_TARGET(Entity p0, Entity p1, Any p2, Any p3, Any p4, Any p5);
+void SET_COVER_TASK_TARGET(Any p0, Any p1, Any p2, Any p3, Any p4, Any p5, Any p6, Any p7);
 ```
 
 ## Parameters
@@ -17,6 +17,8 @@ void SET_COVER_TASK_TARGET(Entity p0, Entity p1, Any p2, Any p3, Any p4, Any p5)
 * **p3**:
 * **p4**:
 * **p5**:
+* **p6**:
+* **p7**:
 
 ## Research
 ```json

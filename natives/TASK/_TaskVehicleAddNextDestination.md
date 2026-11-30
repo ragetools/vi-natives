@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x143AE814E2EDA7EB
-void _TASK_VEHICLE_ADD_NEXT_DESTINATION(Entity p0, Vector3 p1);
+void _TASK_VEHICLE_ADD_NEXT_DESTINATION(Vehicle p0, Vector3 p1);
 ```
 
 ## Parameters

@@ -1,6 +1,6 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_SCHEDULE_ACTIVE_OF_PERSCHAR
 
@@ -21,8 +21,6 @@ BOOL _GET_SCHEDULE_ACTIVE_OF_PERSCHAR(Entity p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PERSCHAR::_GET_SCHEDULE_ACTIVE_OF_PERSCHAR",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar handle -> true when the perschar exists and FUN_145307fe0 is false (no script schedule at info +0x120 and FUN_144fdeb10 false), the same gate _GET_SCHEDULE_CURRENT_ENTRY_OF_PERSCHAR and _GET_SCHEDULE_ENTRY_POSITION_OF_PERSCHAR use; scripts call it before those two"
+ "evidence": "True when the perschar handle resolves and the gate shared with _GET_SCHEDULE_CURRENT_ENTRY_OF_PERSCHAR is false (no script override at info +0x120); scripts use it before reading the current schedule entry position. | blind second reading: _GET_SCHEDULE_ACTIVE_OF_PERSCHAR"
 }
 ```

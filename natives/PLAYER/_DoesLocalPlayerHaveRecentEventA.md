@@ -1,6 +1,6 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _DOES_LOCAL_PLAYER_HAVE_RECENT_EVENT_A
 
@@ -18,8 +18,6 @@ BOOL _DOES_LOCAL_PLAYER_HAVE_RECENT_EVENT_A();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "PLAYER::_DOES_LOCAL_PLAYER_HAVE_RECENT_EVENT_A",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: local player component +0x1088 -> FUN_1440f84b0: flag +0x178 bit 0x02 and FUN_1451acf50(+0x158, now DAT_14ab5cdc0) < 0x15180 (86400 s, one day); story000 uses it for modes 0/1 to lower a value; event unknown"
+ "evidence": "() -> bool: local player component +0x1088 flag +0x178 bit 0x02 and game-clock time since +0x158 < 86400 s (one in-game day); story000 uses it for modes 0/1 to shorten a distance-based duration; event unknown | blind second reading: _DOES_PLAYER_HAVE_RECENT_EVENT_A"
 }
 ```

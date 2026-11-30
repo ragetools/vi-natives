@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8456A4A63BF91AF7
-unsigned int _GET_BALLS_POTTED_IN_POOL_SHOT(int p0, int p1, Any* p2);
+Hash _GET_BALLS_POTTED_IN_POOL_SHOT(int p0, int p1, Any p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ unsigned int _GET_BALLS_POTTED_IN_POOL_SHOT(int p0, int p1, Any* p2);
  "return_cells": 1,
  "estimate": "MISC::_GET_BALLS_POTTED_IN_POOL_SHOT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (table, shot, &array): count from 143900ce0 (same as B92F), fills an int array; script tests whether arr[0] is the black ball"
+ "estimate_evidence": "(table, shot, &array): count from the pool shot record (143900ce0) and fills an int array of ball indices; script checks whether arr[0] is the black ball."
 }
 ```

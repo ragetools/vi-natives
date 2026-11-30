@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x295D8BE7A3545C70
-unsigned int GET_VEHICLE_CLASS_FROM_NAME(Any p0);
+Hash GET_VEHICLE_CLASS_FROM_NAME(Any p0);
 ```
 
 ## Parameters

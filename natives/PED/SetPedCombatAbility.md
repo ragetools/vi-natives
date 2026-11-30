@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC94D0257389DD3F2
-void SET_PED_COMBAT_ABILITY(Entity p0, int p1);
+void SET_PED_COMBAT_ABILITY(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB5A5A173743AAAFC
-void _SET_PERSCHAR_MODEL(unsigned int p0, Any p1);
+void _SET_PERSCHAR_MODEL(Hash p0, Any p1);
 ```
 
 ## Parameters

@@ -22,6 +22,6 @@ void _PLAYER_PED_SET_FLAG_ENABLED(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "PLAYER::_PLAYER_PED_SET_FLAG_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, bool) -> void: FUN_144514b60 stores !bool in bit 0 of player ped component (FUN_144da6540) +0x1008; one call beside relationship-group and health-config setters; what the bit gates is unknown; sorts PLAYER_PED_ID..0x16CA"
+ "estimate_evidence": "Stores !toggle in bit 0 of player ped component +0x1008; arcade survivor calls it with !p3 beside SET_CREATE_RANDOM_COPS(!p3) and SET_ALLOW_ANY_WEAPON_DROP(!p3); what the bit gates is unknown."
 }
 ```

@@ -1,17 +1,17 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _TAG_GET_OR_ADD_LIGHT
 
 ```c
 // 0x00C44276B5567FED
-BOOL _TAG_GET_OR_ADD_LIGHT(unsigned int p0, unsigned int p1);
+BOOL _TAG_GET_OR_ADD_LIGHT(Hash tag, Hash scope);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **tag**:
+* **scope**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _TAG_GET_OR_ADD_LIGHT(unsigned int p0, unsigned int p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "SCRIPT::_TAG_GET_OR_ADD_LIGHT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (tag, scope) -> bool: 145c64e10 -> 141eb4650, the find-or-add worker on the scope list that 142a047a0 reads (+0x208/+0x210); type word unidentified, only the family order ITEM < x < 0x3810 < 0xE0A3 < ped places it; called with scope 'main'"
+ "evidence": "(tag,scope): 141eb4650 find-or-add on scope list +0x208/+0x210, state 2, like the other GET_OR_ADD workers; record type unidentified, noun only fits the sort window ITEM < x < LOCATION. | blind second reading: _TAG_GET_OR_ADD_EFFECT"
 }
 ```

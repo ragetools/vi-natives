@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x635B9DBEC306DF1D
-void _EVENTS_UI_NOTIFY_FIELD_CHANGED(Any* p0);
+void _EVENTS_UI_NOTIFY_FIELD_CHANGED(Any p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB0E190742894A84B
-void TASK_GO_STRAIGHT_TO_COORD(Entity p0, float p1, float p2, float p3, float p4, Any p5, int p6, Any p7, float p8, float p9, int p10);
+void TASK_GO_STRAIGHT_TO_COORD(Ped p0, float p1, float p2, float p3, float p4, Any* p5, int p6, Any* p7, float p8, float p9, int p10);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9F01F96A8C7D8E49
-int _GET_ENTITIES_FROM_PROP_SET(Entity p0, int p1, unsigned int p2, BOOL p3, BOOL p4);
+int _GET_ENTITIES_FROM_PROP_SET(Entity p0, ItemSet p1, Hash p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

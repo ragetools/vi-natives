@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x6718391760986D62
-unsigned int _GET_BEST_PED_WEAPON_IN_GROUP(Entity p0, unsigned int p1, BOOL p2, BOOL p3);
+Hash _GET_BEST_PED_WEAPON_IN_GROUP(Ped p0, Hash p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

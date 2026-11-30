@@ -1,16 +1,16 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_KIT_TYPE
 
 ```c
 // 0x8AF34C79C135154E
-int _GET_KIT_TYPE(int p0);
+int _GET_KIT_TYPE(int kit);
 ```
 
 ## Parameters
-* **p0**:
+* **kit**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ int _GET_KIT_TYPE(int p0);
  "calls": 16,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_KIT_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: kit -> 143e4b130: kit lookup, 143e4b1a0 list, returns its first value; callers switch on it (enum)"
+ "evidence": "kit -> 143e4b130: kit lookup then 143e4b1a0 list, returns its first value; callers switch on it as an enum. | blind second reading: _GET_KIT_TYPE"
 }
 ```

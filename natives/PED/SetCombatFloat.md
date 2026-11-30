@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBE1267E300BE4B4E
-void SET_COMBAT_FLOAT(Entity p0, int p1, float p2);
+void SET_COMBAT_FLOAT(Ped p0, int p1, float p2);
 ```
 
 ## Parameters

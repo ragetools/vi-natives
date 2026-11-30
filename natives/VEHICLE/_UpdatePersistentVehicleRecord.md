@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2D38D84FA78DE555
-BOOL _UPDATE_PERSISTENT_VEHICLE_RECORD(Entity p0, int p1, BOOL p2);
+BOOL _UPDATE_PERSISTENT_VEHICLE_RECORD(Vehicle p0, int p1, BOOL p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _UPDATE_PERSISTENT_VEHICLE_RECORD(Entity p0, int p1, BOOL p2);
  "return_cells": 1,
  "estimate": "VEHICLE::_UPDATE_PERSISTENT_VEHICLE_RECORD",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, id, bool) -> bool: 144a98d00: false removes the id from the list DAT_14a4b9c2c/30 (1424ef6e0), true adds it if absent and fewer than 50 exist (1424ef720), then 145cae8f0 binds the vehicle to the record; ids come from inventory item data and decorators, followed by SET_VEHICLE_DOORS_LOCKED; noun guessed"
+ "estimate_evidence": "144a98d00: false removes the id from list DAT_14a4b9c2c (1424ef6e0); true adds it if absent and fewer than 50 exist (1424ef720), else returns false; scripts allocate a new id on failure."
 }
 ```

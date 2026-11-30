@@ -7,7 +7,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xADB747C08A7C562C
-BOOL _IS_PED_INVESTIGATING(Entity p0);
+BOOL _IS_PED_INVESTIGATING(Ped p0);
 ```
 
 ## Parameters

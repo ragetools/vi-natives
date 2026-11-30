@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5DD527460855D969
-void _UI_PROMPT_END_REGISTRATION(int p0);
+void _UI_PROMPT_END_REGISTRATION(Prompt p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools layout+scripthook-vi
 
 ```c
 // 0x68F53F867A8BBED0
-void HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE(Entity p0, int p1);
+void HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE(Ped p0, int p1);
 ```
 
 ## Parameters

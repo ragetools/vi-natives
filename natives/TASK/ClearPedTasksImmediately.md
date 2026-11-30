@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x834CDF67555CB075
-void CLEAR_PED_TASKS_IMMEDIATELY(Entity p0, BOOL p1, BOOL p2);
+void CLEAR_PED_TASKS_IMMEDIATELY(Ped p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

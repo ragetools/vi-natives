@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xD7975CEE62DF45D9
-BOOL _SUPPORTS_VEHICLE_CUSTOMIZATION(Entity p0);
+BOOL _SUPPORTS_VEHICLE_CUSTOMIZATION(Vehicle p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _SUPPORTS_VEHICLE_CUSTOMIZATION(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_SUPPORTS_VEHICLE_CUSTOMIZATION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> bool: component 0x12 (FUN_1450572a0) byte +0x12 bit 3; scripts test it on the player's vehicle before offering an interaction; after STOP_VEHICLE_HORN and 0x22F7, before TASK_FOLLOW_WAYPOINT_RECORDING_ADVANCED; words from the earlier estimate only"
+ "estimate_evidence": "Returns bit 3 of byte +0x12 of a vehicle component (SharedBy58); scripts test it on the player's vehicle, beside on-screen/occlusion checks, before offering an interaction. Noun is a guess."
 }
 ```

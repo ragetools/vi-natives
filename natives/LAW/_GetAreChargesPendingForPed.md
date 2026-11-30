@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x43D99B6876AB6B17
-BOOL _GET_ARE_CHARGES_PENDING_FOR_PED(Entity p0);
+BOOL _GET_ARE_CHARGES_PENDING_FOR_PED(Ped p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _GET_ARE_CHARGES_PENDING_FOR_PED(Entity p0);
  "return_cells": 1,
  "estimate": "LAW::_GET_ARE_CHARGES_PENDING_FOR_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped -> law component 14053c150, returns bit 4 of byte +0x10; script checks it on PLAYER_PED_ID near IS_LAW_INCIDENT_ACTIVE"
+ "estimate_evidence": "Resolves ped, takes its law/wanted component (14053c150, shared with _GET_WANTED_INCIDENT_FOR_PED) and returns bit 4 of byte +0x10. Script checks it on PLAYER_PED_ID. Meaning of the bit a guess."
 }
 ```

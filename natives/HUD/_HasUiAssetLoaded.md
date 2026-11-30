@@ -23,6 +23,6 @@ BOOL _HAS_UI_ASSET_LOADED(Any p0);
  "return_cells": 1,
  "estimate": "HUD::_HAS_UI_ASSET_LOADED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: thunk FUN_1444f1730(object): FUN_1444f19a0 looks the object up in the UI registry DAT_149e24bc8/bd0 and yields a streaming index (default 0x80000000), FUN_144e3ee00 returns its loaded state from table 0x1498cc2c8; one call site tests it on a script object field; sorts after HAS_STREAMED_TXD_LOADED and before IS_BLIP_ATTACHED_TO_ANY_ENTITY"
+ "estimate_evidence": "FUN_1444f4950: FUN_1444f19a0 looks the object up in a UI registry hash map (0x110-byte buckets) to get a streaming index (default 0x80000000), FUN_144e3ee00 returns its loaded state; one script guard before iterating a list"
 }
 ```

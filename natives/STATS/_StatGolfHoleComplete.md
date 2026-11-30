@@ -26,6 +26,6 @@ void _STAT_GOLF_HOLE_COMPLETE(int p0, int p1, BOOL p2, int p3, int p4, int p5);
  "return_cells": 0,
  "estimate": "STATS::_STAT_GOLF_HOLE_COMPLETE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (course hash, hole hash, bool, int, int, int) -> 143333af0 posts message 0xb6 (ctor 14332e1d0); caller program 0x7CCF4161 (holds dinogolf, pool) picks the second hash from an 18-case switch (holes); messages 0xb5..0xb9 are this game's family"
+ "estimate_evidence": "Posts message 0xb6 (143333af0) with a final flag 1; golf program 0x9EDAAB12 picks the hole hash from an 18-case switch and sets the hole's completed bit after the call"
 }
 ```

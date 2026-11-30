@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x436EF97A8B1AA64C
-BOOL IS_PED_CUFFED(Entity p0);
+BOOL IS_PED_CUFFED(Ped p0);
 ```
 
 ## Parameters

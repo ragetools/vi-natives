@@ -18,6 +18,6 @@ void _AUDIO_ABORT_SCRIPT_AUDIO();
  "return_cells": 0,
  "estimate": "AUDIO::_AUDIO_ABORT_SCRIPT_AUDIO",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): same body as 0x4AE5 (thunk FUN_14243cf70); placed by order only, between 0x4AE5 and 0xE7DB"
+ "estimate_evidence": "same folded body as 0x4AE5 (thunk FUN_144c0fec0: stop all scripted speech slots, stop with 250 ms, flag); called in case 2 of the same switch; placed by order only, between 0x4AE5 and 0xE7DB"
 }
 ```

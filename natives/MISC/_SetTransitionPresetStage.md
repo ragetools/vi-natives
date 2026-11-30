@@ -21,6 +21,6 @@ void _SET_TRANSITION_PRESET_STAGE(int p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_TRANSITION_PRESET_STAGE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> void: 143348400 on singleton 0x14856e340 looks the hash up in the current script's active entry (sub-map +0x38) and passes it to 1416511d0; the noun cannot match the REQUEST_ / IS_ / SET_S members of the singleton because it sorts after SET_TIME_SCALE"
+ "estimate_evidence": "On the SET_SNOW environment singleton, looks the hash up in the current script's active entry sub-map (+0x38) and passes it on; scripts use it as the else-branch of storing 0x7F5ACEFF's result. Noun is a guess."
 }
 ```

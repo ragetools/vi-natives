@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA752236B2DB6B400
-void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Any p0, Any p1, int p2, Any p3, Any p4, Any p5, Any* p6);
+void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Vector3* p0, Any p1, Any* p2, Any p3, Any p4, Any p5, Any p6);
 ```
 
 ## Parameters
@@ -27,6 +27,6 @@ void _ALTER_PLAYER_ACTION_SET_HELP_TEXT(Any p0, Any p1, int p2, Any p3, Any p4, 
  "return_cells": 0,
  "estimate": "PLAYER::_ALTER_PLAYER_ACTION_SET_HELP_TEXT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (target, localized text): FUN_1436d7fc0 finds or creates the record and copies the text into +0x70 (FUN_1436d1d20 -> FUN_14047eb00); scripts pass _CREATE_LOCALIZED_TEXT(...) for action 0xF9DBF938 on a ped; which of the two text fields is the label is a guess"
+ "estimate_evidence": "(target, localized text): text resolved via the shared text reader and copied into the override record's +0x70 string (FUN_1436d7fc0 / hash-only FUN_1436d86d0); scripts pass _CREATE_LOCALIZED_TEXT for an entity action; which UI text +0x70 is, is guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xABA16E88DDC31078
-BOOL _START_ITEM_INTERACTION(Entity p0, Any* p1);
+BOOL _START_ITEM_INTERACTION(Entity p0, Any p1);
 ```
 
 ## Parameters

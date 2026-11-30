@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5A5BA7E8701DD98A
-void CLEAR_PED_BLOOD_DAMAGE(Entity p0);
+void CLEAR_PED_BLOOD_DAMAGE(Ped p0);
 ```
 
 ## Parameters

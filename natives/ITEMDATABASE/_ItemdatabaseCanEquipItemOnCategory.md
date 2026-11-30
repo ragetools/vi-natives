@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA88BD51A7A9006D3
-BOOL _ITEMDATABASE_CAN_EQUIP_ITEM_ON_CATEGORY(int p0, unsigned int p1, unsigned int p2, unsigned int p3);
+BOOL _ITEMDATABASE_CAN_EQUIP_ITEM_ON_CATEGORY(int p0, Hash p1, Hash p2, Hash p3);
 ```
 
 ## Parameters

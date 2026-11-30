@@ -24,6 +24,6 @@ void _CLAIM_FORCED_EVENT_PROP(Entity p0, int p1, Entity p2, int p3);
  "return_cells": 0,
  "estimate": "TASK::_CLAIM_FORCED_EVENT_PROP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, hash, ped, int): 142dfb680 finds the hash in the map DAT_14ab76a58, adds component 0x39 to the entity (140651480) and stores {record, ped handle, int, entity}; one call: (carriable from 0x6F91CCCA, 0x492B95B8, PLAYER_PED_ID, 0) after TASK_CARRIABLE; sorts after 0xE57D (estimate _CLAIM_FORCED_EVENT_PERSCHAR) and before CLEAR_FOCUS"
+ "estimate_evidence": "142dfb680 looks the hash up in map 14ab76a58, adds component 0x39 to the entity storing {record, ped, int, entity} (or a 0xa0 command for clones); introprologue calls it on a carried duffle bag with the player ped after TASK_CARRIABLE"
 }
 ```

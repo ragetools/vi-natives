@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x658BF9B286B54EC8
-Entity CREATE_SCENARIO_POINT_HASH_ATTACHED_TO_ENTITY(Entity p0, Entity p1, unsigned int p2, Vector3 p3, float p4, Any p5, float p6, BOOL p7);
+Entity CREATE_SCENARIO_POINT_HASH_ATTACHED_TO_ENTITY(Entity p0, Entity p1, Hash p2, Vector3 p3, float p4, Any p5, float p6, BOOL p7);
 ```
 
 ## Parameters

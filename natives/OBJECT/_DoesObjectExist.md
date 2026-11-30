@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE72C15645374D90C
-BOOL _DOES_OBJECT_EXIST(Entity p0);
+BOOL _DOES_OBJECT_EXIST(Object p0);
 ```
 
 ## Parameters

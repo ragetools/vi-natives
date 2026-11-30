@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBCDD1890C94DD6E5
-BOOL _SET_HANDLE_OF_PERSCHAR_OUTFIT(unsigned int p0, int p1, unsigned int p2);
+BOOL _SET_HANDLE_OF_PERSCHAR_OUTFIT(Hash p0, int p1, Hash p2);
 ```
 
 ## Parameters

@@ -1,16 +1,16 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_SCRIPTED_CONVERSATION_IS_NEAR_END
 
 ```c
 // 0x26235DCA888C4321
-BOOL _GET_SCRIPTED_CONVERSATION_IS_NEAR_END(int p0);
+BOOL _GET_SCRIPTED_CONVERSATION_IS_NEAR_END(int conversationId);
 ```
 
 ## Parameters
-* **p0**:
+* **conversationId**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ BOOL _GET_SCRIPTED_CONVERSATION_IS_NEAR_END(int p0);
  "calls": 4,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "AUDIO::_GET_SCRIPTED_CONVERSATION_IS_NEAR_END",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (conv id) -> bool: state +0x19C > 2 and (lines +0x28 - current +0x56) of the line list <= threshold +0x1E4; scripts set a once-flag when it turns true; bracket GET_CURRENT_SCRIPTED_CONVERSATION_LINE < x < 0x51CE < _GET_SCRIPTED_CONVERSATION_NUM_LINES"
+ "evidence": "Conversation state +0x19C > 2 and remaining lines (count +0x28 minus current +0x56) <= threshold +0x1E4; scripts set a once-flag when it turns true; sorts before _GET_SCRIPTED_CONVERSATION_NUM_LINES | third blind reading agrees: _GET_IS_SCRIPTED_CONVERSATION_ABOUT_TO_END"
 }
 ```

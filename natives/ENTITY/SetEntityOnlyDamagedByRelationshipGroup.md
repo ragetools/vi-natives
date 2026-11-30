@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0F522EFB93E0955D
-void SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP(Entity p0, BOOL p1, unsigned int p2);
+void SET_ENTITY_ONLY_DAMAGED_BY_RELATIONSHIP_GROUP(Entity p0, BOOL p1, Hash p2);
 ```
 
 ## Parameters

@@ -1,17 +1,17 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _OVERRIDE_ELEVATOR_SPEED
 
 ```c
 // 0x51F5238905C9A639
-void _OVERRIDE_ELEVATOR_SPEED(int p0, float p1);
+void _OVERRIDE_ELEVATOR_SPEED(int elevator, float speed);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **elevator**:
+* **speed**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _OVERRIDE_ELEVATOR_SPEED(int p0, float p1);
  "calls": 28,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "MISC::_OVERRIDE_ELEVATOR_SPEED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 143c1e120: elevator instance +0xc0 = float arg; values 0, 0.001, 0.6, 1.87, 2.8, 3.0, 5.0, 8.0 per elevator; reader of +0xc0 not traced, SPEED is a guess"
+ "evidence": "143c1e120: elevator instance +0xc0 = float; scripts pass 0, 0.001, 0.6 ... 8.0 and reset to 0; the reader of +0xc0 is not traced, so SPEED is a guess. | third blind reading agrees: _OVERRIDE_ELEVATOR_SPEED"
 }
 ```

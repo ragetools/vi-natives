@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0AB768C90340657C
-BOOL _CHANGE_PLAYER_TO_PED(int p0, Entity p1, BOOL p2, BOOL p3, BOOL p4);
+BOOL _CHANGE_PLAYER_TO_PED(int p0, Ped p1, BOOL p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

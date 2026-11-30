@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBF2AA3CD5056E70C
-unsigned int _GET_PED_COMBAT_GOAL(Entity p0);
+Hash _GET_PED_COMBAT_GOAL(Ped p0);
 ```
 
 ## Parameters

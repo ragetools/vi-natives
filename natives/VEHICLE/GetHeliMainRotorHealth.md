@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xD47F7ED518D78418
-float GET_HELI_MAIN_ROTOR_HEALTH(Entity p0);
+float GET_HELI_MAIN_ROTOR_HEALTH(Vehicle p0);
 ```
 
 ## Parameters

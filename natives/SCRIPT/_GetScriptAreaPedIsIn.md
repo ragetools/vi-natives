@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x916768C5DC5526AD
-unsigned int _GET_SCRIPT_AREA_PED_IS_IN(Entity p0, BOOL p1);
+Hash _GET_SCRIPT_AREA_PED_IS_IN(Ped p0, BOOL p1);
 ```
 
 ## Parameters

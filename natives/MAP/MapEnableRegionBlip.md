@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x0F729B8EE9DD1766
-void MAP_ENABLE_REGION_BLIP(unsigned int p0, unsigned int p1);
+void MAP_ENABLE_REGION_BLIP(Hash p0, Hash p1);
 ```
 
 ## Parameters

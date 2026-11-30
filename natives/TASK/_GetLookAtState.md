@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x7B1CA18912F391E0
-unsigned int _GET_LOOK_AT_STATE(Entity p0);
+Hash _GET_LOOK_AT_STATE(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2FAB58182347222A
-void GET_MODEL_DIMENSIONS(unsigned int p0, Any* p1, Any* p2);
+void GET_MODEL_DIMENSIONS(Hash p0, Vector3* p1, Vector3* p2);
 ```
 
 ## Parameters

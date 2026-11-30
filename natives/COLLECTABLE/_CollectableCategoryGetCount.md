@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9D152BCB9D354824
-int _COLLECTABLE_CATEGORY_GET_COUNT(unsigned int p0, unsigned int p1);
+int _COLLECTABLE_CATEGORY_GET_COUNT(Hash p0, Hash p1);
 ```
 
 ## Parameters

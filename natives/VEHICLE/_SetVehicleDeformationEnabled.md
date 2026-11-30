@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xDD0FC4180A6C4582
-void _SET_VEHICLE_DEFORMATION_ENABLED(Entity p0, BOOL p1);
+void _SET_VEHICLE_DEFORMATION_ENABLED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_VEHICLE_DEFORMATION_ENABLED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_VEHICLE_DEFORMATION_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> component 0x1: true -> 140fdd150 (sets +0x584 bit1, resets a deformation state), false -> 140db6370(entity); streetracermeet calls (veh,0) followed by 0x900563B76B45FEF7(veh,5.0); sorts between SET_VEHICLE_DAMAGE_SCALES and 0x900563B76B45FEF7"
+ "estimate_evidence": "Damage component 0x1: true sets +0x584 bit1 and resets deformation state, false refreshes entity; scripts pair it with 0x9005 deformation scale and pass !toggle where 0x0EF0 gets toggle"
 }
 ```

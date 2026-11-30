@@ -23,6 +23,6 @@ BOOL _ARE_ALL_COMPOUND_ACTIVITIES_COMPLETE(int p0);
  "return_cells": 1,
  "estimate": "MISC::_ARE_ALL_COMPOUND_ACTIVITIES_COMPLETE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash) -> bool: 142afc120: activity count (+0xb8) != 0 and every activity's count (142afa460 +0) >= its max (142afbee0/142afa010); bracket APPLY_FORCE_TO_ENTITY..ATTACH_ENTITY_TO_ENTITY_PHYSICALLY"
+ "estimate_evidence": "(compound) -> bool: activity count (+0xb8) is nonzero and the number of activities whose count reached their target equals it. Scripts feed it to _SET_STATE_FLAG_OF_COMPOUND(p1, 11, ...) and advance a stage on true."
 }
 ```

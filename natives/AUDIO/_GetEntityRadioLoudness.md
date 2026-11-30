@@ -23,6 +23,6 @@ float _GET_ENTITY_RADIO_LOUDNESS(Entity p0);
  "return_cells": 1,
  "estimate": "AUDIO::_GET_ENTITY_RADIO_LOUDNESS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> float: emitter path FUN_142470850 or vehicle audio float +0x39C; script buckets it 0..1 into three levels (0.25/0.75/1.0) and waits for it to settle within 0.1; volume-like, but VOLUME sorts above STATION, so the word is chosen to fit"
+ "estimate_evidence": "Entity radio audio object float +0x39C, or emitter path 142470850; script buckets it 0..1 into three levels and waits for it to settle; sorts between _GET_ENTITY_RADIO_GENRE and _GET_ENTITY_RADIO_STATION"
 }
 ```

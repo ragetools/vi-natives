@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0BBE7D0D80981DB3
-BOOL _IS_WEAPON_MOD_ON_WEAPON_OBJECT(Entity p0, int p1);
+BOOL _IS_WEAPON_MOD_ON_WEAPON_OBJECT(Object p0, int p1);
 ```
 
 ## Parameters

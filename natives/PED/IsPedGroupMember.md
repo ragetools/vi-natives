@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCB98EE6E644FE1C7
-BOOL IS_PED_GROUP_MEMBER(Entity p0, Entity p1, BOOL p2);
+BOOL IS_PED_GROUP_MEMBER(Ped p0, Entity p1, BOOL p2);
 ```
 
 ## Parameters

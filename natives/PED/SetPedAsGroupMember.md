@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9A24CE4A60CB7F01
-void SET_PED_AS_GROUP_MEMBER(Entity p0, Entity p1);
+void SET_PED_AS_GROUP_MEMBER(Ped p0, Entity p1);
 ```
 
 ## Parameters

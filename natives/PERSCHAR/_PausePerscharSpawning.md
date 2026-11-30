@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x5B6ECB8753541626
-void _PAUSE_PERSCHAR_SPAWNING(unsigned int p0);
+void _PAUSE_PERSCHAR_SPAWNING(Hash p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _PAUSE_PERSCHAR_SPAWNING(unsigned int p0);
  "return_cells": 0,
  "estimate": "PERSCHAR::_PAUSE_PERSCHAR_SPAWNING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar name hash (kenton, raul, wyman...) -> FUN_144fcd1c0 record -> FUN_14285b9c0(rec, 1): sets record+0x1a2 = 1 recursively over children (+0x130/+0x138); 0xBF1073DBCB86FCB9 (0x4bc67f0) sets it back to 0; scripts call it after _FORCE_DESPAWN_PERSCHAR at setup and the other at cleanup"
+ "estimate_evidence": "Perschar info by hash -> sets flag +0x1a2 = 1 recursively over children (+0x130/+0x138), with no release of the ped. Scripts pass names (dunk, vicki) and call it with _DISABLE_PERSISTENT_CHARACTER and _FORCE_DESPAWN_PERSCHAR."
 }
 ```

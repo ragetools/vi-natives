@@ -1,12 +1,13 @@
 ---
 ns: VEHICLE
+aliases: ["GET_VEHICLE_MAKE_NAME_HASH_FROM_MODEL"]
 confidence: rage.tools estimate low
 ---
 ## _GET_VEHICLE_MARKET_CATEGORY_FROM_MODEL
 
 ```c
-// 0x8EA42ED715E314E3
-unsigned int _GET_VEHICLE_MARKET_CATEGORY_FROM_MODEL(Any p0);
+// 0x7279FD16F3057A70
+Hash _GET_VEHICLE_MARKET_CATEGORY_FROM_MODEL(Any p0);
 ```
 
 ## Parameters
@@ -17,12 +18,12 @@ unsigned int _GET_VEHICLE_MARKET_CATEGORY_FROM_MODEL(Any p0);
 ## Research
 ```json
 {
- "rva": "0x04A86B20",
- "calls": 2,
+ "rva": "0x04A86AC0",
+ "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_VEHICLE_MARKET_CATEGORY_FROM_MODEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (model key) -> hash: model table DAT_14a922f30 info +0x1c via 140019da0; shared switches on 5 values to text labels (overridden when the model has tag 0xAD7B8C13) and joins it with E88B's value/10 into one label; \"category\" is a guess"
+ "estimate_evidence": "Model table DAT_14a922f30 info +0x18 hash returned; native.cs wrapper sits with the other model-info getters (8EA4 +0x1c, E88B +0x14). Meaning of the field is a guess."
 }
 ```

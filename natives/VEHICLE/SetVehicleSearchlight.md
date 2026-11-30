@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-signature-differs
 
 ```c
 // 0x656F4E4D7BF52DB0
-void SET_VEHICLE_SEARCHLIGHT(Entity p0, BOOL p1, BOOL p2, BOOL p3);
+void SET_VEHICLE_SEARCHLIGHT(Vehicle p0, BOOL p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

@@ -21,6 +21,6 @@ void _TELEMETRY_CHANGE_LOADOUT(Entity p0);
  "return_cells": 0,
  "estimate": "MISC::_TELEMETRY_CHANGE_LOADOUT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (Guid) -> 142638e90(type 8) -> 1426383b0 walks the player's loadout and builds metric 142635730 whose name getter decrypts to \"LOADOUT_PLAYER\"; type table 0x146204040 (type 9 = joaat \"wardrobe\", used by 0xEF80; type 7 by 0xC6FD); scripts pass Guid.Empty after an equip call; first of the telemetry run (0x44ca9f0..0x44cb240)"
+ "estimate_evidence": "FUN_1444d48a0 -> 142635730 metric 0xd6213fb8 walking the player's loadout (LOADOUT_PLAYER, type 8; 0xEF80 is type 9 wardrobe); scripts pass Guid.Empty after an equip call; modpapi types the 2-cell arg as Entity"
 }
 ```

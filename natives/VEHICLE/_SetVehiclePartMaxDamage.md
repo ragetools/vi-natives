@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE328B8CEB1FC19FA
-void _SET_VEHICLE_PART_MAX_DAMAGE(Entity p0, int p1, float p2);
+void _SET_VEHICLE_PART_MAX_DAMAGE(Vehicle p0, int p1, float p2);
 ```
 
 ## Parameters

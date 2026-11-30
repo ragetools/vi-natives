@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1BAF6545A8D34CFD
-Entity _GET_LAST_VEHICLE_PED_WAS_USING(Entity p0);
+Entity _GET_LAST_VEHICLE_PED_WAS_USING(Ped p0);
 ```
 
 ## Parameters

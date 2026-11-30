@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _MARK_GAME_MODE_FOR_EXIT
 
@@ -16,8 +16,6 @@ void _MARK_GAME_MODE_FOR_EXIT();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "MISC::_MARK_GAME_MODE_FOR_EXIT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 145b78330 -> 141d8f720(DAT_14aae3b70): if the current mode +0x40 is the default 0x31B22B23 posts 8 else posts 6 and sets +0x1a4, then sets state +0x74 = 3 (+0x70 keeps the previous); called once in shared right after 0x4CEE(0xFBE9E8BC, 0, 21) in a mode state machine; verb guessed"
+ "evidence": "posts mode event 8 (default mode) or 6 and sets +0x1a4, refreshes +0x1b2 via 142931d00, then sets game mode state +0x74 = 3 keeping the previous in +0x70 | third blind reading agrees: _MARK_GAME_MODE_READY"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0CA3380A0F4B08A6
-void TASK_CARRIABLE(Entity p0, unsigned int p1, Entity p2, unsigned int p3, int p4);
+void TASK_CARRIABLE(Entity p0, Hash p1, Ped p2, Hash p3, int p4);
 ```
 
 ## Parameters

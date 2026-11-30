@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9FC957AA5F2E2863
-void _UI_PROMPT_SET_MASH_MANUAL_MODE_INCREASE_PER_PRESS(int p0, float p1);
+void _UI_PROMPT_SET_MASH_MANUAL_MODE_INCREASE_PER_PRESS(Prompt p0, float p1);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD96A260621C6FB4D
-BOOL _HAS_EMOTIONAL_PRESET_LOADED(Entity p0, int p1);
+BOOL _HAS_EMOTIONAL_PRESET_LOADED(Ped p0, int p1);
 ```
 
 ## Parameters

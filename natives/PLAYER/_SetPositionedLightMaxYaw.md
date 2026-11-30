@@ -22,6 +22,6 @@ void _SET_POSITIONED_LIGHT_MAX_YAW(int p0, float p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_POSITIONED_LIGHT_MAX_YAW",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (index, float rad) -> FUN_14450fe40: record +0x6c = value*57.2958, +0x81 = 1; always set together with 0x68AB to the same value (pi/2 in mode 3)"
+ "estimate_evidence": "light record +0x6c = radians*57.2958, dirty +0x81; always set together with 0x68AB to the same value (pi/2 in mode 3)"
 }
 ```

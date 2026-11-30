@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x778DEB27EF54EF84
-void TASK_VEHICLE_SHOOT_AT_PED(Entity p0, Entity p1, float p2);
+void TASK_VEHICLE_SHOOT_AT_PED(Ped p0, Ped p1, float p2);
 ```
 
 ## Parameters

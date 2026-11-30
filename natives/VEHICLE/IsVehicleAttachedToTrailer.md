@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xC427798F0A4DD78D
-BOOL IS_VEHICLE_ATTACHED_TO_TRAILER(Entity p0);
+BOOL IS_VEHICLE_ATTACHED_TO_TRAILER(Vehicle p0);
 ```
 
 ## Parameters

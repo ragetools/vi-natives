@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xA647587907CCC565
-void _SET_OVERRIDE_VEHICLE_MAX_SPEED(Entity p0, float p1);
+void _SET_OVERRIDE_VEHICLE_MAX_SPEED(Vehicle p0, float p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x80843699C4B400F2
-void REMOVE_VEHICLE_CREW_EMBLEM(Entity p0, int p1);
+void REMOVE_VEHICLE_CREW_EMBLEM(Vehicle p0, int p1);
 ```
 
 ## Parameters

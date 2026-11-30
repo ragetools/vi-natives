@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x833686498630267D
-int GET_PED_PARACHUTE_STATE(Entity p0);
+int GET_PED_PARACHUTE_STATE(Ped p0);
 ```
 
 ## Parameters

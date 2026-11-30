@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE92BFD6718D9FDC2
-BOOL _DOES_VEHICLE_HAVE_A_SEARCHLIGHT(Entity p0);
+BOOL _DOES_VEHICLE_HAVE_A_SEARCHLIGHT(Vehicle p0);
 ```
 
 ## Parameters

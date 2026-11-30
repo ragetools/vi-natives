@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x3A60943E38F056FC
-void ADD_VEHICLE_UPSIDEDOWN_CHECK(Entity p0);
+void ADD_VEHICLE_UPSIDEDOWN_CHECK(Vehicle p0);
 ```
 
 ## Parameters

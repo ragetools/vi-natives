@@ -21,6 +21,6 @@ void _CLEAR_ACTIVE_PLAYER_ENTRIES(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_CLEAR_ACTIVE_PLAYER_ENTRIES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int list 0/1): local player ped +0x1090 component (the one 0xD53B fills): 1 runs FUN_145a6dee0 over the 0xC0-byte entries of +0x360, 0 runs FUN_145a6dd20 over +0x30, each entry through FUN_145a6dd90; scripts call (0) then (1); entry noun guessed"
+ "estimate_evidence": "(0/1): local player component (the one 0xD53B fills) under its lock: 1 runs FUN_145a6dd90 over the 0xC0-byte entries at +0x360, 0 over +0x30, each removed with an event hash; scripts call (0) and (0),(1) on cleanup; entry kind unknown"
 }
 ```

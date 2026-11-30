@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x30E9A1F2589D3629
-void _SET_PED_BLACKBOARD_HASH(Entity p0, int p1, int p2, int p3);
+void _SET_PED_BLACKBOARD_HASH(Ped p0, int p1, int p2, int p3);
 ```
 
 ## Parameters

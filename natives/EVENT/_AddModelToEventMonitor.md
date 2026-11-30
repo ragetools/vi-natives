@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9BB568019F752C95
-void _ADD_MODEL_TO_EVENT_MONITOR(unsigned int p0, BOOL p1, BOOL p2);
+void _ADD_MODEL_TO_EVENT_MONITOR(Hash p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

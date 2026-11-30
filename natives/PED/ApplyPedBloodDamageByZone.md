@@ -6,7 +6,7 @@ confidence: rage.tools layout+scripthook-vi
 
 ```c
 // 0x4D5D9DF525455468
-void APPLY_PED_BLOOD_DAMAGE_BY_ZONE(Entity p0, float p1, float p2, float p3, float p4);
+void APPLY_PED_BLOOD_DAMAGE_BY_ZONE(Ped p0, float p1, float p2, float p3, float p4);
 ```
 
 ## Parameters

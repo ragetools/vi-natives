@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x8E92571EF628502C
-BOOL DETECT_PLAYER_SHOT_NEAR_PED(Entity p0, int p1);
+BOOL DETECT_PLAYER_SHOT_NEAR_PED(Ped p0, int p1);
 ```
 
 ## Parameters

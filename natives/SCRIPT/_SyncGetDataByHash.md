@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9C2D28FB1F9C1F71
-BOOL _SYNC_GET_DATA_BY_HASH(int p0, Any* p1);
+BOOL _SYNC_GET_DATA_BY_HASH(int p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _SYNC_GET_DATA_BY_HASH(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "SCRIPT::_SYNC_GET_DATA_BY_HASH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, &out) -> 14447b0c0: 142b241f0 lookup, copies record +0x20/+0x28 via 141079700 and two more fields to out; returns found; nothing names the subsystem; prefix only satisfies SUBMIT_SCRIPT_EVENT..TAG_ACTIVATE_SCOPE_WITH_FILTER"
+ "estimate_evidence": "14447b0c0: 142b241f0(hash) lookup; on hit copies record +0x20/+0x28 into a 28-byte out and returns found. Scripts call it with a tag hash when _GET_ALL_ENTITIES_WITH_TAG finds none. Subsystem unnamed; placeholder family for order."
 }
 ```

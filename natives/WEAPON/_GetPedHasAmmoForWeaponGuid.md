@@ -1,17 +1,17 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_PED_HAS_AMMO_FOR_WEAPON_GUID
 
 ```c
 // 0xD1850149DD0BAE01
-BOOL _GET_PED_HAS_AMMO_FOR_WEAPON_GUID(Entity p0, Any* p1);
+BOOL _GET_PED_HAS_AMMO_FOR_WEAPON_GUID(Ped p0, Any* weaponGuid);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **weaponGuid**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _GET_PED_HAS_AMMO_FOR_WEAPON_GUID(Entity p0, Any* p1);
  "calls": 3,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "WEAPON::_GET_PED_HAS_AMMO_FOR_WEAPON_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, &System.Guid) -> bool: ped inventory 1450ab0d0, 1410ff7b0 reads the guid into a weapon reference, finds it in the inventory map and returns 141614b50 (+0x190 ammo state, ammo kind +0x30 1/2); scripts skip a weapon group when it is false"
+ "evidence": "ped inventory 1450ab0d0, reads the guid, finds the weapon item and runs the check shared with _GET_HAS_PED_GOT_WEAPON (141614b50, ammo/max-ammo path); scripts gate on it; exact noun guessed | third blind reading agrees: _GET_PED_HAS_WEAPON_GUID"
 }
 ```

@@ -20,6 +20,6 @@ BOOL _GET_CURRENT_TEMPERATURE_IS_NORMAL();
  "return_cells": 1,
  "estimate": "MISC::_GET_CURRENT_TEMPERATURE_IS_NORMAL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 142372270: weather float 0x14ab49f68 == 0; siblings 0x40221393 (<0, 140564400) and 9587 (>0); script: (<0 or ==0) and temperature<22 means cool"
+ "estimate_evidence": "Returns weather float 14ab49f68 == 0 (vcmpss eq); siblings 4022 (< 0) and 9587 (> 0). Story script: (4022 or 8633) and value < 22 means cool."
 }
 ```

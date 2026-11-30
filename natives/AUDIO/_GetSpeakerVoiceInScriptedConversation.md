@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x0982690E6B551B14
-unsigned int _GET_SPEAKER_VOICE_IN_SCRIPTED_CONVERSATION(int p0, int p1);
+Hash _GET_SPEAKER_VOICE_IN_SCRIPTED_CONVERSATION(int p0, int p1);
 ```
 
 ## Parameters

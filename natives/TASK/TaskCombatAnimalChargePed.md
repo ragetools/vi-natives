@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x30660C9711C55BEB
-void TASK_COMBAT_ANIMAL_CHARGE_PED(Entity p0, Entity p1, BOOL p2, BOOL p3);
+void TASK_COMBAT_ANIMAL_CHARGE_PED(Ped p0, Ped p1, Any p2, BOOL p3);
 ```
 
 ## Parameters

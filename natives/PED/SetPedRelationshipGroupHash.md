@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7D62226D37F58B53
-void SET_PED_RELATIONSHIP_GROUP_HASH(Entity p0, unsigned int p1);
+void SET_PED_RELATIONSHIP_GROUP_HASH(Ped p0, Hash p1);
 ```
 
 ## Parameters

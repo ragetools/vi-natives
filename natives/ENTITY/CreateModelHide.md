@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x04C3BBD9F967B74C
-void CREATE_MODEL_HIDE(Vector3 p0, float p1, unsigned int p2, BOOL p3, BOOL p4);
+void CREATE_MODEL_HIDE(Vector3 p0, float p1, Hash p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

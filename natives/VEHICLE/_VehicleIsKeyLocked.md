@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x4ED3FB8C7EAA94AF
-BOOL _VEHICLE_IS_KEY_LOCKED(Entity p0);
+BOOL _VEHICLE_IS_KEY_LOCKED(Vehicle p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _VEHICLE_IS_KEY_LOCKED(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_VEHICLE_IS_KEY_LOCKED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> bool: 145e8b2c0: component 0x12 (1450572a0) byte +0x11 & 0x30, i.e. bits 12 or 13 of the flags +0x10 whose bit 13 0xE0EF (low _SET_VEHICLE_NEEDS_KEYS) sets; scripts refuse an action (code 18) when it is true and the switch partner is active; bracket USE_WAYPOINT..VEHICLE_WAYPOINT"
+ "estimate_evidence": "145e8b2c0: component 1450572a0 byte +0x11 & 0x30 (bits 12/13 of flags +0x10, bit 13 the needs-keys bit); scripts refuse entry/hotwire with a reason code when true."
 }
 ```

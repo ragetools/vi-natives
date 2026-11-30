@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x737FF61BE90B904E
-BOOL GET_POSITION_BY_SIDE_OF_ROAD(Vector3 p0, int p1, Any* p2);
+BOOL GET_POSITION_BY_SIDE_OF_ROAD(Vector3 p0, int p1, Vector3* p2);
 ```
 
 ## Parameters

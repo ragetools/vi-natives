@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x4507736D2852C381
-unsigned int _GET_PED_INTERACTION_PERSONALITY(Entity p0);
+Hash _GET_PED_INTERACTION_PERSONALITY(Ped p0);
 ```
 
 ## Parameters

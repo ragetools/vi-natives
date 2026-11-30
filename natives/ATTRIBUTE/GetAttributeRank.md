@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD6FBF21F5B371DC1
-int GET_ATTRIBUTE_RANK(Entity p0, int p1);
+int GET_ATTRIBUTE_RANK(Ped p0, int p1);
 ```
 
 ## Parameters

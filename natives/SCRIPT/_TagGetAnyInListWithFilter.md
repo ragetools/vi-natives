@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x61DE3301D84733A6
-int _TAG_GET_ANY_IN_LIST_WITH_FILTER(unsigned int p0, unsigned int p1, Any p2, Any p3, Any p4, Any p5);
+int _TAG_GET_ANY_IN_LIST_WITH_FILTER(Hash p0, Hash p1, Any p2, Any p3, Any p4, Any p5);
 ```
 
 ## Parameters

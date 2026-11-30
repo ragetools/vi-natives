@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x7A7272897F7E8A4B
-Entity _TAG_GET_ENTRIES_OF_LIST_IN_SCOPE(unsigned int p0, int p1);
+Entity _TAG_GET_ENTRIES_OF_LIST_IN_SCOPE(Hash p0, int p1);
 ```
 
 ## Parameters

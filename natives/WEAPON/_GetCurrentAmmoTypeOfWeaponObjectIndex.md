@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x635344FA7BEFA8BF
-unsigned int _GET_CURRENT_AMMO_TYPE_OF_WEAPON_OBJECT_INDEX(Entity p0);
+Hash _GET_CURRENT_AMMO_TYPE_OF_WEAPON_OBJECT_INDEX(Object p0);
 ```
 
 ## Parameters

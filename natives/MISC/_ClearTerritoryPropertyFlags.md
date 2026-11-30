@@ -1,27 +1,25 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+aliases: ["_CLEAR_GLOBAL_TERRITORY_PROPERTY_FLAGS"]
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CLEAR_TERRITORY_PROPERTY_FLAGS
 
 ```c
-// 0xED8DCFCD7DCDCE0C
-void _CLEAR_TERRITORY_PROPERTY_FLAGS(int p0, int p1);
+// 0xC907A21587638C98
+void _CLEAR_TERRITORY_PROPERTY_FLAGS(int mask);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **mask**:
 
 ## Research
 ```json
 {
- "rva": "0x03C066A0",
- "calls": 8,
- "arg_cells": 2,
+ "rva": "0x03C06520",
+ "calls": 4,
+ "arg_cells": 1,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_TERRITORY_PROPERTY_FLAGS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash, mask) -> thunk 142afaf60: clears mask bits of record +0x30 (setter 142afaf00 ORs them; _GET_PROPERTY_DATA_OF_TERRITORY reads +0x30) and posts event type 1 (145cc9da0) when it changed; compound* programs; same event as C907"
+ "evidence": "(mask): clears the mask bits of global word 0x147bd1c98 (the territory property word) and posts event 0x253 when it changed. shared.cs wrappers call it with 1 and 2. | blind second reading: _CLEAR_TERRITORY_DEFAULT_FLAGS"
 }
 ```

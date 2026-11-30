@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAB17C477DC8FC32E
-void TASK_PLANE_MISSION(Entity p0, Entity p1, Entity p2, Entity p3, Vector3 p4, int p5, float p6, float p7, float p8, int p9, Vector3 p10, Vector3 p11);
+void TASK_PLANE_MISSION(Ped p0, Vehicle p1, Vehicle p2, Ped p3, Vector3 p4, int p5, float p6, float p7, float p8, int p9, Vector3 p10, Vector3 p11);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x37863328D6A1C331
-BOOL PED_HAS_USE_SCENARIO_TASK(Entity p0);
+BOOL PED_HAS_USE_SCENARIO_TASK(Ped p0);
 ```
 
 ## Parameters

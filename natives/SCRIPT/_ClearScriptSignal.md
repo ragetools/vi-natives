@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x967A55034874451C
-void _CLEAR_SCRIPT_SIGNAL(unsigned int p0, int p1);
+void _CLEAR_SCRIPT_SIGNAL(Hash p0, int p1);
 ```
 
 ## Parameters

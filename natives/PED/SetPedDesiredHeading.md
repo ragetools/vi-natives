@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD557018F55A58131
-void SET_PED_DESIRED_HEADING(Entity p0, float p1);
+void SET_PED_DESIRED_HEADING(Ped p0, float p1);
 ```
 
 ## Parameters

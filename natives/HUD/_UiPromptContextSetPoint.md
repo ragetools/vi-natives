@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xD3C7B04C517B3A11
-void _UI_PROMPT_CONTEXT_SET_POINT(int p0, Vector3 p1);
+void _UI_PROMPT_CONTEXT_SET_POINT(Prompt p0, Vector3 p1);
 ```
 
 ## Parameters

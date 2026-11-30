@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x996762451A138FFA
-BOOL _GET_POSITION_ALONG_ROUTE(int p0, float p1, Any* p2, Any* p3);
+BOOL _GET_POSITION_ALONG_ROUTE(int p0, float p1, Any* p2, Any p3);
 ```
 
 ## Parameters

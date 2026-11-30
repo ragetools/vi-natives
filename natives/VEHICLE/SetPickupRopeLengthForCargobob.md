@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xB4CE654F54B6E26B
-void SET_PICKUP_ROPE_LENGTH_FOR_CARGOBOB(Entity p0, float p1, float p2, BOOL p3);
+void SET_PICKUP_ROPE_LENGTH_FOR_CARGOBOB(Vehicle p0, float p1, float p2, BOOL p3);
 ```
 
 ## Parameters

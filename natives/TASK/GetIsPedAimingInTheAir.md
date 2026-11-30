@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0xBF5E0AC0FB7E20F1
-BOOL GET_IS_PED_AIMING_IN_THE_AIR(Entity p0);
+BOOL GET_IS_PED_AIMING_IN_THE_AIR(Ped p0);
 ```
 
 ## Parameters

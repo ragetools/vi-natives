@@ -6,7 +6,7 @@ confidence: rage.tools layout+scripthook-vi
 
 ```c
 // 0x3F617F44825B0699
-BOOL IS_VEHICLE_WRECKED(Entity p0);
+BOOL IS_VEHICLE_WRECKED(Vehicle p0);
 ```
 
 ## Parameters

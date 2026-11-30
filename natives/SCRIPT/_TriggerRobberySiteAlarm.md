@@ -1,16 +1,16 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _TRIGGER_ROBBERY_SITE_ALARM
 
 ```c
 // 0x458EBEB961382E0A
-void _TRIGGER_ROBBERY_SITE_ALARM(unsigned int p0, Entity p1);
+void _TRIGGER_ROBBERY_SITE_ALARM(Hash site, Ped p1);
 ```
 
 ## Parameters
-* **p0**:
+* **site**:
 * **p1**:
 
 ## Research
@@ -20,8 +20,6 @@ void _TRIGGER_ROBBERY_SITE_ALARM(unsigned int p0, Entity p1);
  "calls": 23,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "SCRIPT::_TRIGGER_ROBBERY_SITE_ALARM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 14446aa10: site by hash in DAT_14ab76980, ped may be null, then 142dfe5d0(site, ped); robberbankjob calls it with the site hash and returns; effect not read"
+ "evidence": "site by hash, optional ped; propagates the ped to every other robbery site sharing the area id (+0x294/+0x2b8) via 142ddbff0; called when the player has a wanted level; effect name guessed | third blind reading agrees: _TRIGGER_ROBBERY_SITE_ALERT"
 }
 ```

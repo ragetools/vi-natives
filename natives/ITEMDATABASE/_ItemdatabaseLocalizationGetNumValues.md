@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x5EC11515B677A27D
-unsigned int _ITEMDATABASE_LOCALIZATION_GET_NUM_VALUES(int p0, int p1, int p2);
+Hash _ITEMDATABASE_LOCALIZATION_GET_NUM_VALUES(int p0, int p1, int p2);
 ```
 
 ## Parameters

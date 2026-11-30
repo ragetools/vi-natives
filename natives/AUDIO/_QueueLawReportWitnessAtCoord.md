@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF625BBF071B1E61D
-BOOL _QUEUE_LAW_REPORT_WITNESS_AT_COORD(Entity p0, Vector3 p1, int p2, int p3);
+BOOL _QUEUE_LAW_REPORT_WITNESS_AT_COORD(Ped p0, Vector3 p1, int p2, int p3);
 ```
 
 ## Parameters
@@ -26,6 +26,6 @@ BOOL _QUEUE_LAW_REPORT_WITNESS_AT_COORD(Entity p0, Vector3 p1, int p2, int p3);
  "return_cells": 1,
  "estimate": "AUDIO::_QUEUE_LAW_REPORT_WITNESS_AT_COORD",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, coords, hash, kind) -> bool: like D9C0 but other builders (142468e30..) taking the ped first and flag 1; a script tests the result before acting; 'witness' is a guess"
+ "estimate_evidence": "(ped, coords, hash, type 1..6) -> 144c04b70 switches on type to report builders (type 6 adds weather), returns bool; scripts pass the player and his coords and test the result; 'witness' is a guess"
 }
 ```

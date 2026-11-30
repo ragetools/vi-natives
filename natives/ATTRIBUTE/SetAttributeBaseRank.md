@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA2B82B1AA25ED1FD
-void SET_ATTRIBUTE_BASE_RANK(Entity p0, int p1, int p2);
+void SET_ATTRIBUTE_BASE_RANK(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

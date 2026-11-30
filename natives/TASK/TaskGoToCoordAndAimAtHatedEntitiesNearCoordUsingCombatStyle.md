@@ -7,7 +7,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0xACE584FD471329E0
-void TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD_USING_COMBAT_STYLE(Entity p0, Vector3 p1, float p2, Entity p3, BOOL p4, unsigned int p5, float p6, float p7, float p8, int p9, float p10, float p11, BOOL p12);
+void TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD_USING_COMBAT_STYLE(Ped p0, Vector3 p1, float p2, Vehicle p3, BOOL p4, Hash p5, float p6, float p7, float p8, int p9, float p10, float p11, const char* p12);
 ```
 
 ## Parameters

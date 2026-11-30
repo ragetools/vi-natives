@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x285428D440A82814
-int _GET_COP_POPULATION_SET_FOR_JURISDICTION(int p0, unsigned int p1);
+int _GET_COP_POPULATION_SET_FOR_JURISDICTION(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ int _GET_COP_POPULATION_SET_FOR_JURISDICTION(int p0, unsigned int p1);
  "return_cells": 1,
  "estimate": "LAW::_GET_COP_POPULATION_SET_FOR_JURISDICTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (area id, hash) -> 1418be9a0: script area 144f1f810, extension 0x67 (144f93d60), its key into table 142af6770 (DAT_14a9e8ae0) maps the hash to another hash (input returned when absent); first argument is 0xDF23 (jurisdiction of ped), result used near GET_NUM_MODELS_IN_POPULATION_SET; cop population set rests on that use"
+ "estimate_evidence": "Looks up the area id, its extension of type 0x67, and maps the hash through that extension's sorted table, returning the input hash when absent. Scripts pass _GET_JURISDICTION_OF_PED and population/model-set hashes before RESERVE_AMBIENT_PEDS."
 }
 ```

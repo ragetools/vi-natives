@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x58EB2497FA5FEFF1
-Entity _GET_ITEM_INTERACTION_PROP_ENTITY(Entity p0, unsigned int p1);
+Entity _GET_ITEM_INTERACTION_PROP_ENTITY(Ped p0, Hash p1);
 ```
 
 ## Parameters

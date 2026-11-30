@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x05DEF27D30079634
-void GET_PED_NEARBY_VEHICLES(Entity p0, Any* p1);
+void GET_PED_NEARBY_VEHICLES(Ped p0, Any* p1);
 ```
 
 ## Parameters

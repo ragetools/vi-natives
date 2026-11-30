@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_RUBBER_BANDING_PARAMS
 
@@ -33,8 +33,6 @@ BOOL _SET_RUBBER_BANDING_PARAMS(Entity p0, Any p1, Any p2, Any p3, Any p4, Any p
  "calls": 19,
  "arg_cells": 14,
  "return_cells": 1,
- "estimate": "VEHICLE::_SET_RUBBER_BANDING_PARAMS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, 12-cell struct) -> bool: 142e506e0 copies 0x60 bytes into table 14a4b9c58 at the vehicle's pool index (stride 0x88, count 14a4b9c6c); struct {bool, 10, 25, 0.25, 0.5, bool, 50, 30, 100, 15} set by chase/follow missions (freewaychallenge, gangcarfollow) after a driving-style call; purpose guessed"
+ "evidence": "(vehicle, 12-cell struct) -> bool: copies 0x60 bytes into table 14a4b9c58 entry of the vehicle (stride 0x88) found by 14064b4a0, false if not registered; struct of speeds/distances (0.8, 0.7, 20, 60, 100, 10) set on chase/getaway vehicles | third blind reading agrees: _SET_RUBBER_BANDING_PARAMS"
 }
 ```

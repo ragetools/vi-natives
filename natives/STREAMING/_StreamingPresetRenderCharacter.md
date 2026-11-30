@@ -1,18 +1,18 @@
 ---
 ns: STREAMING
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _STREAMING_PRESET_RENDER_CHARACTER
 
 ```c
 // 0x07F7AC553636FE1F
-BOOL _STREAMING_PRESET_RENDER_CHARACTER(int p0, Entity p1, int p2);
+BOOL _STREAMING_PRESET_RENDER_CHARACTER(Hash name, Entity p1, int flags);
 ```
 
 ## Parameters
-* **p0**:
+* **name**:
 * **p1**:
-* **p2**:
+* **flags**:
 
 ## Return value
 
@@ -23,8 +23,6 @@ BOOL _STREAMING_PRESET_RENDER_CHARACTER(int p0, Entity p1, int p2);
  "calls": 4,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "STREAMING::_STREAMING_PRESET_RENDER_CHARACTER",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (character name hash, entity, BOOL) -> 143c224b0: entity -> pool id, 14261d720 (manager DAT_14875b5a0, callback 14261d330) returns BOOL; called only after 0x50A8 and 0xD63B succeed, with _GET_PERSCHAR_NAME(char) and the character's entity"
+ "evidence": "143c224b0: entity -> pool handle, then a request with the perschar name, handle and flag to preset manager 14875b5a0 (14261d330, callback 14261d780); called only once preset_onthefly_render_characters is requested and ready. | adjudicated (A)"
 }
 ```

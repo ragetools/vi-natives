@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x57744004EC6DEFA2
-void _ADD_PROP_TO_MINIMAP(unsigned int p0, float p1, float p2, int p3, int p4);
+void _ADD_PROP_TO_MINIMAP(Hash p0, float p1, float p2, int p3, int p4);
 ```
 
 ## Parameters

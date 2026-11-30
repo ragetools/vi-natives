@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x4B847FD75D0C01AA
-void _OVERRIDE_PED_SPEECH_FLAG_51(Entity p0, BOOL p1);
+void _OVERRIDE_PED_SPEECH_FLAG_51(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _OVERRIDE_PED_SPEECH_FLAG_51(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "AUDIO::_OVERRIDE_PED_SPEECH_FLAG_51",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 144c05c00: same component +0xe48 bit 51 = !arg (pair of 0F03, next bit); stunt and vehicle scripts pass 0 then 1"
+ "estimate_evidence": "144c05c00: same speech component +0xe48 bit 51 = !toggle (pair of 0x0F03683D, next bit); stunt and vehicle scripts pass 0 then 1"
 }
 ```

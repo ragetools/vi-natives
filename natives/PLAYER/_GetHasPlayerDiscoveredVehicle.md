@@ -24,6 +24,6 @@ BOOL _GET_HAS_PLAYER_DISCOVERED_VEHICLE(int p0, Entity p1);
  "return_cells": 1,
  "estimate": "PLAYER::_GET_HAS_PLAYER_DISCOVERED_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, entity) -> bool: FUN_144517dc0: component +0x10E8 list +0xAC/+0xB0 (as 0x17E9); its call site uses it when IS_ENTITY_A_VEHICLE and 0xA76A for animals; vehicle word from that call site"
+ "estimate_evidence": "FUN_144517dc0: copy of 0x17E9's test on list +0xAC/+0xB0 of component +0x10E8; its call site uses it only when IS_ENTITY_A_VEHICLE"
 }
 ```

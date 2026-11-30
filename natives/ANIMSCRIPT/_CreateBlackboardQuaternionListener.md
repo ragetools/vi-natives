@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x43B7B995FD682F72
-Any _CREATE_BLACKBOARD_QUATERNION_LISTENER(Any* p0, Any* p1);
+Any _CREATE_BLACKBOARD_QUATERNION_LISTENER(Any p0, Any p1);
 ```
 
 ## Parameters

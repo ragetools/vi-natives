@@ -7,7 +7,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x9B2B5774602469A3
-float GET_PED_LASSO_HOGTIE_FLAG(Entity p0, int p1);
+float GET_PED_LASSO_HOGTIE_FLAG(Ped p0, int p1);
 ```
 
 ## Parameters

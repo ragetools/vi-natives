@@ -21,6 +21,6 @@ void _BLOCK_FRAGMENT_BREAKING(BOOL p0);
  "return_cells": 0,
  "estimate": "GRAPHICS::_BLOCK_FRAGMENT_BREAKING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): 1435d5220 writes global byte 148d3be60; 140d0eaa0 returns !byte & 148d3bdc0, gating a per-frame pass (140d0e8b0); script toggles 1/0 from two task callbacks; bracket _BLOCK_FACTION_FOR_ENTITY.._BLOCK_PICKUP_OBJECT_LIGHT; the pass's purpose is not read, the noun is the earlier estimate"
+ "estimate_evidence": "(bool): writes global byte 0x148d3be60, which gates a per-frame engine pass. Called 1/0 in a task enter/exit pair; the noun is a guess."
 }
 ```

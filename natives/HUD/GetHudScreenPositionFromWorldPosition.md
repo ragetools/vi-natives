@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x710EF4BD4C637E9D
-int GET_HUD_SCREEN_POSITION_FROM_WORLD_POSITION(Vector3 p0, Any* p1, Any* p2);
+int GET_HUD_SCREEN_POSITION_FROM_WORLD_POSITION(Vector3 p0, Vector3* p1, Vector3* p2);
 ```
 
 ## Parameters

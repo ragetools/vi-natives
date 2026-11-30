@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1DCC2C16FEAFF6BF
-BOOL _IS_WEAPON_SELECTION_DISABLED_FOR_PED(Entity p0, int p1);
+BOOL _IS_WEAPON_SELECTION_DISABLED_FOR_PED(Ped p0, int p1);
 ```
 
 ## Parameters

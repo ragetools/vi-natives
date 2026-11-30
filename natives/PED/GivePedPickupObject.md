@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0xBA8FE47081B718C3
-void GIVE_PED_PICKUP_OBJECT(Entity p0, Entity p1, BOOL p2);
+void GIVE_PED_PICKUP_OBJECT(Ped p0, Object p1, BOOL p2);
 ```
 
 ## Parameters

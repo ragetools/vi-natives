@@ -21,6 +21,6 @@ void _SET_FLOW_STEALTH_LEVEL(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_FLOW_STEALTH_LEVEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (byte) -> FUN_1444eeb10: DAT_149e24bc0 = value; its one reader FUN_140386e50 divides a perception value by (1 << level); shared.cs passes a per-player level that resets when a game-timer deadline passes; noun a guess forced by the bracket (SET_FLEEING_... < x < 0x54D9)"
+ "estimate_evidence": "Stores a byte in global 149e24bc0; its one reader divides a perception value by (1 << level); shared.cs passes a per-player-character level that resets after a game-timer expiry, 0 otherwise"
 }
 ```

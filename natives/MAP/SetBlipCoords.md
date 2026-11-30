@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1DC2B631B0098B0A
-BOOL SET_BLIP_COORDS(int p0, Vector3 p1);
+BOOL SET_BLIP_COORDS(Blip p0, Vector3 p1);
 ```
 
 ## Parameters

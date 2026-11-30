@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC2735C01B8F8163D
-void _REMOVE_TARGET(Entity p0, Entity p1);
+void _REMOVE_TARGET(Ped p0, Ped p1);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4A7480D7F2FF1220
-BOOL _UI_PROMPT_IS_PROMPT_ENABLED(int p0);
+BOOL _UI_PROMPT_IS_PROMPT_ENABLED(Prompt p0);
 ```
 
 ## Parameters

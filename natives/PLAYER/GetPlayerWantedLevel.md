@@ -6,7 +6,7 @@ confidence: verified-medium
 
 ```c
 // 0xF6740262543ACD06
-int GET_PLAYER_WANTED_LEVEL(Entity p0);
+int GET_PLAYER_WANTED_LEVEL(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xDE3E9304FE45C512
-void SET_DISABLE_FRAG_DAMAGE(Entity p0, BOOL p1);
+void SET_DISABLE_FRAG_DAMAGE(Object p0, BOOL p1);
 ```
 
 ## Parameters

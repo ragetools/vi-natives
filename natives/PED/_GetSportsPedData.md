@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x05EEB529A39B2789
-void _GET_SPORTS_PED_DATA(Entity p0, Any* p1);
+void _GET_SPORTS_PED_DATA(Ped p0, Any p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x390A1492955C235D
-unsigned int GET_ITEM_INTERACTION_STATE(Entity p0);
+Hash GET_ITEM_INTERACTION_STATE(Ped p0);
 ```
 
 ## Parameters

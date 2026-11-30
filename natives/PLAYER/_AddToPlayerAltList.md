@@ -1,18 +1,18 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _ADD_TO_PLAYER_ALT_LIST
 
 ```c
 // 0xF7C6A5E3507AB2AC
-void _ADD_TO_PLAYER_ALT_LIST(int p0, Any p1, int p2);
+void _ADD_TO_PLAYER_ALT_LIST(int player, Any key, int value);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
+* **player**:
+* **key**:
+* **value**:
 
 ## Research
 ```json
@@ -21,8 +21,6 @@ void _ADD_TO_PLAYER_ALT_LIST(int p0, Any p1, int p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PLAYER::_ADD_TO_PLAYER_ALT_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, int64 key, int): local player (FUN_1404b0330) -> manager 0x1478b0768 -> FUN_1428475e0 adds (key,int) to the list at +0x108 if the key is absent (FUN_1428473e0); scripts use it when the mode field f_48 is 1 and 0xB18B otherwise, looping over items built from 0xB330F335BBABBCF7; meaning unread"
+ "evidence": "Local player (0x14ab56e38) record: FUN_1428473e0 appends (64-bit key, int) to the growable list at +0x108 if the key is absent; story000 loops an array of {key, int} into it; meaning of the list unread. | blind second reading: _ADD_VALUE_TO_PLAYER_LIST_A"
 }
 ```

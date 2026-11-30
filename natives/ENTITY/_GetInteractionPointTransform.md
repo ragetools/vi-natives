@@ -1,20 +1,20 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_INTERACTION_POINT_TRANSFORM
 
 ```c
 // 0x90764633157666D2
-BOOL _GET_INTERACTION_POINT_TRANSFORM(Entity p0, int p1, Any* p2, Any* p3, BOOL p4);
+BOOL _GET_INTERACTION_POINT_TRANSFORM(Entity p0, Hash pointHash, Vector3* outPosition, Vector3* outRotation, BOOL worldSpace);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
-* **p2**:
-* **p3**:
-* **p4**:
+* **pointHash**:
+* **outPosition**:
+* **outRotation**:
+* **worldSpace**:
 
 ## Return value
 
@@ -25,8 +25,6 @@ BOOL _GET_INTERACTION_POINT_TRANSFORM(Entity p0, int p1, Any* p2, Any* p3, BOOL 
  "calls": 8,
  "arg_cells": 6,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_INTERACTION_POINT_TRANSFORM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, point hash, &vec, &vec, bool) -> bool: same archetype-extension lookup as 0x2990 (0x50-byte entries by hash), writes a position and a direction/rotation vector, bool = world space (always 1); scripts fall back to Global_E0 on failure; pair with 0x2990, COORDS < TRANSFORM"
+ "evidence": "143c2ece0: same archetype-extension point lookup as 0x2990; computes a position and a direction/rotation vector, transformed to world space when the bool is set. Used together with 0x2990 in shared.cs. | blind second reading: _GET_INTERACTION_POINT_TRANSFORM"
 }
 ```

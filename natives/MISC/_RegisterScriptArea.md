@@ -1,16 +1,16 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _REGISTER_SCRIPT_AREA
 
 ```c
 // 0x22AC0B6AFDE085CC
-BOOL _REGISTER_SCRIPT_AREA(int p0);
+BOOL _REGISTER_SCRIPT_AREA(int area);
 ```
 
 ## Parameters
-* **p0**:
+* **area**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ BOOL _REGISTER_SCRIPT_AREA(int p0);
  "calls": 102,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_REGISTER_SCRIPT_AREA",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1458bbb00 -> FUN_141bd20b0 appends to a unique list at DAT_1492c7410+0xB0; that manager also holds a hash-sorted 0x70-byte table used by the helper of _SET_EVENT_TRACKER_FOR_PED, so the list's purpose is unclear; ids come from 2C02 / 07DF (script areas)"
+ "evidence": "Appends the int to a unique growable list at manager 0x1492c7410+0xB0, returning FALSE if already present; scripts pass SCRIPT._TAG_GET_AREA results right after _ATTACH_SCRIPT_AREA_TO_ENTITY. | blind second reading: _REGISTER_SCRIPT_AREA"
 }
 ```

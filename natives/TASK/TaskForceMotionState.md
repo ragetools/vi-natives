@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0010E854B0FA91E5
-void TASK_FORCE_MOTION_STATE(Entity p0, unsigned int p1, BOOL p2);
+void TASK_FORCE_MOTION_STATE(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

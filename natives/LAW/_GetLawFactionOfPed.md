@@ -1,12 +1,12 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_LAW_FACTION_OF_PED
 
 ```c
 // 0x9AB9EA8A6F0865EC
-int _GET_LAW_FACTION_OF_PED(Entity p0);
+int _GET_LAW_FACTION_OF_PED(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _GET_LAW_FACTION_OF_PED(Entity p0);
  "calls": 50,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "LAW::_GET_LAW_FACTION_OF_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped 14526e340 -> 145daa490: law component (144f68b80 via +0x9c) default jurisdiction slot +0xcc00 -> 140019da0 -> faction id, 0 for a null ped; scripts feed it straight into _CLEAR_PED_CRIMES_FOR_FACTION(ped, this(ped or null), ped); the A..S names before it give no usable bracket here"
+ "evidence": "145daa490: ped +0x9c -> law component (144f68b80, shared with GET_MAX_WANTED_LEVEL) +0xcc00 -> faction id, 0 for a null ped; scripts feed the result straight into _CLEAR_PED_CRIMES_FOR_FACTION. | third blind reading agrees: _GET_PED_CURRENT_LAW_FACTION"
 }
 ```

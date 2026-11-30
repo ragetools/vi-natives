@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5B98DBEDAAF31C6D
-void SET_VEHICLE_DOOR_OPEN(Entity p0, int p1, BOOL p2, BOOL p3);
+void SET_VEHICLE_DOOR_OPEN(Vehicle p0, int p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

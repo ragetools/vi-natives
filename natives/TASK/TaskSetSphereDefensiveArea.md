@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x74AD565B6CC3F9AE
-void TASK_SET_SPHERE_DEFENSIVE_AREA(Entity p0, Vector3 p1, float p2);
+void TASK_SET_SPHERE_DEFENSIVE_AREA(Ped p0, Vector3 p1, float p2);
 ```
 
 ## Parameters

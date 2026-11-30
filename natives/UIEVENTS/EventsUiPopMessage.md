@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x0B7137C67175DC96
-void EVENTS_UI_POP_MESSAGE(unsigned int p0);
+void EVENTS_UI_POP_MESSAGE(Hash p0);
 ```
 
 ## Parameters

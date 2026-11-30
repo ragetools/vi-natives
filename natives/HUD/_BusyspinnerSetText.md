@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x33BAC61B8087328A
-void _BUSYSPINNER_SET_TEXT(Any p0);
+void _BUSYSPINNER_SET_TEXT(const char* p0);
 ```
 
 ## Parameters

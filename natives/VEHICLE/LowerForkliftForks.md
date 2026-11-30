@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x5B0D1BD10525D76C
-void LOWER_FORKLIFT_FORKS(Entity p0);
+void LOWER_FORKLIFT_FORKS(Vehicle p0);
 ```
 
 ## Parameters

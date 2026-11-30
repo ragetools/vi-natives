@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x5BC35F59B5296BF2
-BOOL ARE_ALL_VEHICLE_WINDOWS_INTACT(Entity p0);
+BOOL ARE_ALL_VEHICLE_WINDOWS_INTACT(Vehicle p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1634B203627201D2
-void _RESET_PED_BRAWLING_STYLE(Entity p0);
+void _RESET_PED_BRAWLING_STYLE(Ped p0);
 ```
 
 ## Parameters

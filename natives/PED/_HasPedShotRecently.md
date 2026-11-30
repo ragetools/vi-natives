@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x94781DCF48244D67
-BOOL _HAS_PED_SHOT_RECENTLY(Entity p0, float p1);
+BOOL _HAS_PED_SHOT_RECENTLY(Ped p0, float p1);
 ```
 
 ## Parameters

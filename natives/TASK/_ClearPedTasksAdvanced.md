@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x73B08EDD443F0130
-void _CLEAR_PED_TASKS_ADVANCED(Entity p0, BOOL p1, BOOL p2, BOOL p3, BOOL p4, BOOL p5);
+void _CLEAR_PED_TASKS_ADVANCED(Ped p0, BOOL p1, BOOL p2, BOOL p3, BOOL p4, BOOL p5);
 ```
 
 ## Parameters

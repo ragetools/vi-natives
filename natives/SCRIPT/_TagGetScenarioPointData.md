@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x03E9775F2B4218A4
-BOOL _TAG_GET_SCENARIO_POINT_DATA(unsigned int p0, int p1, Any* p2);
+BOOL _TAG_GET_SCENARIO_POINT_DATA(Hash p0, int p1, Any p2);
 ```
 
 ## Parameters

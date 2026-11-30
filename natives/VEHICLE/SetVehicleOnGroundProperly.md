@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFE1F80AD8D9CCCDA
-BOOL SET_VEHICLE_ON_GROUND_PROPERLY(Entity p0, BOOL p1, int p2, BOOL p3);
+BOOL SET_VEHICLE_ON_GROUND_PROPERLY(Vehicle p0, BOOL p1, int p2, BOOL p3);
 ```
 
 ## Parameters

@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_TRACKER_RANGE(int p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_TRACKER_RANGE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int): gated setter with owner 0 -> FUN_142396380 writes int +0x164; called right after 0x2BD6 with p0->f_40 / f_4C in the other tracker modes (0x878D gets the same value in the first); meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes int +0x16c; called right after 0x2BD6 with p0.f_40 / f_4C in the other tracker modes; meaning guessed"
 }
 ```

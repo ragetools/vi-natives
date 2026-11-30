@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x934298353F8068EE
-void _SET_PED_MELEE_ACTION_DISABLE_FLAG(Entity p0, int p1);
+void _SET_PED_MELEE_ACTION_DISABLE_FLAG(Ped p0, int p1);
 ```
 
 ## Parameters

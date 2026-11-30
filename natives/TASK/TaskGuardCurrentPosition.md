@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8D1C034BB5A75B85
-void TASK_GUARD_CURRENT_POSITION(Entity p0, float p1, float p2, BOOL p3);
+void TASK_GUARD_CURRENT_POSITION(Ped p0, float p1, float p2, BOOL p3);
 ```
 
 ## Parameters

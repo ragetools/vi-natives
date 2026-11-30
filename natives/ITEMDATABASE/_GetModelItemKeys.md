@@ -22,6 +22,6 @@ void _GET_MODEL_ITEM_KEYS(Any p0, Any* p1);
  "return_cells": 0,
  "estimate": "ITEMDATABASE::_GET_MODEL_ITEM_KEYS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, &int[]) void: table DAT_14a922f30 keyed by the hash, fills a script array of keys; noun guessed"
+ "estimate_evidence": "Table DAT_14a922f30 keyed by the hash fills a script array of item keys; only wrapper calls in native.cs/shared. Noun guessed."
 }
 ```

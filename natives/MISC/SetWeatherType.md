@@ -6,7 +6,7 @@ confidence: verified-high
 
 ```c
 // 0x01F6A4A5A6E8B0E5
-void SET_WEATHER_TYPE(unsigned int p0, BOOL p1, BOOL p2, BOOL p3, float p4, BOOL p5, BOOL p6);
+void SET_WEATHER_TYPE(Hash p0, BOOL p1, BOOL p2, BOOL p3, float p4, BOOL p5, BOOL p6);
 ```
 
 ## Parameters

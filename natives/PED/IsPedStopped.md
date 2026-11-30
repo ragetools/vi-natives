@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0B475DEBACF6BB09
-BOOL IS_PED_STOPPED(Entity p0);
+BOOL IS_PED_STOPPED(Ped p0);
 ```
 
 ## Parameters

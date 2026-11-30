@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xAFE31A23E7FECC6D
-Entity _GET_OBJECT_FROM_INDEXED_ITEM(int p0);
+Object _GET_OBJECT_FROM_INDEXED_ITEM(ScrHandle p0);
 ```
 
 ## Parameters

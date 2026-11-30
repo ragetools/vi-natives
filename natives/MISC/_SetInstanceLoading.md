@@ -21,6 +21,6 @@ void _SET_INSTANCE_LOADING(int p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_INSTANCE_LOADING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (instance handle) -> 1418a2d30: pool DAT_14a922ec8 record -> 1418a2d80(rec, 1), the routine 0xDC18's 0->1 transition calls with 0; gamemodes calls it while _GET_INSTANCE_ITEM_IS_LOADED is false (sets its flag 256, callback state 4); word guessed"
+ "estimate_evidence": "(handle) -> 1418a2d30: pool DAT_14a922ec8 record, if +0x52 != 1 looks up its GUID in hash map DAT_14a922c10 and starts the load (the 0->1 path of 0xDC18); gamemodes calls it after setting flag 256 and firing callback event 4"
 }
 ```

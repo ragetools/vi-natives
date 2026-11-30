@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x04EB943D128BFF80
-void REMOVE_PED_FROM_GROUP(Entity p0);
+void REMOVE_PED_FROM_GROUP(Ped p0);
 ```
 
 ## Parameters

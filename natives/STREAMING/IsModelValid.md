@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF848F103C6D37271
-BOOL IS_MODEL_VALID(unsigned int p0);
+BOOL IS_MODEL_VALID(Hash p0);
 ```
 
 ## Parameters

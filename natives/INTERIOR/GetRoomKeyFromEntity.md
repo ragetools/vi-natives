@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x14AD5039F891B91F
-unsigned int GET_ROOM_KEY_FROM_ENTITY(Entity p0);
+Hash GET_ROOM_KEY_FROM_ENTITY(Entity p0);
 ```
 
 ## Parameters

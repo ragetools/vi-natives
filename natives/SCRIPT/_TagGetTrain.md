@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x5A9ADD7EA74AAD19
-Entity _TAG_GET_TRAIN(unsigned int p0);
+Entity _TAG_GET_TRAIN(Hash p0);
 ```
 
 ## Parameters

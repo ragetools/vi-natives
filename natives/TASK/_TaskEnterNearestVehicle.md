@@ -1,16 +1,16 @@
 ---
 ns: TASK
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _TASK_ENTER_NEAREST_VEHICLE
 
 ```c
 // 0x9FB305D8317CB29F
-BOOL _TASK_ENTER_NEAREST_VEHICLE(Any* p0);
+BOOL _TASK_ENTER_NEAREST_VEHICLE(Any* params);
 ```
 
 ## Parameters
-* **p0**:
+* **params**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ BOOL _TASK_ENTER_NEAREST_VEHICLE(Any* p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "TASK::_TASK_ENTER_NEAREST_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (params struct: ped, vehicle, ...) -> bool: without a vehicle it finds one near the ped (14285d780); requires model flag +0x40a bit4 or +0x41a bit6 (as 3EFE); builds a task from pool DAT_14ab56668 and gives it with script task number 0xa5 (FUN_141a5f680), far from ENTER_ (TASK_ENTER_TRANSPORT is 0x30); sorts TASK_ENTER_COVER < x < TASK_ENTER_TRANSPORT"
+ "evidence": "(struct {ped, vehicle, ...}) -> bool: without a vehicle finds one near the ped (14285d780), checks the vehicle model, allocates a task from a pool and gives it to the ped (task type 0xa5); returns true on success | blind second reading: _TASK_ENTER_SCENARIO_VEHICLE"
 }
 ```

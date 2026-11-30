@@ -23,6 +23,6 @@ int _GET_MODEL_EXTENSION_HASH(Any* p0);
  "return_cells": 1,
  "estimate": "OBJECT::_GET_MODEL_EXTENSION_HASH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: object (14133bbd0) -> 144c1fc70: archetype (144e3bfa0) extension of type DAT_14aae388c (144e8f440) +8 int; callers compare it with hashes 0x8C07A67D / 0xC796BF68 after _ANIMPOSTFX_PLAY_TAG; between _GET_MOBILE_PHONE_STATE_FOR_PED and GET_NETWORK_TIME_ACCURATE"
+ "estimate_evidence": "object ref -> archetype (+0x10) extension of type DAT_14aae388c (144e8f430) int +8, 0 when none; scripts compare it with 0x8C07A67D/0xC796BF68 and call setter 0xA63E(ref, hash, 1) when different."
 }
 ```

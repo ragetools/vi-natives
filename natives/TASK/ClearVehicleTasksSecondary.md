@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xF5A0B2E8145DF7E1
-void CLEAR_VEHICLE_TASKS_SECONDARY(Entity p0);
+void CLEAR_VEHICLE_TASKS_SECONDARY(Vehicle p0);
 ```
 
 ## Parameters

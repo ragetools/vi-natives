@@ -22,6 +22,6 @@ void _TRIGGER_PERSCHAR_STATE(int p0, int p1);
  "return_cells": 0,
  "estimate": "PERSCHAR::_TRIGGER_PERSCHAR_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (character hash, state 1..4): thunk_FUN_1427c8c00 (perschar code region, decompile halts); scripts pass 2 or 3 by distance thresholds 10 / 25 and player_lucia; meaning unknown; between SUPPRESS_* and _UNPAUSE_SCRIPT_TIMER (NETWORK_SET_SCRIPT_IS_SAFE_FOR_NETWORK_GAME is misordered)"
+ "estimate_evidence": "Binary-searches the perschar table 0x1478ABA10 by hash, and only when the new level exceeds the stored one writes it (+0xD) with a timestamp and marks the perschar dirty (RESET_PERSCHAR_DIRT callee); scripts pass player_lucia with 0/2/3/4 by hit severity."
 }
 ```

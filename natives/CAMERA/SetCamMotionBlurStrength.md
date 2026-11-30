@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9BE7E061BA0276EC
-void SET_CAM_MOTION_BLUR_STRENGTH(int p0, float p1);
+void SET_CAM_MOTION_BLUR_STRENGTH(Cam p0, float p1);
 ```
 
 ## Parameters

@@ -20,6 +20,6 @@ BOOL _SAVEGAME_IS_IN_PROGRESS();
  "return_cells": 1,
  "estimate": "SCRIPT::_SAVEGAME_IS_IN_PROGRESS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: byte +0x410 of the object returned by vfunc +0x48 of DAT_14aad3ce0+8; shared.cs returns state 3 when true; words invented, bracket 0x81AE..0x91C7"
+ "estimate_evidence": "Returns byte +0x410 of the object vfunc +0x48 of 14aad3ce0+8 returns; shared.cs state methods return 4 while false and 3 when true; wording guessed, bracketed by the perschar/savegame natives"
 }
 ```

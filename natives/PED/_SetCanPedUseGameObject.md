@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCFFBC2925714DF35
-void _SET_CAN_PED_USE_GAME_OBJECT(Entity p0, BOOL p1);
+void _SET_CAN_PED_USE_GAME_OBJECT(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_CAN_PED_USE_GAME_OBJECT(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "PED::_SET_CAN_PED_USE_GAME_OBJECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, bool) -> ped component 0x20043 (14520f7a0, the sports component): bit 11 of +0x14 set (only if bit 6 of +0x13 is set) or cleared, notification 0x2b; clubdeal calls it with 1 beside anim-scene checks; words guessed"
+ "estimate_evidence": "(ped,bool): ped component (SET_ANIMAL_MOOD/_SET_SPORTS_PED_FLAG-shared) +0x14 bit 11 set only if +0x13 bit 6, or cleared, then notifies 0x2b; scripts set 1 on the player after _HIDE_PED_WEAPONS and config flag 483, 0 on release."
 }
 ```

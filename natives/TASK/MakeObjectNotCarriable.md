@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD6F67CB29840312D
-void MAKE_OBJECT_NOT_CARRIABLE(Entity p0);
+void MAKE_OBJECT_NOT_CARRIABLE(Object p0);
 ```
 
 ## Parameters

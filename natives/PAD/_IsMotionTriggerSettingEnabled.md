@@ -20,6 +20,6 @@ BOOL _IS_MOTION_TRIGGER_SETTING_ENABLED();
  "return_cells": 1,
  "estimate": "PAD::_IS_MOTION_TRIGGER_SETTING_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: returns byte +0x2a4 of the settings object (DAT_14aad3ce0 vfunc +0x48) whose +0x208 IS_LOOK_INVERTED reads; read by FUN_1436e86e0 (trigger pressure, switches threshold/clamp) and FUN_1436e9720 (stick angle from actions 0x165/0x166, atan2): an alternate-input setting; G5 IS_MOUSE_LOOK_INVERTED fits the bracket but not the readers; which setting is guessed"
+ "estimate_evidence": "returns byte +0x2a4 of the control settings object (DAT_14aad3ce0 vfunc +0x48) whose +0x208 IS_LOOK_INVERTED reads; the byte switches trigger pressure thresholds; scripts store it at minigame start; setting noun guessed"
 }
 ```

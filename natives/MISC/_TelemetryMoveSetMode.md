@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB5B47C81DEFFDD2D
-void _TELEMETRY_MOVE_SET_MODE(unsigned int p0, int p1);
+void _TELEMETRY_MOVE_SET_MODE(Hash p0, int p1);
 ```
 
 ## Parameters

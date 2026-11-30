@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x3A33F4F946FA55EE
-void SET_VEHICLE_MOD_KIT(Entity p0, int p1);
+void SET_VEHICLE_MOD_KIT(Vehicle p0, int p1);
 ```
 
 ## Parameters

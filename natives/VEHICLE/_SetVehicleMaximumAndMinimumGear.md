@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xAD1695F626AD9EE8
-void _SET_VEHICLE_MAXIMUM_AND_MINIMUM_GEAR(Entity p0, int p1, int p2);
+void _SET_VEHICLE_MAXIMUM_AND_MINIMUM_GEAR(Vehicle p0, int p1, int p2);
 ```
 
 ## Parameters

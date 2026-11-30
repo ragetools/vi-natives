@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xCEE10C4718B0D4AD
-void _SET_VEHICLE_AIR_CONTROL_ENABLED(Entity p0, BOOL p1);
+void _SET_VEHICLE_AIR_CONTROL_ENABLED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -23,7 +23,7 @@ void _SET_VEHICLE_AIR_CONTROL_ENABLED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_VEHICLE_AIR_CONTROL_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> vehicle component 0xc (144ec2d10) byte +0x14d = bool; callers near IS_CONTROL_PRESSED / IS_CONTROL_RELEASED in player-driving scripts; sorts before _SET_VEHICLE_ALARM_TIME; meaning guessed",
+ "estimate_evidence": "(vehicle, bool): control component 0xc (144ec2d10, shared with GET_LANDING_GEAR_STATE / control input natives) byte +0x14d = bool; one program sets 1 when resetting player-driving state; noun guessed",
  "scripthook_vi_guess": "SET_VEHICLE_ACTIVE_DURING_PLAYBACK",
  "scripthook_vi_confidence": "inferred-medium"
 }

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9D26A0FB82422FB7
-unsigned int GET_PED_RELATIONSHIP_GROUP_HASH(Entity p0);
+Hash GET_PED_RELATIONSHIP_GROUP_HASH(Ped p0);
 ```
 
 ## Parameters

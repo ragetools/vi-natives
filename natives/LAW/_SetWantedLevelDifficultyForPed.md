@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x6A7ECA88BD1256CE
-void _SET_WANTED_LEVEL_DIFFICULTY_FOR_PED(Entity p0, float p1);
+void _SET_WANTED_LEVEL_DIFFICULTY_FOR_PED(Ped p0, float p1);
 ```
 
 ## Parameters

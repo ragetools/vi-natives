@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5A8F016DECD0AD44
-BOOL GET_CLOSEST_ROAD(Vector3 p0, float p1, BOOL p2, Any* p3, Any* p4, Any* p5, Entity p6, BOOL p7);
+BOOL GET_CLOSEST_ROAD(Vector3 p0, float p1, BOOL p2, Vector3* p3, Any* p4, Any* p5, Entity p6, BOOL p7);
 ```
 
 ## Parameters

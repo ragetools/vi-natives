@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9A7C26AEB0891C98
-Entity _CREATE_PERSISTENT_CHARACTER(unsigned int p0);
+Entity _CREATE_PERSISTENT_CHARACTER(Hash p0);
 ```
 
 ## Parameters

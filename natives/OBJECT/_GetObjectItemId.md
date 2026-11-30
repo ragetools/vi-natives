@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_OBJECT_ITEM_ID
 
@@ -21,8 +21,6 @@ Any _GET_OBJECT_ITEM_ID(Entity p0);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "OBJECT::_GET_OBJECT_ITEM_ID",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f58d0(entity) -> i64: CDynamicEntity, FUN_142ffa470: record of the world-item registry DAT_14ab7f650 (FUN_144fa4cb0, the registry 0x3822 also reads) field +0x20, 0 when none; shared tests it nonzero; sorts right after _GET_OBJECT_ITEM_HASH (I > H) and before GET_PED_*"
+ "evidence": "FUN_1444f58d0: dynamic entity -> FUN_142ffa470 looks the entity up in the world-item registry (shared with TASK_CARRIABLE, _GET_ENTITY_ITEM_USE_COUNT) and returns the record's 64-bit id +0x20, 0 when none; shared.cs uses it as a map key. | third blind reading agrees: _GET_OBJECT_ITEM_ID"
 }
 ```

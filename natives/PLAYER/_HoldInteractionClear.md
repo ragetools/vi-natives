@@ -21,6 +21,6 @@ void _HOLD_INTERACTION_CLEAR(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_HOLD_INTERACTION_CLEAR",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction handle): FUN_145e53e30 resolves class 0xD5CBB7E8 (FUN_1409e4c30) and clears bit 2 (&0xFB) of +0x8C; counterpart of 0x5CFF (_HOLD_INTERACTION, sets it) just after; scripts clear bits 1 and 2 together (with 0x1E21) when the player enters a volume and set both (0xE269 + 0x5CFF) when he leaves; sorts before HOLD_INTERACTION by the underscore rule; family verbs are invented"
+ "estimate_evidence": "(interaction) -> clears bit 2 (&0xFB) of +0x8C of the interaction (class 0xD5CBB7E8); counterpart of 0x5CFF right after, which sets it; called before func_030D64 on slot 2/3/12. Meaning of bit 2 unknown."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xACC25696A15377DC
-void SET_PED_OWNS_ANIMAL(Entity p0, Entity p1, int p2);
+void SET_PED_OWNS_ANIMAL(Ped p0, Entity p1, int p2);
 ```
 
 ## Parameters

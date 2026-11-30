@@ -21,6 +21,6 @@ void _SET_MINIMAP_SCRIPT_OVERRIDE(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MINIMAP_SCRIPT_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> FUN_1458fb030: broadcasts message type 4 with the bool to the listener list DAT_149e24ba0 (FUN_1458fb060, the same bus 0x7639 and 0xB8FF use); shared.cs toggles it 1/0 with a stored flag; meaning a guess (bracket not ordered)"
+ "estimate_evidence": "Broadcasts message type 4 with the bool to every listener in the list at 149e24ba0; shared.cs sets a member flag and calls it with 1, clears it and calls with 0; subject is a guess"
 }
 ```

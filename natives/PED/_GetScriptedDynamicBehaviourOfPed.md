@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5026F2526045E63E
-int _GET_SCRIPTED_DYNAMIC_BEHAVIOUR_OF_PED(Entity p0);
+int _GET_SCRIPTED_DYNAMIC_BEHAVIOUR_OF_PED(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x67DBA2EBEC606795
-float _GET_VEHICLE_PERMANENT_DEFORMATION(Entity p0);
+float _GET_VEHICLE_PERMANENT_DEFORMATION(Vehicle p0);
 ```
 
 ## Parameters

@@ -20,6 +20,6 @@ BOOL _GET_READY_STATE_OF_LOCAL_PLAYER();
  "return_cells": 1,
  "estimate": "PLAYER::_GET_READY_STATE_OF_LOCAL_PLAYER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 0/3/0x12: FUN_144516a10 returns 0 without a local player (DAT_14ab56e38) or when FUN_143d5e010 holds, 3 when its component FUN_145226dc0 is missing or FUN_1439a6a70(+0x680) == 0, else 0x12; shared.cs boxes it into a UI field when the field hash is 0x451E6F23; meaning unknown"
+ "estimate_evidence": "FUN_144516a10: 0 without a local player or when the session check holds, 3 when the player's component is missing or its +0x680 state is 0, else 0x12; shared.cs returns it as one field value"
 }
 ```

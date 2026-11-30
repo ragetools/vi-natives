@@ -1,17 +1,17 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _IS_WANTED_BY_FACTION
 
 ```c
 // 0xF700889224CEC3F4
-BOOL _IS_WANTED_BY_FACTION(Entity p0, int p1, BOOL p2);
+BOOL _IS_WANTED_BY_FACTION(Ped p0, Hash faction, BOOL p2);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **faction**:
 * **p2**:
 
 ## Return value
@@ -23,8 +23,6 @@ BOOL _IS_WANTED_BY_FACTION(Entity p0, int p1, BOOL p2);
  "calls": 2,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "LAW::_IS_WANTED_BY_FACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, faction hash, bool): 1409ddf10 finds the law record of (ped, faction), 1452fb8a0 checks its incident in pool DAT_14a02ceb8 (flag +0xb244 bit 1 unless the bool); called with PLAYER_PED_ID and a faction; bracket unordered"
+ "evidence": "1409ddf10 finds the law record of (ped, faction), 1452fb8a0 checks its incident; scripts pass PLAYER_PED_ID with Hash(\"law\") or _GET_ENTITY_FACTION of a tagged ped | blind second reading: _IS_PED_WANTED_BY_FACTION"
 }
 ```

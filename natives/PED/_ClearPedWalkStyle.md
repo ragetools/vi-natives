@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBA5FD42BD0178906
-void _CLEAR_PED_WALK_STYLE(Entity p0);
+void _CLEAR_PED_WALK_STYLE(Ped p0);
 ```
 
 ## Parameters

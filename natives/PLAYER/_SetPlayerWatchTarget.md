@@ -22,6 +22,6 @@ void _SET_PLAYER_WATCH_TARGET(int p0, Any* p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_WATCH_TARGET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (record id, struct* target) -> FUN_14450fee0 -> FUN_14282d910: binary-searches the 0x130-byte registry DAT_149e44d98 (lock 0x1478afb28; the table of 0x0E602F844822A017 and 0x4A921D6297615511) and replaces the record's target: type 1 = entity (FUN_140350170), 2 or 3 = coordinates; scripts pass (rec->f_60, {2, coords}); placeholder noun that sorts between SET_PLAYER_VEHICLE_DEFENSE_M"
+ "estimate_evidence": "builds a target from a {type, entity, coords} struct (1 = entity, 2/3 = coords) and stores it in the registry record of id (0x130-byte table, binary search); scripts pass an id held by a helper object before task sequences"
 }
 ```

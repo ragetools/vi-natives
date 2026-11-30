@@ -23,6 +23,6 @@ int _GET_NAME_HASH_OF_GUID(Entity p0);
  "return_cells": 1,
  "estimate": "SCRIPT::_GET_NAME_HASH_OF_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 16-byte GUID (from _GET_SCRIPT_THREAD_GUID or System.Guid constants) -> GUID map DAT_14a922c08/c10 (0x110-byte groups), returns record +0x10 int; same map as 0x80FE (+0x30 coords), 0x4CA9 and 0xE540; noun open, sits late in the GET_MAX_AMMO..GET_NUM_ bracket"
+ "estimate_evidence": "16-byte GUID (from _GET_SCRIPT_THREAD_GUID or System.Guid constants) -> GUID hash map DAT_14a922c08/c10, returns record +0x10 int, 0 when absent; result passed on to other lookups; meaning guessed"
 }
 ```

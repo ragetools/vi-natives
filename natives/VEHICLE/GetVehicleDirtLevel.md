@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x08DEC77710F86AAA
-float GET_VEHICLE_DIRT_LEVEL(Entity p0);
+float GET_VEHICLE_DIRT_LEVEL(Vehicle p0);
 ```
 
 ## Parameters

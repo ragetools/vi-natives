@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA2BACC75E3178AAF
-void _FORCE_PED_DEATH(Entity p0, Entity p1, unsigned int p2);
+void _FORCE_PED_DEATH(Ped p0, Ped p1, Hash p2);
 ```
 
 ## Parameters

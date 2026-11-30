@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x16C336425232BA14
-BOOL _TRIGGER_SCRIPTED_REQUEST(Any* p0);
+BOOL _TRIGGER_SCRIPTED_REQUEST(Any p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _TRIGGER_SCRIPTED_REQUEST(Any* p0);
  "return_cells": 1,
  "estimate": "PLAYER::_TRIGGER_SCRIPTED_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (struct* {int id, byte, byte}) -> bool: FUN_14450f560 builds a request (FUN_143d58f10) with the id, flag 1 and the two bytes and submits it (FUN_143d5dcb0); the story script passes {p0->f_7C, 0, 0}; sorts before the TRY_GET_ block"
+ "estimate_evidence": "FUN_14450f560 builds a request {int id, flag 1, two bytes from the struct} and submits it via FUN_143d5dcb0, which works on the local player ped's +0x1088 component and shares callees with RESURRECT_PED. story000 passes {f_7C,0,0}."
 }
 ```

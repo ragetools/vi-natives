@@ -24,6 +24,6 @@ BOOL _SAVEGAME_IS_PERSCHAR_DATA_VALID(Any* p0, Any* p1);
  "return_cells": 1,
  "estimate": "SCRIPT::_SAVEGAME_IS_PERSCHAR_DATA_VALID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (&int, &int) -> bool: writes DAT_149df77c8 (cleared by 1418939e0) and a value from the player ped's component +0x2e40 (145efc840), returns the first != 0; gamemodes stores the bool and sets a flag when false; model wording kept, it sorts here"
+ "estimate_evidence": "Writes global 149df77c8 and the int +8 of the player ped's component +0x2e40 (145efc840) to the two refs, returns first != 0; gamemodes and shared run it after 0x91C7 reports no pending load; wording guessed"
 }
 ```

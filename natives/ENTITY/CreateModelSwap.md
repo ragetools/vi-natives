@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xDF490A53EF4DDE7C
-void CREATE_MODEL_SWAP(Vector3 p0, float p1, unsigned int p2, unsigned int p3, BOOL p4);
+void CREATE_MODEL_SWAP(Vector3 p0, float p1, Hash p2, Hash p3, BOOL p4);
 ```
 
 ## Parameters

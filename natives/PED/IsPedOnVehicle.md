@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x8671A054988DD514
-BOOL IS_PED_ON_VEHICLE(Entity p0, BOOL p1);
+BOOL IS_PED_ON_VEHICLE(Ped p0, BOOL p1);
 ```
 
 ## Parameters

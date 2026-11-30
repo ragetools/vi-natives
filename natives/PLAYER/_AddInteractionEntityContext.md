@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0B4FE790A3F92FF0
-BOOL _ADD_INTERACTION_ENTITY_CONTEXT(Entity p0, unsigned int p1);
+BOOL _ADD_INTERACTION_ENTITY_CONTEXT(Entity p0, Hash p1);
 ```
 
 ## Parameters

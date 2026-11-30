@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD15286CB50E94803
-void _SET_SWITCH_TARGET_PED(Entity p0);
+void _SET_SWITCH_TARGET_PED(Ped p0);
 ```
 
 ## Parameters

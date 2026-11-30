@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-signature-differs
 
 ```c
 // 0x81F5674876E7FB8D
-Entity CREATE_PICKUP_ROTATE(unsigned int p0, Vector3 p1, Vector3 p2, unsigned int p3, int p4, int p5, BOOL p6, Any p7, int p8, float p9, Entity p10, int p11);
+Entity CREATE_PICKUP_ROTATE(Hash p0, Vector3 p1, Vector3 p2, Hash p3, int p4, int p5, BOOL p6, Any p7, int p8, float p9, Entity p10, int p11);
 ```
 
 ## Parameters

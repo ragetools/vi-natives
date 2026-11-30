@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x73934974EDACB3CB
-BOOL IS_PED_A_PLAYER(Entity p0);
+BOOL IS_PED_A_PLAYER(Ped p0);
 ```
 
 ## Parameters

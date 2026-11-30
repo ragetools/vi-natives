@@ -1,6 +1,6 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _RESET_PERSCHAR_POOL
 
@@ -16,8 +16,6 @@ void _RESET_PERSCHAR_POOL();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "PERSCHAR::_RESET_PERSCHAR_POOL",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> thunk 142859320: walks pool DAT_14a9ec8f0 and 1478b0dd0, resets every live entry whose record +0x112 == 1 (142857bc0); shared calls it before re-reading the jason/lucia perschar peds; must sort < 0x2EE5 < _RESET_PERSCHAR_SCHEDULE, so not RESET_PERSCHARS"
+ "evidence": "() -> 142859320: walks perschar pools DAT_14a9ec8f0/1478b0dd0 and resets every live entry whose record +0x112 == 1 (142857bc0); shared calls it before re-reading player_jason/player_lucia | third blind reading agrees: _RESET_PERSCHAR_POOL"
 }
 ```

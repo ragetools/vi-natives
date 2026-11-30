@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0xC69FD0AC27EBDCDC
-float GET_VEHICLE_ENVEFF_SCALE(Entity p0);
+float GET_VEHICLE_ENVEFF_SCALE(Vehicle p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x51891F834418971C
-int _CREATE_SPEED_VOLUME(Any p0, Vector3 p1, Vector3 p2, Vector3 p3, Any p4, Any p5, Any p6, BOOL p7, BOOL p8);
+Volume _CREATE_SPEED_VOLUME(Any p0, Vector3 p1, Vector3 p2, Vector3 p3, Any p4, Any p5, Any p6, BOOL p7, BOOL p8);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x29BE432D90B37A53
-int GET_SEAT_PED_IS_TRYING_TO_ENTER(Entity p0);
+int GET_SEAT_PED_IS_TRYING_TO_ENTER(Ped p0);
 ```
 
 ## Parameters

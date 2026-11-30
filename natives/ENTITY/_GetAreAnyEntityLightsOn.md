@@ -23,6 +23,6 @@ BOOL _GET_ARE_ANY_ENTITY_LIGHTS_ON(Entity p0);
  "return_cells": 1,
  "estimate": "ENTITY::_GET_ARE_ANY_ENTITY_LIGHTS_ON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> bool: 141533080: component 145162130 (the one wave-3 _SET_ENTITY_AUXILIARY_LIGHTS_ENABLED and _SET_ENTITY_APPEARANCE_STATE use) list +0x3c/+0x40, true when an entry has bit 0 of byte +0x10d (true also when the entity or component is missing); what the bit means is a guess"
+ "estimate_evidence": "141533080: component 145162130 (the one the entity light/appearance setters use) list +0x3c/+0x40; true when any entry has bit 0 of byte +0x10d set; returns 1 when no component. shared.cs gates on it with a model check."
 }
 ```

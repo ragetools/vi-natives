@@ -20,6 +20,6 @@ int _IS_ANIM_ITEM_DEBUG_OVERRIDE_ACTIVE();
  "return_cells": 1,
  "estimate": "TASK::_IS_ANIM_ITEM_DEBUG_OVERRIDE_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 0: a stub returning the constant 0 (sibling ids 0x883D8E16/0x883D8E18 return 0 and 1); B407AF85 ORs it with state==5/8 after _GET_ANIM_ITEM_CLIP_DATA, so it forces a path in a debug build; block 0x4952b20..0x4953210 is not name-sorted"
+ "estimate_evidence": "stub: handler writes constant 0 to the return slot; sits among the anim-item natives (_SELECT_ANIM_ITEM, _GET_ANIM_ITEM_CLIP_DATA); siblings 0x883D8E16/18 return 0 and 1"
 }
 ```

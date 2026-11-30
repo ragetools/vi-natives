@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xED60C59FF0F96510
-void SET_VEHICLE_LIVERY(Entity p0, int p1);
+void SET_VEHICLE_LIVERY(Vehicle p0, int p1);
 ```
 
 ## Parameters

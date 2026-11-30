@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x407CAB016DDD0CFF
-void REGISTER_HATED_TARGETS_AROUND_PED(Entity p0, float p1, BOOL p2);
+void REGISTER_HATED_TARGETS_AROUND_PED(Ped p0, float p1, BOOL p2);
 ```
 
 ## Parameters

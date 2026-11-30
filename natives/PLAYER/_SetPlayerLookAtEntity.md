@@ -23,6 +23,6 @@ void _SET_PLAYER_LOOK_AT_ENTITY(int p0, Entity p1, Any* p2);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_LOOK_AT_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player,entity,&{byte,byte}) -> FUN_1445108a0: player-info +0x10c0 subobject, stores the two bytes at +0x6b9/+0x6b8 and FUN_1440f8080(sub, id, entity, 1); a null entity clears it; one library call"
+ "estimate_evidence": "player-info +0x10c0 subobject: stores two bytes of params at +0x6b9/+0x6b8 and sets the entity as its target (null entity clears); script passes a player ped's entity and a 2-byte struct before SET_PED_MAX_MOVE_BLEND_RATIO"
 }
 ```

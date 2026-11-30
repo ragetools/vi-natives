@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1FC70F329BB6F5B9
-void _TRIGGER_ROBBERY_ITEM_EVENT(unsigned int p0, int p1, int p2, Entity p3, unsigned int p4);
+void _TRIGGER_ROBBERY_ITEM_EVENT(Hash p0, int p1, int p2, Ped p3, Hash p4);
 ```
 
 ## Parameters

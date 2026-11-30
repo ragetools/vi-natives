@@ -18,6 +18,6 @@ void _SIGNAL_GUID_RECORDS_CHANGED();
  "return_cells": 0,
  "estimate": "MISC::_SIGNAL_GUID_RECORDS_CHANGED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 144a9ac30: 140410080 rebuilds the condition context, then walks the records of 14a922ec8 and, for each whose GUID (145258940) is in the GUID map 14a922c08 with state byte +0x20 <= 1, re-evaluates it (1452588f0 / 145258af0) and calls 142b2da30; two story callers on a mode bit; sorts after SHOULD_WEAPON_BE_DISCARDED_WHEN_SWAPPED, before SMASH_VEHICLE_WINDOW"
+ "estimate_evidence": "No arguments: rebuilds a condition context, then walks the records of a global list and looks each GUID up in a GUID hash map, updating matching entries; called from gamemodes on a flag 0x00100000 event."
 }
 ```

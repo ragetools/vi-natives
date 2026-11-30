@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_ALLOW_AMBIENT_REACTIONS
 
 ```c
 // 0x67530AF895703165
-void _SET_ALLOW_AMBIENT_REACTIONS(Entity p0, BOOL p1);
+void _SET_ALLOW_AMBIENT_REACTIONS(Ped p0, BOOL toggle);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **toggle**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_ALLOW_AMBIENT_REACTIONS(Entity p0, BOOL p1);
  "calls": 20,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_ALLOW_AMBIENT_REACTIONS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped -> decision maker FUN_144fdf400 -> FUN_14100fb40 sets bit1 of +0xd60; engine reset FUN_14100fb10 sets it together with the non-temporary-event block bit (+0x10 bit4); scripts toggle it 0/1 alongside suppress/unsuppress of event types (0xEB91/0x14D7); bracket narrows to (SET_ACCURACY_AGAINST_LOCAL_PLAYER_MODIFIER, SET_ALLOW_LOCKON_TO_PED_IF_FRIENDLY=0xEA1A); wording is a guess"
+ "evidence": "(ped,bool) -> decision maker 144fdf400 -> 14100fb40 sets bit 1 of +0xd60; the engine reset writes it together with the non-temporary-event block bit; scripts call it with 1 right after SET_BLOCKING_OF_NON_TEMPORARY_EVENTS(ped,1) | third blind reading agrees: _SET_ALLOW_AMBIENT_EVENT_REACTIONS"
 }
 ```

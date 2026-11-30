@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC04F27725C76C9D0
-void _SET_ENTITY_INTERACTION_TYPE(Entity p0, int p1, unsigned int p2);
+void _SET_ENTITY_INTERACTION_TYPE(Entity p0, int p1, Hash p2);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ void _SET_ENTITY_INTERACTION_TYPE(Entity p0, int p1, unsigned int p2);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_ENTITY_INTERACTION_TYPE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (dynamic entity, slot<4, hash): FUN_142ff2ac0 -> FUN_1440ca960 stores the hash at +0x188+slot*4 of component 0x22 (0 -> 142ff2bb0 clears); script config field f_78 with slot f_74; literal 0x292D2AB2"
+ "estimate_evidence": "Dynamic entity, slot<4: stores a hash at +0x188+slot*4 of component 0x22 (0 clears); called right after PLAYER::_REGISTER_ENTITY_INTERACTION and with _SET_ENTITY_CARRYING_FLAG, slots 0..2."
 }
 ```

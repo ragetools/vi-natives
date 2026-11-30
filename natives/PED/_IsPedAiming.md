@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4A3021953243129D
-BOOL _IS_PED_AIMING(Entity p0);
+BOOL _IS_PED_AIMING(Ped p0);
 ```
 
 ## Parameters

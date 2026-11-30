@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0xB7AE79EB148BBA50
-void GET_ACTUAL_SCREEN_RESOLUTION(Any* p0, Any* p1);
+void GET_ACTUAL_SCREEN_RESOLUTION(int* p0, int* p1);
 ```
 
 ## Parameters

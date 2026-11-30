@@ -18,6 +18,6 @@ void _CLEAR_WATER_EFFECT_AREAS();
  "return_cells": 0,
  "estimate": "WATER::_CLEAR_WATER_EFFECT_AREAS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): 144abb670 clears array DAT_14a4dc080 (1458e76c0), the sibling of the 0x0DFE90FD03F21411 list at DAT_14a4dc030; discoverables calls it on cleanup; after 0x45E4, before 0x4EE5; same id family 03F21411 as the add/remove/reset natives; noun guessed"
+ "estimate_evidence": "144abb670 resets two global records (14a509240/14a7299a0 = 1, their +0x88/+0x108 = 0); discoverables calls it with siblings 0x0FFFB.../0x0FFFC... on the reservoir terminal map-state cleanup. Subsystem guessed."
 }
 ```

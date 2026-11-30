@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xB8E55F715DD8ED17
-void _SET_OBJECT_TARGETTABLE_FOCUS(Entity p0, BOOL p1, BOOL p2);
+void _SET_OBJECT_TARGETTABLE_FOCUS(Object p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

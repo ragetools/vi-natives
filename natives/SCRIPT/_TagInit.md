@@ -1,6 +1,6 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _TAG_INIT
 
@@ -19,8 +19,6 @@ void _TAG_INIT(Any p0);
  "calls": 533,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "SCRIPT::_TAG_INIT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: handler takes the script lock and does nothing (stripped command); called once per script with p0->f_10 at minigame/race start; only the bracket (now _TAG_GET_WEAPON_PICKUP.._TAG_IS_REGISTERED) supports the word"
+ "evidence": "Stub: handler takes the script lock and does nothing (stripped command). Called once per script with p0.f_10 at start; name only from the sort window. | blind second reading: _TAG_INIT_LIST"
 }
 ```

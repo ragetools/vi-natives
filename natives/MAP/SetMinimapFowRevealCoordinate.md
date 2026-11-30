@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA99134918CCB7BFD
-void SET_MINIMAP_FOW_REVEAL_COORDINATE(Vector3 p0, unsigned int p1);
+void SET_MINIMAP_FOW_REVEAL_COORDINATE(Vector3 p0, Hash p1);
 ```
 
 ## Parameters

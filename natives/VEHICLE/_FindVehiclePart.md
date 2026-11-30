@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x282FA1C2890CEA5F
-BOOL _FIND_VEHICLE_PART(Entity p0, int p1, Any* p2);
+BOOL _FIND_VEHICLE_PART(Vehicle p0, int p1, Any* p2);
 ```
 
 ## Parameters

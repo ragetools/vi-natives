@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC7B5F53167C01BB2
-BOOL _TAG_GET_EACH_PED_IN_LIST_ALIVE(unsigned int p0, int p1, BOOL p2);
+BOOL _TAG_GET_EACH_PED_IN_LIST_ALIVE(Hash p0, int p1, BOOL p2);
 ```
 
 ## Parameters

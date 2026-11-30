@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x707803B098BF90D3
-void UNCUFF_PED(Entity p0);
+void UNCUFF_PED(Ped p0);
 ```
 
 ## Parameters

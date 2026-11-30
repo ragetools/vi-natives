@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF390851D9963DA7B
-void _SET_PERSCHAR_VEHICLE(Entity p0, Entity p1);
+void _SET_PERSCHAR_VEHICLE(Entity p0, Vehicle p1);
 ```
 
 ## Parameters

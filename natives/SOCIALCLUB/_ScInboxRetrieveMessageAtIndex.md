@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5A8349804CB73DEB
-BOOL _SC_INBOX_RETRIEVE_MESSAGE_AT_INDEX(int p0, int p1, Any* p2, BOOL p3);
+BOOL _SC_INBOX_RETRIEVE_MESSAGE_AT_INDEX(int p0, int p1, Any p2, BOOL p3);
 ```
 
 ## Parameters

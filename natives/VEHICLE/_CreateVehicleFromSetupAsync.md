@@ -1,7 +1,7 @@
 ---
 ns: VEHICLE
 aliases: ["VI_CREATE_VEHICLE_ASYNC"]
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CREATE_VEHICLE_FROM_SETUP_ASYNC
 
@@ -35,9 +35,7 @@ Any _CREATE_VEHICLE_FROM_SETUP_ASYNC(Any p0, Any p1, Any p2, Any p3, Any p4, Any
  "calls": 6,
  "arg_cells": 14,
  "return_cells": 1,
- "estimate": "VEHICLE::_CREATE_VEHICLE_FROM_SETUP_ASYNC",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (12-cell setup struct with flag bytes +0x38..+0x46, object, int line) -> Task: 144ab82c0, same request map DAT_14a922f10 as 0xD726, returns a Task the callers poll with Task.get_IsCompleted; last int a source line; after 0xD726, before CREATE_VOLUME_AGGREGATE; noun vehicle guessed",
+ "evidence": "144ab82c0 validates a 12-cell setup struct (flag bytes +0x38..+0x48 the scripts fill), registers a request in the same map as 0xD726 (DAT_14a922f10) and returns a task; native.cs and stuckvehicle await it and read the vehicle handle at +0x28. | blind second reading: _CREATE_VEHICLE_ASYNC",
  "scripthook_vi_guess": "VI_CREATE_VEHICLE_ASYNC",
  "scripthook_vi_confidence": "inferred-medium"
 }

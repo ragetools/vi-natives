@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xDE0AE69BB7DC0EC5
-int _GET_AMMO_COUNT_FOR_PED_WEAPON_GUID(Entity p0, Any* p1);
+int _GET_AMMO_COUNT_FOR_PED_WEAPON_GUID(Ped p0, Any* p1);
 ```
 
 ## Parameters

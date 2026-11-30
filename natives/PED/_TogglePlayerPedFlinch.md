@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xD4EBCC4AF61C873A
-void _TOGGLE_PLAYER_PED_FLINCH(Entity p0, Vector3 p1, float p2);
+void _TOGGLE_PLAYER_PED_FLINCH(Ped p0, Vector3 p1, float p2);
 ```
 
 ## Parameters

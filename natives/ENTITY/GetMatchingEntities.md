@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD6BD37C27B33065E
-int GET_MATCHING_ENTITIES(int p0, int p1, int p2, int p3, unsigned int p4, BOOL p5);
+int GET_MATCHING_ENTITIES(Volume p0, ItemSet p1, int p2, int p3, Hash p4, const char* p5);
 ```
 
 ## Parameters

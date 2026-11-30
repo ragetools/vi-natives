@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xCA4D7C2F8DB34762
-unsigned int GET_NAME_OF_SCRIPT_WITH_THIS_ID(int p0);
+Hash GET_NAME_OF_SCRIPT_WITH_THIS_ID(int p0);
 ```
 
 ## Parameters

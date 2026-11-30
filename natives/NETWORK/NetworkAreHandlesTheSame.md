@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1EEF0DE8A8245FB6
-BOOL NETWORK_ARE_HANDLES_THE_SAME(Any p0, Any* p1);
+BOOL NETWORK_ARE_HANDLES_THE_SAME(Any* p0, Any* p1);
 ```
 
 ## Parameters

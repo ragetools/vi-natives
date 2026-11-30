@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC8E38BF83B750BDF
-BOOL _SET_PED_MELEE_ACTION(Entity p0, unsigned int p1);
+BOOL _SET_PED_MELEE_ACTION(Ped p0, Hash p1);
 ```
 
 ## Parameters

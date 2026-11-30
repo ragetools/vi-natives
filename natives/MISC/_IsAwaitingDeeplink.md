@@ -20,6 +20,6 @@ BOOL _IS_AWAITING_DEEPLINK();
  "return_cells": 1,
  "estimate": "MISC::_IS_AWAITING_DEEPLINK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: byte DAT_147bb4f18 +0x10, the flag 0x8085 writes; every site is if (this) 0x8085(false) then if 0xA9D5 0x98CB(true); must sort after the void 8-arg 0xF9D8 and before the IS_<adj>_DOOR tests"
+ "estimate_evidence": "Returns byte singleton+0x10 (same singleton as 0x4772/0x2CA5); every site is if (this) 0x8085(false), so a pending flag that 0x8085 clears. Noun from earlier analysis."
 }
 ```

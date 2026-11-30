@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x201A0973BB2D72A2
-BOOL IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE(Entity p0);
+BOOL IS_PED_TRYING_TO_ENTER_A_LOCKED_VEHICLE(Ped p0);
 ```
 
 ## Parameters

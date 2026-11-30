@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x7C3F6121E0BB481D
-void _SET_PED_TEMPORARY_COMBAT_MODIFIER(Entity p0, float p1, int p2);
+void _SET_PED_TEMPORARY_COMBAT_MODIFIER(Ped p0, float p1, int p2);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ void _SET_PED_TEMPORARY_COMBAT_MODIFIER(Entity p0, float p1, int p2);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_TEMPORARY_COMBAT_MODIFIER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (CPed, float>0, int ms): FUN_141b9c450 on component 0x2000f +0x10a0 stores the float at +0x578 and game timer + ms at +0x57c (a value with an expiry); scripts pass 0.1..90 for 1000..15000 ms, Jason 90 / Lucia 60; sorts after 0xAAB2"
+ "estimate_evidence": "if value > 0 stores it at combat component +0x1618 and game timer + ms at +0x161c (an expiring override); scripts give the partner ped 60..90 for 2000..15000 ms. Which stat is unknown."
 }
 ```

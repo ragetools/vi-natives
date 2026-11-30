@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xF9ACE1E1A64A83B4
-int _GET_ENTITIES_NEAR_POINT(Vector3 p0, float p1, int p2, int p3);
+int _GET_ENTITIES_NEAR_POINT(Vector3 p0, float p1, ItemSet p2, int p3);
 ```
 
 ## Parameters

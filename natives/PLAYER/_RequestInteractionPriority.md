@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCFA33217B89C90E4
-void _REQUEST_INTERACTION_PRIORITY(int p0, unsigned int p1);
+void _REQUEST_INTERACTION_PRIORITY(int p0, Hash p1);
 ```
 
 ## Parameters

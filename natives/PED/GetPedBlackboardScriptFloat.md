@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBACEE1485D602FF2
-float GET_PED_BLACKBOARD_SCRIPT_FLOAT(Entity p0, int p1);
+float GET_PED_BLACKBOARD_SCRIPT_FLOAT(Ped p0, int p1);
 ```
 
 ## Parameters

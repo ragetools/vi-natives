@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD88C5E8ED0750F17
-void TASK_DRIVE_BY(Entity p0, Entity p1, Entity p2, Vector3 p3, float p4, int p5, BOOL p6, unsigned int p7);
+void TASK_DRIVE_BY(Ped p0, Ped p1, Vehicle p2, Vector3 p3, float p4, int p5, BOOL p6, Hash p7);
 ```
 
 ## Parameters

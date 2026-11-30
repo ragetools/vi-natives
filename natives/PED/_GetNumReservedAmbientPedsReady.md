@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x887E6440A3E97AAD
-unsigned int _GET_NUM_RESERVED_AMBIENT_PEDS_READY();
+Hash _GET_NUM_RESERVED_AMBIENT_PEDS_READY();
 ```
 
 ## Return value

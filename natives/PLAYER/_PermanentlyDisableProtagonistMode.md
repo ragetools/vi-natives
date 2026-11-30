@@ -18,6 +18,6 @@ void _PERMANENTLY_DISABLE_PROTAGONIST_MODE();
  "return_cells": 0,
  "estimate": "PLAYER::_PERMANENTLY_DISABLE_PROTAGONIST_MODE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> void: FUN_144514da0 sets player manager byte +0x190 once (read by 0xD91F), zeroes +0x17c, +0x184 and the +0x194 mode that 0x0250/0x2B97/0xA4C7 test, and posts event (0x9DF7C658, 0x281B49C9); called with 0x792F at story end points; meaning guessed"
+ "estimate_evidence": "Sets player manager byte +0x190 once, zeroes +0x17c, +0x184 and +0x194 and posts event 0x9DF7C658/0x281B49C9; scripts call it just before 0x792F at confrontation ends."
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x884D7BDB6025E978
-void TASK_WANDER_IN_VOLUME(Entity p0, int p1, float p2, float p3, BOOL p4);
+void TASK_WANDER_IN_VOLUME(Ped p0, Volume p1, float p2, float p3, BOOL p4);
 ```
 
 ## Parameters

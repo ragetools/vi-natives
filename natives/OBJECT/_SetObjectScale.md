@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCC3E4B57B7CE42AB
-void _SET_OBJECT_SCALE(Entity p0, float p1);
+void _SET_OBJECT_SCALE(Object p0, float p1);
 ```
 
 ## Parameters

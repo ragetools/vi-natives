@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xFD77B05549D19534
-int _TAG_GET_REQUEST_STATE(unsigned int p0);
+int _TAG_GET_REQUEST_STATE(Hash p0);
 ```
 
 ## Parameters

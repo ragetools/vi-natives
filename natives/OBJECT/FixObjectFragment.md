@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB83742EA063E97EC
-void FIX_OBJECT_FRAGMENT(Entity p0);
+void FIX_OBJECT_FRAGMENT(Object p0);
 ```
 
 ## Parameters

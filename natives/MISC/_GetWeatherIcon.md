@@ -1,16 +1,16 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_WEATHER_ICON
 
 ```c
 // 0xF412902D02181CB9
-int _GET_WEATHER_ICON(int p0);
+int _GET_WEATHER_ICON(Hash weatherType);
 ```
 
 ## Parameters
-* **p0**:
+* **weatherType**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ int _GET_WEATHER_ICON(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_WEATHER_ICON",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (weatherTypeHash) -> int: same weather UI record, field +0x20 (dword), stored into a UI binding field f_40; meaning guessed"
+ "evidence": "Same weather-table UI record as 0x12BE, returns dword +0x20; gamemodes stores it in the same weather UI binding as a separate field. Icon is a guess. | blind second reading: _GET_WEATHER_ICON_INDEX"
 }
 ```

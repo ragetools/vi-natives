@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xABBC7BD3B2060572
-int _GET_INTERIOR_BY_NAME_HASH(Any p0);
+int _GET_INTERIOR_BY_NAME_HASH(Any* p0);
 ```
 
 ## Parameters

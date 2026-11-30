@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xB5C699FCE3E66C7D
-BOOL GET_ANIMAL_TUNING_BOOL_PARAM(Entity p0, int p1);
+BOOL GET_ANIMAL_TUNING_BOOL_PARAM(Ped p0, int p1);
 ```
 
 ## Parameters

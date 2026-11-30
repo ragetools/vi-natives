@@ -7,7 +7,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x7DC679BC88D6D0F1
-void SET_VEHICLE_BURNOUT(Entity p0, BOOL p1);
+void SET_VEHICLE_BURNOUT(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

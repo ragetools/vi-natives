@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x54C6C25D4945DBBB
-void REMOVE_RELATIONSHIP_GROUP(unsigned int p0);
+void REMOVE_RELATIONSHIP_GROUP(Hash p0);
 ```
 
 ## Parameters

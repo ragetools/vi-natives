@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB072DED4B6622B03
-void _LOG_EVENT_START(Any* p0);
+void _LOG_EVENT_START(Any p0);
 ```
 
 ## Parameters

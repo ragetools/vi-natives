@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5CCA85C227C32007
-void _CHAL_DISABLE_GOAL(unsigned int p0, int p1, BOOL p2);
+void _CHAL_DISABLE_GOAL(Hash p0, int p1, BOOL p2);
 ```
 
 ## Parameters

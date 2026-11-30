@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5D3957FD8E8CFC2D
-float _GET_VEHICLE_PART_RELATIVE_DAMAGE(Entity p0, int p1);
+float _GET_VEHICLE_PART_RELATIVE_DAMAGE(Vehicle p0, int p1);
 ```
 
 ## Parameters

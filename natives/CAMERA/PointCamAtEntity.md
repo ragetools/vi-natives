@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF8B2C59E03D79819
-void POINT_CAM_AT_ENTITY(int p0, Entity p1, Vector3 p2, BOOL p3);
+void POINT_CAM_AT_ENTITY(Cam p0, Entity p1, Vector3 p2, BOOL p3);
 ```
 
 ## Parameters

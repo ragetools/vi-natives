@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x55E842D4A87070E3
-BOOL IS_CAM_INTERPOLATING(int p0);
+BOOL IS_CAM_INTERPOLATING(Cam p0);
 ```
 
 ## Parameters

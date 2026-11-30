@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2B4E089BA69A7F64
-void _SET_OBJECT_TARGETTABLE_OPTION_8(Entity p0, BOOL p1);
+void _SET_OBJECT_TARGETTABLE_OPTION_8(Object p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_OBJECT_TARGETTABLE_OPTION_8(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "OBJECT::_SET_OBJECT_TARGETTABLE_OPTION_8",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (object, bool) -> 144118980 -> 1412b3c60(entity, bool, 0x16): targeting component 0x3B flag 0x16, the flag _SET_ENTITY_TARGETTABLE maps from mask bit 8 (256); one script sets 1 on a list of props and 0 on cleanup; sorts after 0x5998 and before SET_OBJECT_TARGETTABLE; the word is unknown"
+ "estimate_evidence": "Same targeting component 0x3B, flag bit 0x400000 (the bit _SET_ENTITY_TARGETTABLE maps from mask 256); shared.story000 sets 1 on a tracked entity; exact option unknown"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x62B782D3EC007F84
-Any _CREATE_KEY_SET(Any* p0, int p1);
+Any _CREATE_KEY_SET(Any p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ Any _CREATE_KEY_SET(Any* p0, int p1);
  "return_cells": 1,
  "estimate": "MISC::_CREATE_KEY_SET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (array of 16-byte entries, count) -> object: FUN_140d6a0d0 allocates 0x40/0x48-byte objects and copies count entries (hash pairs with swapped halves plus a type byte) into a 12-byte stack array; one program builds triples of (0xF791A95F|id, 0x98E1750C|id, 0x7AAA9F60|id) entries; no bracket; purpose unknown"
+ "estimate_evidence": "140D6A0D0 allocates a 0x48-byte managed object from pool 0x1498FA550 and copies count 16-byte entries (hash pairs plus a type byte) into it, returning the handle; no order window."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE47FDF45BEEE761A
-void _REMOVE_PED_BLACKBOARD_FLOAT(Entity p0, int p1);
+void _REMOVE_PED_BLACKBOARD_FLOAT(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -24,6 +24,6 @@ BOOL _ARE_INCIDENT_WITNESSES_ACTIVE(int p0, BOOL p1);
  "return_cells": 1,
  "estimate": "LAW::_ARE_INCIDENT_WITNESSES_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (incident id, bool) -> bool: FUN_143eb8f10 finds the incident (FUN_141397390), requires +0x2b58 == 1 and (bool or not vfunc +0x88), then FUN_1451ad1b0; just before shipped ARE_WITNESSES_ACTIVE, whose ped form it mirrors"
+ "estimate_evidence": "finds incident by id (0x141397390), requires state +0x2b58==1, optional vfunc +0x88 check, then distance/visibility test shared with _HAS_LAW_LOST_TRACK_OF_PED; scripts pass _GET_WANTED_INCIDENT_FOR_PED and clear wanted level when false"
 }
 ```

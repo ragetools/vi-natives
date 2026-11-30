@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_TRACKER_SUPPRESSED(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_TRACKER_SUPPRESSED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): gated setter -> FUN_142396a90 byte +0x19b, binding +0x120; script mirror f_E8; setting it 1 makes the script clear 0xE0C9, 0xA3F4 and 0x07AD (and the reverse) and swap 0xD54B/0x5CFF interaction flags; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x1a3; script mirror f_E8; setting it makes the script set the inverse into 0xE0C9 and related flags; meaning guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x338BA50A44ED0EE7
-BOOL IS_FLASH_LIGHT_ON(Entity p0);
+BOOL IS_FLASH_LIGHT_ON(Ped p0);
 ```
 
 ## Parameters

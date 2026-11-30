@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x587DBD5A922CB14D
-void _SET_SCRIPTED_VEHICLE_BEHAVIOUR_FLAG(Entity p0, BOOL p1);
+void _SET_SCRIPTED_VEHICLE_BEHAVIOUR_FLAG(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_SCRIPTED_VEHICLE_BEHAVIOUR_FLAG(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_SCRIPTED_VEHICLE_BEHAVIOUR_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> 144aa0160: when enabling, adds vehicle component 0x30022 (14052a0c0) if missing, then flag +0x10 bit 9 = bool with change notify 9; one call (freewaychallenge) beside 0x8604, 0xD5DF and SET_VEHICLE_MAX_SPEED for a scripted race vehicle; meaning of the bit not read"
+ "estimate_evidence": "(vehicle, bool): adds vehicle component 0x30022 when enabling, then its +0x10 bit 9 = bool with change notify 9; one caller (freewaychallenge) among SET_DISABLE_SUPERDUMMY and SET_VEHICLE_MAX_SPEED setup"
 }
 ```

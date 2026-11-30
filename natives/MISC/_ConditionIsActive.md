@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xD0D3FDB70A5FEE95
-BOOL _CONDITION_IS_ACTIVE(unsigned int p0);
+BOOL _CONDITION_IS_ACTIVE(Hash p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _CONDITION_IS_ACTIVE(unsigned int p0);
  "return_cells": 1,
  "estimate": "MISC::_CONDITION_IS_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: kept: presence test in table 0x149df7a28 (same helper 0x1400fce80 the engine uses for data-driven gates); 3702 calls as if(!D0D3(h)) DB93({h}); noun unresolved"
+ "estimate_evidence": "Presence test of the hash in active set 0x149df7a28 (via the data-gate helper 0x1400fce80); 3702 calls, typically if(!D0D3(h)) DB93({h})."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF4450B5400C2BB2D
-void _SET_ALLOW_PLAYER_ACTION_VERB(unsigned int p0);
+void _SET_ALLOW_PLAYER_ACTION_VERB(Hash p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _SET_ALLOW_PLAYER_ACTION_VERB(unsigned int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_ALLOW_PLAYER_ACTION_VERB",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (verbHash) -> FUN_1436d73f0(player-action library DAT_14a9b3e18): get-or-add the hash in map +0x7C98, entry byte +4 = 1; literal 0x86466347 is also an action verb passed to 0xA484B343073ABC02; set once per script state; allow vs block not shown"
+ "estimate_evidence": "(hash): inserts the hash into the interaction library set +0x7C98 (if absent) with byte +4 = 1; one way; scripts pass 0x705A67CF/0x86466347 (also an action passed to 0xA484) after ActivateContext"
 }
 ```

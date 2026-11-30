@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x44C7D18B3358FD04
-float _GET_VEHICLE_STEERING_ANGLE(Entity p0);
+float _GET_VEHICLE_STEERING_ANGLE(Vehicle p0);
 ```
 
 ## Parameters

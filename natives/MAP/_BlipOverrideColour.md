@@ -25,6 +25,6 @@ BOOL _BLIP_OVERRIDE_COLOUR(int p0, BOOL p1, int p2);
  "return_cells": 1,
  "estimate": "MAP::_BLIP_OVERRIDE_COLOUR",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (blip, bool enable, int) -> bool; 1444f8a80: handle type 0x10 lookup, 1429e9cb0 writes {enabled, int} at override +0xa0 or clears it; native.cs wrappers set(blip, v) / clear(blip); which property is not shown, colour from the model; COLOUR < FLASHING < POSITION matches the address order"
+ "estimate_evidence": "blip handle (type 0x10), modifier lookup shared with _BLIP_OVERRIDE_POSITION, writes {enabled, int} at override +0xa0 or clears it, returns success; native.cs set/clear wrappers; property guessed"
 }
 ```

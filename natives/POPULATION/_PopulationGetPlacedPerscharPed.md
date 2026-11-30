@@ -20,6 +20,6 @@ Entity _POPULATION_GET_PLACED_PERSCHAR_PED();
  "return_cells": 2,
  "estimate": "POPULATION::_POPULATION_GET_PLACED_PERSCHAR_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> entity: 144be5e60: if 142866700 (current slot valid, type +8 == 6, entity via 140e93e80 +0xb0, index +0x194 == +0x2a8) returns 142866790's entity as a script handle (140445690), else 0; story000 passes it to FBAF and compares with default"
+ "estimate_evidence": "142866700 (current slot type 6 with entity, index +0x194 == +0x2a8) then 142866790 entity +0xb0 -> script handle 140445690, else null; story000 stores it as the partner ped"
 }
 ```

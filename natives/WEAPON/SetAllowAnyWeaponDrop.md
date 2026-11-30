@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9827464987FCF387
-void SET_ALLOW_ANY_WEAPON_DROP(Entity p0, BOOL p1);
+void SET_ALLOW_ANY_WEAPON_DROP(Ped p0, BOOL p1);
 ```
 
 ## Parameters

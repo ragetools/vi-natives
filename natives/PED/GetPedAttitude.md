@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x3807D83E3CB68889
-BOOL GET_PED_ATTITUDE(Entity p0, int p1);
+BOOL GET_PED_ATTITUDE(Ped p0, int p1);
 ```
 
 ## Parameters

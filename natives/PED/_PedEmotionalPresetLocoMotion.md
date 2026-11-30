@@ -1,20 +1,20 @@
 ---
 ns: PED
-confidence: rage.tools estimate medium
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _PED_EMOTIONAL_PRESET_LOCO_MOTION
 
 ```c
 // 0xB74A8687554FAF25
-void _PED_EMOTIONAL_PRESET_LOCO_MOTION(Entity p0, int p1, Entity p2, int p3, int p4);
+void _PED_EMOTIONAL_PRESET_LOCO_MOTION(Ped p0, Hash preset, Ped targetPed, int duration, int flags);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
-* **p2**:
-* **p3**:
-* **p4**:
+* **preset**:
+* **targetPed**:
+* **duration**:
+* **flags**:
 
 ## Research
 ```json
@@ -23,8 +23,6 @@ void _PED_EMOTIONAL_PRESET_LOCO_MOTION(Entity p0, int p1, Entity p2, int p3, int
  "calls": 585,
  "arg_cells": 7,
  "return_cells": 0,
- "estimate": "PED::_PED_EMOTIONAL_PRESET_LOCO_MOTION",
- "estimate_confidence": "medium",
- "estimate_evidence": "order-audit: local: odd one out among NAVMESH_ACTIVATE_SWAP < NAVMESH_DEACTIVATE_SWAP < NAVMESH_IS_SWAP_ACTIVE < PED_APPLY_SPEECH_RELATIONSHIP < PED_EMOTIONAL_PRESET_LOCO_MOTION < PED_CLEAR_LOCO_MOTION < COMPUTE_PED_MOVE_BLEND_RATIO_FOR_MAX_SPEED < PED_SET_INTERACTED_WITH_PLAYER < PED_SET_SIMPLE_PLAYER_MEMORY; "
+ "evidence": "Builds a request on component slot 0x25 (+0x10c4) with a preset hash, optional target ped and a timed duration, through helpers shared with TASK_REACT and TASK_TURN_PED_TO_FACE_COORD. 585 calls; the community name from the script dump, kept. | blind second reading: _PED_EMOTIONAL_PRESET_LOCO_MOTION"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB69A3A0D00B0BF4C
-void _STAT_COMBAT_PED_DAMAGED_BY_WEAPON(Entity p0, unsigned int p1);
+void _STAT_COMBAT_PED_DAMAGED_BY_WEAPON(Ped p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _STAT_COMBAT_PED_DAMAGED_BY_WEAPON(Entity p0, unsigned int p1);
  "return_cells": 0,
  "estimate": "STATS::_STAT_COMBAT_PED_DAMAGED_BY_WEAPON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, weapon hash) -> 14447cfb0: CPed via 14526e340, weapon info 1450e1440, then 141bd1440 on manager DAT_14ab56e38 with an event-like struct (vtable 0x1461c0200, flags 0x180) that ends in a stats message; scripts pass the player's GET_CURRENT_PED_WEAPON or 0x13A8DC79/0x5595784F; operation word a guess"
+ "estimate_evidence": "Resolves the ped, builds a weapon damage-like record (vtable 0x1461c0200, flags 0x180, weapon hash) and passes it to manager 0x14ab56e38 (141bd1440); missions call it on tagged peds with a weapon hash; name guessed"
 }
 ```

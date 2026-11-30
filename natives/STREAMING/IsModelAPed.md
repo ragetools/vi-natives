@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x292E82253C0F6216
-BOOL IS_MODEL_A_PED(unsigned int p0);
+BOOL IS_MODEL_A_PED(Hash p0);
 ```
 
 ## Parameters

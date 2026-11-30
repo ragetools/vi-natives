@@ -20,6 +20,6 @@ BOOL _IS_SCRIPTED_AMBIENT_SPEECH_BUSY();
  "return_cells": 1,
  "estimate": "AUDIO::_IS_SCRIPTED_AMBIENT_SPEECH_BUSY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: returns NOT DAT_14a9fbdd3, a flag beside the positional speech manager DAT_14a9fbfa0; scripts start a speech request (0xEF21) or conversation only when it is false, next to _IS_ANY_CONVERSATION_PLAYING(1)==0; bracket 0x4924 < x < 0x6212 < IS_SCRIPTED_CONVERSATION_CREATED"
+ "estimate_evidence": "144c06460: returns NOT byte 14a9fbdd3 beside the speech/report manager; scripts start a speech request (0xEF211A4E) only when false"
 }
 ```

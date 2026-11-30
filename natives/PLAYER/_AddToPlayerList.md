@@ -1,18 +1,18 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _ADD_TO_PLAYER_LIST
 
 ```c
 // 0xB18B4F1089F9F7DD
-void _ADD_TO_PLAYER_LIST(int p0, Any p1, int p2);
+void _ADD_TO_PLAYER_LIST(int player, Any key, int value);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
+* **player**:
+* **key**:
+* **value**:
 
 ## Research
 ```json
@@ -21,8 +21,6 @@ void _ADD_TO_PLAYER_LIST(int p0, Any p1, int p2);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PLAYER::_ADD_TO_PLAYER_LIST",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, int64 key, int): same path as 0xF7C6 but list +0xF8 (FUN_1428473b0); mode-0 branch of the same script loop; meaning unread"
+ "evidence": "Same path as 0xF7C6 but appends to the list at +0xF8 of the local player record; used in the other branch of the same story000 loop; meaning unread. | blind second reading: _ADD_VALUE_TO_PLAYER_LIST_B"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD1CDEF5332C972AB
-void _SET_CARGO_COMPARTMENT_LOCKED(Entity p0, BOOL p1, int p2);
+void _SET_CARGO_COMPARTMENT_LOCKED(Vehicle p0, BOOL p1, int p2);
 ```
 
 ## Parameters

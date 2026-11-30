@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xEBD9415696ACCF5C
-void _CLEAR_PED_SWEAT(Entity p0);
+void _CLEAR_PED_SWEAT(Ped p0);
 ```
 
 ## Parameters

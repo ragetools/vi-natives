@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x59A52021D56E49E8
-void SET_ENABLE_SCUBA(Entity p0, BOOL p1);
+void SET_ENABLE_SCUBA(Ped p0, BOOL p1);
 ```
 
 ## Parameters

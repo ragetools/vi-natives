@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFF803F19DF75E777
-void SET_PED_DROPS_INVENTORY_WEAPON(Entity p0, unsigned int p1, Vector3 p2, BOOL p3);
+void SET_PED_DROPS_INVENTORY_WEAPON(Ped p0, Hash p1, Vector3 p2, BOOL p3);
 ```
 
 ## Parameters

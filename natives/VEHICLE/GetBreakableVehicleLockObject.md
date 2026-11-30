@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x46BF6C6691559A1D
-Entity GET_BREAKABLE_VEHICLE_LOCK_OBJECT(Entity p0, int p1);
+Entity GET_BREAKABLE_VEHICLE_LOCK_OBJECT(Vehicle p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x49EC11AA34BD501D
-float _GET_PED_MAX_STAMINA(Entity p0);
+float _GET_PED_MAX_STAMINA(Ped p0);
 ```
 
 ## Parameters

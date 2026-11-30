@@ -24,6 +24,6 @@ int _ADD_RADIO_EMITTER_TRACK_CALLBACK(Entity p0, Any* p1);
  "return_cells": 1,
  "estimate": "AUDIO::_ADD_RADIO_EMITTER_TRACK_CALLBACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity,Delegate)->int: as 0x11D6 with callback type 3 (FUN_145e90170 -> FUN_141c2efb0); scripts register it on a _TAG_GET_PROP prop after _CHANGE_ENTITY_AUDIO_MIX_GROUP and with 0x0EBE; bracket 0x11D6 < x < 0x0EBE; the event word is a guess"
+ "estimate_evidence": "as 0x11D6 with callback type 3 (FUN_145e90170 -> FUN_141c2efb0); scripts store the returned handle and register it on a prop entity together with 0x0EBE and 0x0918"
 }
 ```

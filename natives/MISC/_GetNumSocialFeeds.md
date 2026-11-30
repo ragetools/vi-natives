@@ -20,6 +20,6 @@ int _GET_NUM_SOCIAL_FEEDS();
  "return_cells": 1,
  "estimate": "MISC::_GET_NUM_SOCIAL_FEEDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> int: DAT_1492dfb90 [0]; used as the size of the script array whose entries are later re-validated with 0xCF39 (the dfb90 group lookup), so a group count; sorts before 0xE03A"
+ "estimate_evidence": "Returns DAT_1492dfb90[0] (0 when the singleton is absent); shared.cs sizes an array with it next to the 0xE03A count. Group count of the social-media singleton; noun guessed."
 }
 ```

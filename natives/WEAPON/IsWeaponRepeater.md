@@ -6,7 +6,7 @@ confidence: rage.tools layout+scripthook-vi
 
 ```c
 // 0x4FF564622CF523FA
-BOOL IS_WEAPON_REPEATER(unsigned int p0);
+BOOL IS_WEAPON_REPEATER(Hash p0);
 ```
 
 ## Parameters

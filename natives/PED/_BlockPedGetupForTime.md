@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _BLOCK_PED_GETUP_FOR_TIME
 
 ```c
 // 0xC3085EDD7CED87A3
-void _BLOCK_PED_GETUP_FOR_TIME(Entity p0, int p1);
+void _BLOCK_PED_GETUP_FOR_TIME(Ped p0, int ms);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **ms**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _BLOCK_PED_GETUP_FOR_TIME(Entity p0, int p1);
  "calls": 31,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_BLOCK_PED_GETUP_FOR_TIME",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, ms) -> FUN_14461d9b0: component FUN_141223540 (created) dword +0x198 = max(itself, now + ms); durations 0..10000 beside SET_PED_CONFIG_FLAG 487 and 0x54B629567F80CD9A; after 0x6B50, before _CAN_PED_HEAR_TARGET_PED; what the timer blocks is not read"
+ "evidence": "creates ped component (+0x1F38) and sets dword +0x198 = max(itself, now + ms); scripts pass 2500..15000, e.g. 15000 right after _REQUEST_RAGDOLL_FOR_PED \"relax\" 15000 | blind second reading: _BLOCK_PED_GET_UP_FOR_TIME"
 }
 ```

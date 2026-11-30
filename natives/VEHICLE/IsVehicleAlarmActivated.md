@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xBADBA0A62170658B
-BOOL IS_VEHICLE_ALARM_ACTIVATED(Entity p0);
+BOOL IS_VEHICLE_ALARM_ACTIVATED(Vehicle p0);
 ```
 
 ## Parameters

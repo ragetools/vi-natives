@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x7423906E9A963923
-void ATTACH_VEHICLE_TO_TRAILER(Entity p0, Entity p1, float p2);
+void ATTACH_VEHICLE_TO_TRAILER(Vehicle p0, Vehicle p1, float p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x91D61B1C33D4DFA6
-BOOL _GET_PED_COMBAT_ATTRIBUTE(Entity p0, int p1);
+BOOL _GET_PED_COMBAT_ATTRIBUTE(Ped p0, int p1);
 ```
 
 ## Parameters

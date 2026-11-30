@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x936EE6A686D1C108
-BOOL _IS_WEAPON_KNIFE(unsigned int p0);
+BOOL _IS_WEAPON_KNIFE(Hash p0);
 ```
 
 ## Parameters

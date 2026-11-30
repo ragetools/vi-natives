@@ -1,17 +1,17 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _ARE_ALL_VEHICLE_PARTS_INTACT_IN_GROUP
 
 ```c
 // 0x79CE36F6A8616FA2
-BOOL _ARE_ALL_VEHICLE_PARTS_INTACT_IN_GROUP(Entity p0, int p1);
+BOOL _ARE_ALL_VEHICLE_PARTS_INTACT_IN_GROUP(Vehicle p0, Hash group);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **group**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _ARE_ALL_VEHICLE_PARTS_INTACT_IN_GROUP(Entity p0, int p1);
  "calls": 6,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "VEHICLE::_ARE_ALL_VEHICLE_PARTS_INTACT_IN_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, int) -> bool: component 144e9dbe0; index validated by 143d1ddc0(+0x6c,+0x70) then 143d40950(component, index); gamemodes calls it in loops with an index; before ARE_ALL_VEHICLE_WINDOWS_INTACT"
+ "evidence": "(vehicle, hash) -> bool: vehicle component (shared with IS_VEHICLE_SIREN_ON) finds the group by hash (143d1ddc0) and checks every part in it (143d40950); gamemodes calls it after 0xFC9D(veh, hash) returns true, with 0x4D64/0x67AB; noun guessed | third blind reading agrees: _ARE_ALL_VEHICLE_PARTS_OF_TYPE_INTACT"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x794E332BFAC1C285
-void TASK_LOOK_AT_ENTITY(Entity p0, Any* p1, Any* p2, int p3, BOOL p4, int p5, Any p6);
+void TASK_LOOK_AT_ENTITY(Entity p0, Any p1, Any p2, int p3, BOOL p4, int p5, Any p6);
 ```
 
 ## Parameters

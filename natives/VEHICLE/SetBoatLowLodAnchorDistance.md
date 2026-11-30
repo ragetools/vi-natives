@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAAF295601CD9EACD
-void SET_BOAT_LOW_LOD_ANCHOR_DISTANCE(Entity p0, float p1);
+void SET_BOAT_LOW_LOD_ANCHOR_DISTANCE(Vehicle p0, float p1);
 ```
 
 ## Parameters

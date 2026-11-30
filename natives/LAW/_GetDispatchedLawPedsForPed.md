@@ -1,17 +1,17 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_DISPATCHED_LAW_PEDS_FOR_PED
 
 ```c
 // 0x81699B9B6375D40C
-void _GET_DISPATCHED_LAW_PEDS_FOR_PED(Entity p0, int p1);
+void _GET_DISPATCHED_LAW_PEDS_FOR_PED(Ped p0, int itemset);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **itemset**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _GET_DISPATCHED_LAW_PEDS_FOR_PED(Entity p0, int p1);
  "calls": 17,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "LAW::_GET_DISPATCHED_LAW_PEDS_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, itemset) void: 1408bc530, 1403f1440(...,0x6e), 1412fee50 fill the itemset; scripts call it on PLAYER_PED_ID when GET_PLAYER_WANTED_LEVEL > 0 and read peds with _GET_ENTITY_FROM_ITEM; must sort before _GET_ELEMENTS_OF_OUTFIT"
+ "evidence": "Resolves ped, walks a global 0x6d-slot array (0x149999c80) of records whose target handle (+0x2a78) is the ped, adds their peds to the itemset (up to 0x6e). Scripts pass PLAYER_PED_ID and a new itemset, read peds via _GET_ENTITY_FROM_ITEM. | third blind reading agrees: _GET_DISPATCHED_PEDS_TARGETING_PED"
 }
 ```

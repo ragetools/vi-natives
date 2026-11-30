@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x2241C9B6F0DCF21F
-BOOL HAS_BULLET_IMPACTED_ENTITY(Entity p0, int p1, BOOL p2);
+BOOL HAS_BULLET_IMPACTED_ENTITY(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

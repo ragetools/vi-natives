@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xBF10F9E81F09A0F9
-BOOL _UI_PROMPT_HAS_HOLD_MODE_COMPLETED(int p0);
+BOOL _UI_PROMPT_HAS_HOLD_MODE_COMPLETED(Prompt p0);
 ```
 
 ## Parameters

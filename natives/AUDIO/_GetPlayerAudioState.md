@@ -20,6 +20,6 @@ int _GET_PLAYER_AUDIO_STATE();
  "return_cells": 1,
  "estimate": "AUDIO::_GET_PLAYER_AUDIO_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> int: returns DAT_14aac1a90, written by setter FUN_1426dfa60; script maps 0..4 to five sound hashes for one soundbank; state source unread; must sort above _GET_PED_PAIRED_ENTITY and below GET_PLAYER_RADIO_STATION_GENRE"
+ "estimate_evidence": "Returns global DAT_14aac1a90 written by setter 1426dfa60; scripts switch 0..4 to five sound hashes of one soundbank (busted sound set nearby); state source unread"
 }
 ```

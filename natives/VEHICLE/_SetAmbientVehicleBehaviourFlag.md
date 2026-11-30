@@ -1,17 +1,17 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_AMBIENT_VEHICLE_BEHAVIOUR_FLAG
 
 ```c
 // 0x9329D1192BF3BB2D
-void _SET_AMBIENT_VEHICLE_BEHAVIOUR_FLAG(Entity p0, int p1);
+void _SET_AMBIENT_VEHICLE_BEHAVIOUR_FLAG(Vehicle p0, int flag);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **flag**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_AMBIENT_VEHICLE_BEHAVIOUR_FLAG(Entity p0, int p1);
  "calls": 201,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_SET_AMBIENT_VEHICLE_BEHAVIOUR_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bit) sets the bit in the +4 set of FUN_141755d40 and in driver-AI component 0x30011; 0xAA47986C sets the +8 set; sorts SET_ALLOW_VEHICLE_EXPLODES_ON_CONTACT..SET_AMBIENT_VEHICLE_RANGE_MULTIPLIER_THIS_FRAME; no list name fits"
+ "evidence": "(vehicle, bit) sets the bit in word +4 of the 141755d40 component and in driver-AI component 0x30011 (+0x302c); twin of 0xAA47 (word +8); scripts pass 1..5, 10 after drive tasks | blind second reading: _SET_ALLOWED_VEHICLE_BEHAVIOUR_FLAG"
 }
 ```

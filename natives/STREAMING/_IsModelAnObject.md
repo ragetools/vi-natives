@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xF3059961D8B11E46
-BOOL _IS_MODEL_AN_OBJECT(unsigned int p0);
+BOOL _IS_MODEL_AN_OBJECT(Hash p0);
 ```
 
 ## Parameters

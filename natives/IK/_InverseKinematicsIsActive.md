@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xAF2338BA9F67EC6E
-BOOL _INVERSE_KINEMATICS_IS_ACTIVE(Entity p0, int p1);
+BOOL _INVERSE_KINEMATICS_IS_ACTIVE(Ped p0, int p1);
 ```
 
 ## Parameters

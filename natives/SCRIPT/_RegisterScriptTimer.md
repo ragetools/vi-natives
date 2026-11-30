@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x7F60561B4C0BEB25
-unsigned int _REGISTER_SCRIPT_TIMER(int p0, Any p1, int p2, int p3);
+Hash _REGISTER_SCRIPT_TIMER(int p0, Any* p1, int p2, int p3);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x82DA150AC6F1F496
-void TASK_FLEE_COORD_VIA(Entity p0, Vector3 p1, Vector3 p2, int p3, BOOL p4);
+void TASK_FLEE_COORD_VIA(Entity p0, Vector3 p1, Vector3 p2, int p3, Any p4);
 ```
 
 ## Parameters

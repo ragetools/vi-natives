@@ -1,17 +1,17 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CLEAR_AI_VEHICLE_FLAG
 
 ```c
 // 0xBFF4BED033D87F63
-void _CLEAR_AI_VEHICLE_FLAG(Entity p0, int p1);
+void _CLEAR_AI_VEHICLE_FLAG(Vehicle p0, int flag);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **flag**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _CLEAR_AI_VEHICLE_FLAG(Entity p0, int p1);
  "calls": 4,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_CLEAR_AI_VEHICLE_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, int bit): clears the bit in the bitset at component 144db6340 +0x5f8+8 and in the driver-AI extension (144e24670 via 141155000) +0x3030; a script clears bit 2; before 0xC94F and _CLEAR_AMBIENT_VEHICLE_RANGE_MULTIPLIER; the setter is elsewhere; words guessed"
+ "evidence": "Clears bit N in the vehicle component bitset (+0x5f8 +8) and in the driver-AI extension +0x3030 (141155000); nieauthored calls it as the false branch of setter 0xAA47986C76046EAA, paired with 0xC94F. | blind second reading: _CLEAR_AI_VEHICLE_FLAG_EXTRA"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC638CB8380F71D9F
-BOOL WAS_PED_KILLED_BY_TAKEDOWN(Entity p0);
+BOOL WAS_PED_KILLED_BY_TAKEDOWN(Ped p0);
 ```
 
 ## Parameters

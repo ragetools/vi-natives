@@ -1,16 +1,16 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _INHIBIT_INTERACTION
 
 ```c
 // 0x5960D85E51D7D4E1
-void _INHIBIT_INTERACTION(int p0);
+void _INHIBIT_INTERACTION(int interaction);
 ```
 
 ## Parameters
-* **p0**:
+* **interaction**:
 
 ## Research
 ```json
@@ -19,8 +19,6 @@ void _INHIBIT_INTERACTION(int p0);
  "calls": 363,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_INHIBIT_INTERACTION",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction handle): sets bit 5 of +0x8C (FUN_1420f4aa0) right after an interaction is configured, cleared later by 0x9D69; verb invented"
+ "evidence": "(interaction) -> sets bit 5 of +0x8C right after an interaction is configured (_REGISTER_INTERACTION_ON_TRIGGERED), cleared later by 0x9D69. Verb invented. | third blind reading agrees: _INHIBIT_INTERACTION"
 }
 ```

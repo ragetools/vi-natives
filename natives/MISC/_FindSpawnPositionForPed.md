@@ -1,23 +1,23 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _FIND_SPAWN_POSITION_FOR_PED
 
 ```c
 // 0x1A48DC6DBBEB4543
-BOOL _FIND_SPAWN_POSITION_FOR_PED(Any* p0, Entity p1, Vector3 p2, float p3, int p4, BOOL p5, BOOL p6, BOOL p7);
+BOOL _FIND_SPAWN_POSITION_FOR_PED(Any* outData, Ped p1, Vector3 coords, float radius, int kind, BOOL p5, BOOL p6, Any callback);
 ```
 
 ## Parameters
-* **p0**:
+* **outData**:
 * **p1**:
-* **p2**:
-* **p3**:
-* **p4**:
+* **coords**:
+* **radius**:
+* **kind**:
 * **p5**:
 * **p6**:
-* **p7**:
+* **callback**:
 
 ## Return value
 
@@ -28,8 +28,6 @@ BOOL _FIND_SPAWN_POSITION_FOR_PED(Any* p0, Entity p1, Vector3 p2, float p3, int 
  "calls": 7,
  "arg_cells": 10,
  "return_cells": 1,
- "estimate": "MISC::_FIND_SPAWN_POSITION_FOR_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (&out, ped, vector, float, int kind 2/7/11/12/16, BOOL, BOOL, delegate) -> 145c042e0 returns BOOL; story000 uses a perschar ped with radius 1000.0, and kinds 11/12 with a System.Delegate callback; the search purpose is unverified; FIND_ELEVATOR_AT_COORDS < x < 0xB893 < FORCE_MAP_STATE_CHANGES_THIS_FRAME"
+ "evidence": "Resolves a ped, runs a position search around coords with radius/kind/flags and optional delegate; story000 passes a perschar ped with 1000.0 and the player at a script area position. | third blind reading agrees: _FIND_SPAWN_POINT_FOR_PED"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3224705B751D067E
-void SET_DECISION_MAKER(Entity p0, unsigned int p1);
+void SET_DECISION_MAKER(Ped p0, Hash p1);
 ```
 
 ## Parameters

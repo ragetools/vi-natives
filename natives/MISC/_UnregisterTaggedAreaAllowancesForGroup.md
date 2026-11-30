@@ -21,6 +21,6 @@ void _UNREGISTER_TAGGED_AREA_ALLOWANCES_FOR_GROUP(int p0);
  "return_cells": 0,
  "estimate": "MISC::_UNREGISTER_TAGGED_AREA_ALLOWANCES_FOR_GROUP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: renamed for order (see 3416); code unchanged: removes every hash-list entry (+0x18/+0x20) of the requester"
+ "estimate_evidence": "143c1c290: manager 0x9c removes every hash-list entry of the requester (the list 0x9347 adds to); scripts pass GET_HASH_OF_THIS_SCRIPT_NAME or a tag after _CLEAR_SCRIPT_AREA_EVENT_TRIGGER."
 }
 ```

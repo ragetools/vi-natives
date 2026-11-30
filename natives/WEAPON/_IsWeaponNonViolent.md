@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x6B750F9DB61BFB7C
-BOOL _IS_WEAPON_NON_VIOLENT(unsigned int p0);
+BOOL _IS_WEAPON_NON_VIOLENT(Hash p0);
 ```
 
 ## Parameters

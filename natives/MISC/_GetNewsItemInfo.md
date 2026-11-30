@@ -24,6 +24,6 @@ Any _GET_NEWS_ITEM_INFO(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_NEWS_ITEM_INFO",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, &found) -> record ptr: 142f74f00 probes the SwissTable of DAT_1492dfbe8 (0x310 groups, 0x30 entries), sets found, else default DAT_1492dff38; scripts copy var[5] and feed field [1] to 0xA685; dfbe8 items are handed out every 36-84 game hours by 0xB4AE; the noun NEWS is a guess that only fits the bracket (after _GET_MONTH_FROM_SECONDS, before GET_NEXT_)"
+ "estimate_evidence": "(hash,&found) -> 5-cell record from the SwissTable of DAT_1492dfbe8 (0x30-byte entries), default DAT_1492dff38; field f_8 is the key into 0xA685's table. News noun from earlier analysis."
 }
 ```

@@ -21,6 +21,6 @@ void _PAUSE_PERSCHAR_TASKING(Entity p0);
  "return_cells": 0,
  "estimate": "PERSCHAR::_PAUSE_PERSCHAR_TASKING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar handle -> FUN_140445600 -> FUN_14589d530(+0x48, +0x50, 0) -> FUN_1428553b0 on every child; used at cleanup as the alternative to _FORCE_DESPAWN_PERSCHAR; the operation on the children is not identified"
+ "estimate_evidence": "Perschar handle -> children of +0x48: sets +0x1a0 = 1 over the tree and releases the spawned ped's reference, the same operation 0x42C4796C12979D28 does by hash. Used at cleanup when the claimed perschar has no ped, as the alternative to despawning."
 }
 ```

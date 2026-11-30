@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBE72557D090ABB82
-unsigned int _GET_VOLUME_LOCK_REQUEST_FOR_ENTITY(Entity p0);
+Hash _GET_VOLUME_LOCK_REQUEST_FOR_ENTITY(Entity p0);
 ```
 
 ## Parameters

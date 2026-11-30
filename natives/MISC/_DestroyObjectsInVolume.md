@@ -21,6 +21,6 @@ void _DESTROY_OBJECTS_IN_VOLUME(int p0);
  "return_cells": 0,
  "estimate": "MISC::_DESTROY_OBJECTS_IN_VOLUME",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: volume arg (after _CLEAR_VOLUME_AREA), gets volume bounds (vfunc+0x60) and runs entity iterator 140637630 with callback 143eb6410 acting on type-4 (object) entities; operation on the object not resolved; bracket DESTROY_ITEMSET.._DISABLE_INCIDENTS_THIS_FRAME"
+ "estimate_evidence": "gets the volume (0x1415a98f0, type check 0x2a72c62b), its bounds via vfunc +0x60, and runs entity iterator 0x140637630 with callback 0x143eb6410 over type-4 objects; scripts call it after _CLEAR_VOLUME_AREA_WITH_FLAGS(vol,1024)"
 }
 ```

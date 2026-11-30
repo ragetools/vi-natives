@@ -6,7 +6,7 @@ confidence: rage.tools context+layout+scripthook-vi
 
 ```c
 // 0xD6A6DBC9C781CF9A
-BOOL ADD_RELATIONSHIP_GROUP(int p0, Any* p1);
+BOOL ADD_RELATIONSHIP_GROUP(int p0, Hash* p1);
 ```
 
 ## Parameters

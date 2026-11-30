@@ -22,6 +22,6 @@ void _SET_FORCE_PLAYER_CHEAT_FLAG(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_FORCE_PLAYER_CHEAT_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, bool) -> void: 143e96430 toggles bit 5 of the same obfuscated player-info byte +0x10a as 0xFC2F (bit 4); set on and off from the story000 cheat dispatcher (cheat 0xFB44E82B); effect unread; between 0x8A9E and 0xD41C"
+ "estimate_evidence": "143e96430 toggles bit 5 of the same obfuscated player-info byte +0x10a that 0xFC2F uses for bit 4; set on and off from the story000 cheat dispatcher only; which cheat is unread"
 }
 ```

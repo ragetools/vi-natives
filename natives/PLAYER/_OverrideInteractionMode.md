@@ -22,6 +22,6 @@ void _OVERRIDE_INTERACTION_MODE(BOOL p0, int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_OVERRIDE_INTERACTION_MODE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool, int): FUN_142870320 push/pop of DAT_146d3189c with ref count DAT_1478b22a0, calls vfunc +0x120 of an object with +0x68 == 9 on change; values 0/1/3/4; what is overridden is unknown"
+ "estimate_evidence": "Same push/pop as 0x0CF3 on a second global, refreshing the active special ability of type 9 via vfunc +0x120; 143 calls with (1,1)/(0,1)/(1,0) around mission start and end."
 }
 ```

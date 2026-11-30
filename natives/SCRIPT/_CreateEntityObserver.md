@@ -20,6 +20,6 @@ Any _CREATE_ENTITY_OBSERVER();
  "return_cells": 1,
  "estimate": "SCRIPT::_CREATE_ENTITY_OBSERVER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> script object of native class 0xBE5C568BB395E251 (14321c0f0: global DAT_148012ae0 if set, else per-thread type map +0x248/+0x250); scripts call Method_0(obj, entity) then Method_1 to release; block 0x3212 of zero-argument factories is unsorted; noun is a guess"
+ "estimate_evidence": "Zero-arg factory: 14321c0e0 instantiates native script class 0xBE5C568BB395E251 (pool 0x148012ae0) and returns it. Scripts store it and call Start(entity) on it when the entity exists; purpose of the class is a guess."
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x200DA36593CD037E
-void SET_VEHICLE_IS_STOLEN(Entity p0, BOOL p1);
+void SET_VEHICLE_IS_STOLEN(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

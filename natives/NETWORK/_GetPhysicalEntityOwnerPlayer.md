@@ -24,6 +24,6 @@ int _GET_PHYSICAL_ENTITY_OWNER_PLAYER(Any p0, Any p1);
  "return_cells": 1,
  "estimate": "NETWORK::_GET_PHYSICAL_ENTITY_OWNER_PLAYER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: stub: ignores its entity and returns 0xFF; the caller compares it with GET_PLAYER_INDEX() as an ownership test (a network owner, empty in this build); must sort between 0x2633 and _GET_PINNED_MAP_ENTITY"
+ "estimate_evidence": "Stub: ignores its entity and always returns 0xFF (no player). The only caller compares it with PLAYER.GET_PLAYER_INDEX() as an ownership test after _GET_LAST_VEHICLE_PED_WAS_USING."
 }
 ```

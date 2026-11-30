@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x3846911DD3783C1E
-void _REMOVE_NAVMESH_BLOCKING_VOLUME(int p0);
+void _REMOVE_NAVMESH_BLOCKING_VOLUME(Volume p0);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x518ED3FC144DF729
-BOOL IS_PED_WANTING_TO_USE_ACTION_MODE(Entity p0);
+BOOL IS_PED_WANTING_TO_USE_ACTION_MODE(Ped p0);
 ```
 
 ## Parameters

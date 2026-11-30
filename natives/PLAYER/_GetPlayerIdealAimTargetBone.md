@@ -24,6 +24,6 @@ BOOL _GET_PLAYER_IDEAL_AIM_TARGET_BONE(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "PLAYER::_GET_PLAYER_IDEAL_AIM_TARGET_BONE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, &int) -> bool: FUN_144516d00 local player info (FUN_144da6540) +0x10b0 weapon object +0xf80, targeting data +0x1038 through FUN_1440f73f0 gives a non-zero id; scripts compare it with -2 and switch on bone-tag-like values (0, 2656, 6884, 10710, 43312) next to GET_PED_BONE_COORDS; the sibling 0x13EB returns the entity, so the suffix sorts just before it"
+ "estimate_evidence": "local player info +0x10b0 weapon object +0xf80; FUN_1440f73f0 maps the targeting data +0x1038 to a skeleton bone tag (+0x1a8 skeleton); nonzero -> out, true; scripts call it beside the aim-target getter while the ped is aiming"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB6C9BC961EBC05DD
-Entity GET_CLOSEST_OBJECT_OF_TYPE(Vector3 p0, float p1, unsigned int p2, BOOL p3, BOOL p4, BOOL p5);
+Object GET_CLOSEST_OBJECT_OF_TYPE(Entity p0, float p1, Hash p2, BOOL p3, BOOL p4, BOOL p5);
 ```
 
 ## Parameters

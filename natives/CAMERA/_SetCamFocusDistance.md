@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE48A98CDEE0CD449
-void _SET_CAM_FOCUS_DISTANCE(int p0, float p1);
+void _SET_CAM_FOCUS_DISTANCE(Cam p0, float p1);
 ```
 
 ## Parameters

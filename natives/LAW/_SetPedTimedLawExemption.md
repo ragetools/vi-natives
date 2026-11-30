@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2353393EF86BDFC2
-void _SET_PED_TIMED_LAW_EXEMPTION(Entity p0, int p1, float p2);
+void _SET_PED_TIMED_LAW_EXEMPTION(Ped p0, int p1, float p2);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ void _SET_PED_TIMED_LAW_EXEMPTION(Entity p0, int p1, float p2);
  "return_cells": 0,
  "estimate": "LAW::_SET_PED_TIMED_LAW_EXEMPTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, hash, seconds): 143c1b680 same chain as 0xA3DD, 14301c240 adds (hash, seconds x const) to the ped component list +0x55a0; script calls (PLAYER_PED_ID, 0, 0); pair with 0xA3DD, longer name sorts first as the handlers do"
+ "estimate_evidence": "143c1b680: same chain as 0xA3DD but 14301c240 adds (hash, value*3600) to the ped component list +0x55a0 and stamps the time; switchscenes calls (PLAYER_PED_ID, 0, 0)."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x38C599AA7891B5CA
-void _UI_PROMPT_SET_TRANSPORT_MODE(int p0, int p1);
+void _UI_PROMPT_SET_TRANSPORT_MODE(Prompt p0, int p1);
 ```
 
 ## Parameters

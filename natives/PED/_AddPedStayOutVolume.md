@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x84CC840F164E97AD
-int _ADD_PED_STAY_OUT_VOLUME(Entity p0, int p1);
+int _ADD_PED_STAY_OUT_VOLUME(Ped p0, Volume p1);
 ```
 
 ## Parameters

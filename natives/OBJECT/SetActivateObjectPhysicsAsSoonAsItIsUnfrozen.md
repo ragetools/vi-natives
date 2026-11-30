@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x106F150ABF9EC807
-void SET_ACTIVATE_OBJECT_PHYSICS_AS_SOON_AS_IT_IS_UNFROZEN(Entity p0, BOOL p1);
+void SET_ACTIVATE_OBJECT_PHYSICS_AS_SOON_AS_IT_IS_UNFROZEN(Object p0, BOOL p1);
 ```
 
 ## Parameters

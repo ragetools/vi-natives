@@ -21,6 +21,6 @@ void _EMPTY_COMBAT_GROUP(int p0);
  "return_cells": 0,
  "estimate": "PED::_EMPTY_COMBAT_GROUP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (group hash): FUN_140a0f4b0 finds the combat group in map 0x149e40c58 (the one _CREATE_COMBAT_GROUP registers) and calls FUN_141511bd0(member, 0xB) on each member of list +0xd8, the detach _CLEAR_PED_COMBAT_GROUP does with reason 0xC; scripts follow it with 0xACB7F5570B7A3CA0 (removes the group)"
+ "estimate_evidence": "Finds the combat group in map 0x149e40c58 (the one _CREATE_COMBAT_GROUP registers) and applies FUN_141511bd0(member, 0xB) to each member of list +0xd8."
 }
 ```

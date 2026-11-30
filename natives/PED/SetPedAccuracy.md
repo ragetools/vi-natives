@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE2B62149851047A3
-void SET_PED_ACCURACY(Entity p0, int p1);
+void SET_PED_ACCURACY(Ped p0, int p1);
 ```
 
 ## Parameters

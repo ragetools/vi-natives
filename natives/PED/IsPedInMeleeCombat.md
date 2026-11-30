@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE152AEA6B1DF64D3
-BOOL IS_PED_IN_MELEE_COMBAT(Entity p0);
+BOOL IS_PED_IN_MELEE_COMBAT(Ped p0);
 ```
 
 ## Parameters

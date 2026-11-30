@@ -22,6 +22,6 @@ void _REGISTER_ON_DOOR_EVENT(Any p0, Any p1);
  "return_cells": 0,
  "estimate": "OBJECT::_REGISTER_ON_DOOR_EVENT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (door id, delegate) -> FUN_142c16e20, list 0x147c22a30/40; callback (..., int event) switches on 0..9; order forced as for 0xF095"
+ "estimate_evidence": "(door, delegate): same door callback machinery, counter +0x27, list 0x147c229c8; callbacks switch on an event int 0..9; scripts pass _GET_DOOR_FROM_HASH doors."
 }
 ```

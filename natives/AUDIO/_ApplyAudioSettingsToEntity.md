@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFCBF9A1833FF0D29
-BOOL _APPLY_AUDIO_SETTINGS_TO_ENTITY(Entity p0, unsigned int p1, BOOL p2);
+BOOL _APPLY_AUDIO_SETTINGS_TO_ENTITY(Entity p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _APPLY_AUDIO_SETTINGS_TO_ENTITY(Entity p0, unsigned int p1, BOOL p2);
  "return_cells": 1,
  "estimate": "AUDIO::_APPLY_AUDIO_SETTINGS_TO_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, hash, bool) -> bool: FUN_144c0fed0 finds an audio object of type 0x121 in store FUN_144ddb100(0) (FUN_144e7e0f0) and applies it to the entity (FUN_145eb1a10/145abfcc0, or FUN_14246ff90 on the other path), the pattern of 0xBB47 with type 0x36; literal 0xD97DFED4 on tagged objects; bracket after 0x8E9A, before _AUDIO_ASSET_CREATE"
+ "estimate_evidence": "FUN_144c0fed0 finds an audio object of type 0x121 by hash in the game object store, wraps it in the same type-8 entity audio record as 0x6AF6 and applies it locally (FUN_145abfcc0) or broadcasts (FUN_14246ff90); false when the object is missing"
 }
 ```

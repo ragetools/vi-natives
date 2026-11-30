@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2D863BDBD9D067A5
-void _STAT_HOBBY_CHALLENGE_STARTED(int p0, unsigned int p1);
+void _STAT_HOBBY_CHALLENGE_STARTED(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _STAT_HOBBY_CHALLENGE_STARTED(int p0, unsigned int p1);
  "return_cells": 0,
  "estimate": "STATS::_STAT_HOBBY_CHALLENGE_STARTED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (activity hash, challenge hash) -> 143334050 posts message 0xcd; callers pass (func_2562CA(activity), func_4228A6(challenge)), keysbossradarstation (0, 0xF1E57A28)"
+ "estimate_evidence": "Posts stats event 0xcd (activity, challenge) via 143334050, same queue as 0xE5DA754A; 0x9EDAAB12 passes func_2562CA(activity), func_4228A6(challenge) on start; keysbossradarstation (0, 0xF1E57A28)."
 }
 ```

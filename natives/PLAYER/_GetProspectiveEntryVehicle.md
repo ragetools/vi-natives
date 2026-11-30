@@ -24,6 +24,6 @@ Entity _GET_PROSPECTIVE_ENTRY_VEHICLE(BOOL p0, BOOL p1);
  "return_cells": 2,
  "estimate": "PLAYER::_GET_PROSPECTIVE_ENTRY_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool, bool) -> FUN_145282ce0(local player ped, a, ~b & a, 0), a probe from the player position, returned as a handle; every call passes (1,1) and feeds GET_DRIVER_OF_VEHICLE or a vehicle classifier, so it is a vehicle near the player; sorts before GET_RELATIONSHIP_BETWEEN_PEDS"
+ "estimate_evidence": "From the local player ped runs FUN_145282ce0(ped, a, ~b&a, 0), a vehicle search plus LOS probe from the player position, and returns the entity; every call passes (1,1) and feeds GET_DRIVER_OF_VEHICLE."
 }
 ```

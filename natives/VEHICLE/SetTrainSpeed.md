@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0833504420459440
-void SET_TRAIN_SPEED(Entity p0, float p1);
+void SET_TRAIN_SPEED(Vehicle p0, float p1);
 ```
 
 ## Parameters

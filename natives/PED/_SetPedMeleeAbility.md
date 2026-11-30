@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x0B0B2E48F90A640D
-void _SET_PED_MELEE_ABILITY(Entity p0, int p1);
+void _SET_PED_MELEE_ABILITY(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PED_MELEE_ABILITY(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_MELEE_ABILITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,hash): melee component 0x2002a (FUN_144eda700, made by FUN_1458a9110) +0x10850 = hash (0 restores the default 0x0251DF52) and dirty bit 2; bracket (SET_PED_MAX_TIME_UNDERWATER, _SET_PED_MELEE_ACTION_DISABLE_FLAG) leaves SET_PED_MELEE_A[A-C]..; the noun is guessed"
+ "estimate_evidence": "(ped,hash): FUN_144be0af0 stores the hash at +0x10850 of the melee component (created via the _SET_PED_BRAWLING_STYLE helper; 0 restores the default 0x0251DF52) with dirty bit 2 and updates an IK pose by it; scripts call it beside _SET_PED_BRAWLING_STYLE."
 }
 ```

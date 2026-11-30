@@ -23,6 +23,6 @@ float _GET_DEFAULT_DELAY_FOR_TYPE(int p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_DEFAULT_DELAY_FOR_TYPE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (enum 0..4) -> float from table 0x1463409e0 {3,1,3,3,3}, else -1 (142c19580); criminalfail multiplies 874F(0) by 2.2; bracket GET_DAY_OF_MONTH_FROM_SECONDS..GET_DIFFERENCE_BETWEEN_TIMES"
+ "estimate_evidence": "143ce2ce0 returns a float from table 0x1463409e0 for type 0..4, else -1.0. criminalfail multiplies X(0) by 2.2 into a global timer; what the table measures is a guess."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x10EBE15121CAB32A
-BOOL _TAG_GET_OR_ADD_PICKUP(unsigned int p0, unsigned int p1, int p2);
+BOOL _TAG_GET_OR_ADD_PICKUP(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters

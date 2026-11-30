@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC681A377D032AD75
-void _CLEAR_VOLUME_AREA(int p0, int p1);
+void _CLEAR_VOLUME_AREA(Volume p0, int p1);
 ```
 
 ## Parameters

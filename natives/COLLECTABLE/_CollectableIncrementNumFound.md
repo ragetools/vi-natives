@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0C793668C159D1A9
-void _COLLECTABLE_INCREMENT_NUM_FOUND(unsigned int p0, int p1);
+void _COLLECTABLE_INCREMENT_NUM_FOUND(Hash p0, int p1);
 ```
 
 ## Parameters

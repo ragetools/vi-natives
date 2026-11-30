@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x49C4F0018C4927CC
-void _UNREGISTER_INTERACTION_ON_USE_END(int p0, Any p1);
+void _UNREGISTER_INTERACTION_ON_USE_END(int p0, Any* p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xBFE6D77B08B1ECB0
-void _SET_PED_SHOULD_IGNORE_AVOIDANCE_VOLUMES(Entity p0, int p1);
+void _SET_PED_SHOULD_IGNORE_AVOIDANCE_VOLUMES(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF9E01EE54ADFE622
-void _CLEAR_SCRIPT_AREA_OF_ENTITIES(int p0, int p1);
+void _CLEAR_SCRIPT_AREA_OF_ENTITIES(int p0, Any p1);
 ```
 
 ## Parameters

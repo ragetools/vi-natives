@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x14344DEBE47C3F21
-void _REMOVE_ALL_PED_AMMO(Entity p0);
+void _REMOVE_ALL_PED_AMMO(Ped p0);
 ```
 
 ## Parameters

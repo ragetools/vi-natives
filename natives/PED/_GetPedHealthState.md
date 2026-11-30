@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x7B4746AD264EF619
-unsigned int _GET_PED_HEALTH_STATE(Entity p0);
+Hash _GET_PED_HEALTH_STATE(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x65EB595747E04F8D
-BOOL _HAS_SEAT_FREE_IN_VEHICLE(Entity p0, BOOL p1);
+BOOL _HAS_SEAT_FREE_IN_VEHICLE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _HAS_SEAT_FREE_IN_VEHICLE(Entity p0, BOOL p1);
  "return_cells": 1,
  "estimate": "VEHICLE::_HAS_SEAT_FREE_IN_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool any) -> bool: seat count from the layout (144eb3780 +8, 144db6280), true when some seat passes 143847520 and (unless the bool) is not taken (1413f8170); callers check it with DOES_VEHICLE_HAVE_DOOR 1/3 before TASK_ENTER_VEHICLE; must sort between _HAS_ROUTE_LOADED and 45D0"
+ "estimate_evidence": "seat count from layout (144eb3780, 144db6280), true when a seat passes 143847520 and (unless the bool) 1413f8170; scripts fall back to another seat before TASK_ENTER_VEHICLE when false"
 }
 ```

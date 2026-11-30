@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x1C090F3BAF70AFAC
-BOOL _IS_PED_LOOKING_AT_COORD(Entity p0, Vector3 p1, float p2);
+BOOL _IS_PED_LOOKING_AT_COORD(Ped p0, Vector3 p1, float p2);
 ```
 
 ## Parameters

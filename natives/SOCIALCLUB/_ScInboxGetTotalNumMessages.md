@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6EDBDCC629CCFFFE
-unsigned int _SC_INBOX_GET_TOTAL_NUM_MESSAGES(int p0);
+Hash _SC_INBOX_GET_TOTAL_NUM_MESSAGES(int p0);
 ```
 
 ## Parameters

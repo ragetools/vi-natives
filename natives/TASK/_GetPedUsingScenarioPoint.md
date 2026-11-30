@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xAC964F1DA459A66A
-Entity _GET_PED_USING_SCENARIO_POINT(Any p0, int p1);
+Ped _GET_PED_USING_SCENARIO_POINT(Any p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: verified-high
 
 ```c
 // 0xA29B3EAACAEDDFDA
-void ENABLE_CONTROL_ACTION(int p0, unsigned int p1, BOOL p2);
+void ENABLE_CONTROL_ACTION(int p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

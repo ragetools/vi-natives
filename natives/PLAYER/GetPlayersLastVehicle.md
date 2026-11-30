@@ -6,7 +6,7 @@ confidence: verified-medium
 
 ```c
 // 0xF4F4E615D069188D
-Entity GET_PLAYERS_LAST_VEHICLE();
+Vehicle GET_PLAYERS_LAST_VEHICLE();
 ```
 
 ## Return value

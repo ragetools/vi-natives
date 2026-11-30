@@ -18,6 +18,6 @@ void _TRIGGER_CINEMATIC_CAM_EXIT();
  "return_cells": 0,
  "estimate": "CAMERA::_TRIGGER_CINEMATIC_CAM_EXIT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): FUN_143cdbc40 calls vfunc +0x48 of singleton FUN_144e76200; scripts call it when IS_CINEMATIC_CAM_RENDERING is true; object and effect not confirmed; TRIGGER_ chosen to sort between TRANSLATE_ and TRY_"
+ "estimate_evidence": "(): 0x143cdbc40 calls vfunc +0x48 of the camera singleton 0x144e76200 (also reached by IS_CINEMATIC_CAM_RENDERING/_SHAKING); 33 scripts call it only when IS_CINEMATIC_CAM_RENDERING is true."
 }
 ```

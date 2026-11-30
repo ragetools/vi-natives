@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0E710EB3F36CCAC4
-void _SET_ENTITY_OWNER(Entity p0, Any* p1);
+void _SET_ENTITY_OWNER(Entity p0, Any p1);
 ```
 
 ## Parameters

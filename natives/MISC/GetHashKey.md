@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x36D40BF6D8EA1B16
-unsigned int GET_HASH_KEY(Any p0);
+Hash GET_HASH_KEY(const char* p0);
 ```
 
 ## Parameters

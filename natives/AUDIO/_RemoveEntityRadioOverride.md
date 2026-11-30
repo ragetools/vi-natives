@@ -1,6 +1,6 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _REMOVE_ENTITY_RADIO_OVERRIDE
 
@@ -21,8 +21,6 @@ BOOL _REMOVE_ENTITY_RADIO_OVERRIDE(Entity p0);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "AUDIO::_REMOVE_ENTITY_RADIO_OVERRIDE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> bool: owner 8 (1419770a0) then, for the entity's emitter (141977810 ? 1424704f0 : 14183b4c0 -> 14245c430), clears one settings field that 144c05810 writes; called after 4ED9 when a mission releases a vehicle; which field is unknown"
+ "evidence": "(entity) -> bool: resolves the entity audio emitter (owner 8) and clears a settings field via 1424704f0/14245c430, the field 9C96 writes; called with 4ED9 on a vehicle before SKIP_RADIO_STATION_FORWARD | blind second reading: _REMOVE_ENTITY_RADIO_EMITTER"
 }
 ```

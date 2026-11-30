@@ -21,6 +21,6 @@ void _UNREGISTER_SPEECH_CONTEXT_BLOCK(int p0);
  "return_cells": 0,
  "estimate": "AUDIO::_UNREGISTER_SPEECH_CONTEXT_BLOCK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash): 141dd0b70 removes the hash entry from DAT_147efe968 that C76D adds (same hashes 0xB0F514D6, 0xA1D71BAE, unresolved); GTA V UNBLOCK_SPEECH_CONTEXT_GROUP would fit only if UNLOCK_MISSION_NEWS_STORY (4bfa780) is wrong, and the C76D side cannot be BLOCK_ by its bracket; subsystem unproven"
+ "estimate_evidence": "(hash) -> 144bfaec0: unless flag 147eff158 is set, 141dd0b70 finds the hash in list 147efe968 and removes it (also reached by 0xB730's stop path); scripts call it with 0x900DD947/0x3253C2A5 after STOP_ALL_SCRIPTED_CONVERSIONS and CLEAR_DIALOGUE_HISTORY."
 }
 ```

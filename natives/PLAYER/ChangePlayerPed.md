@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xF4F8302A9720DDC6
-void CHANGE_PLAYER_PED(int p0, Entity p1, BOOL p2, BOOL p3);
+void CHANGE_PLAYER_PED(int p0, Ped p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

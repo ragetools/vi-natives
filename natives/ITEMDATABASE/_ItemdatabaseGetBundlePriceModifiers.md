@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3FBA615FA8BDD24A
-BOOL _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS(int p0, Any* p1, int p2);
+BOOL _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS(int p0, Any p1, int p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS(int p0, Any* p1, int p2);
  "return_cells": 1,
  "estimate": "ITEMDATABASE::_ITEMDATABASE_GET_BUNDLE_PRICE_MODIFIERS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key, &array, 0) via 141868ff0 then the array writer 1457cfe00, same shape as 0x5C7B; sorts between _GET_BUNDLE_INFO and _GET_FITS_SLOT_COUNT"
+ "estimate_evidence": "(key, &array, 0): cost DB 14abb9aa8 table +0x90 lookup then the price-modifier array writer (as _GET_ITEM_PRICE_MODIFIERS); script filters the list with 0xD60F. Bundle noun from its place after _GET_BUNDLE_INFO."
 }
 ```

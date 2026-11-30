@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xDCBB31CE88D92416
-void SET_TEAM_CARRIABLE_ENTITY(Entity p0, int p1);
+void SET_TEAM_CARRIABLE_ENTITY(Ped p0, int p1);
 ```
 
 ## Parameters

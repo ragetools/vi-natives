@@ -21,6 +21,6 @@ void _REFRESH_COMMERCE_SETTINGS(BOOL p0);
  "return_cells": 0,
  "estimate": "NETWORK::_REFRESH_COMMERCE_SETTINGS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> true: 1440eb500(DAT_14aad5e08) rebuilds a string into its object (+0x288) when online; false: 1440eb360 with a default; called with a tunable bool next to 0x942DD628601D9452 (estimate DOWNLOAD_COMMERCE_CATALOGUE) and before 0x5B9D (scripthook RELEASE_ALL_COMMERCE_ITEM_IMAGES); subsystem guessed"
+ "estimate_evidence": "On manager DAT_14aad5e08: true rebuilds a string into its object (+0x288) when online; false re-requests after a time difference. Called with a tunable bool after the inbox refresh 0x2C0B for feed 0xF10E895C. Subsystem unclear."
 }
 ```

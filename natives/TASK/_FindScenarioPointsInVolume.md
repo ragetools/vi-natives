@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD0C86B82471DEC2F
-void _FIND_SCENARIO_POINTS_IN_VOLUME(int p0, Any* p1, unsigned int p2, BOOL p3, BOOL p4, BOOL p5, BOOL p6);
+void _FIND_SCENARIO_POINTS_IN_VOLUME(int p0, Any* p1, Hash p2, BOOL p3, BOOL p4, BOOL p5, BOOL p6);
 ```
 
 ## Parameters

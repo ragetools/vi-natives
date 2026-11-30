@@ -22,6 +22,6 @@ void _SET_VEHICLE_SECURITY_AREA(Vector3 p0, int p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_VEHICLE_SECURITY_AREA",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (Vector3, bool) -> FUN_1418b4c30/0x1418b4c50: pushes a 0x7b0-byte record (coord + flag, matrices from FUN_1451d17a0) into the queue at DAT_14ab56f20+0x2ec0 (count DAT_14ab59dd4); scripts pass GET_ENTITY_COORDS of a vehicle; bracket SEARCHLIGHT..SHOOT_AT_TARGET; words guessed"
+ "estimate_evidence": "(Vector3, int) pushes a 0x7b0-byte record (coords, flag, matrices) into a fixed-size global queue; scripts pass a vehicle's or a location's coords with 0/1; purpose unclear"
 }
 ```

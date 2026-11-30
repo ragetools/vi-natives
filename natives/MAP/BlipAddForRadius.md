@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x15C345EFBC2ED6F4
-int BLIP_ADD_FOR_RADIUS(unsigned int p0, Vector3 p1, float p2, BOOL p3);
+Blip BLIP_ADD_FOR_RADIUS(Hash p0, Vector3 p1, float p2, BOOL p3);
 ```
 
 ## Parameters

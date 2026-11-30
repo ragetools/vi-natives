@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x8DEE048BE2B6E330
-float _GET_PED_HEIGHT(Entity p0);
+float _GET_PED_HEIGHT(Ped p0);
 ```
 
 ## Parameters

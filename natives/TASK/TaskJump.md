@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFB1F984EF51BF79E
-void TASK_JUMP(Entity p0, BOOL p1);
+void TASK_JUMP(Ped p0, BOOL p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x79CD772A880E4147
-int GET_SCRIPT_TASK_STATUS(Entity p0, unsigned int p1, BOOL p2);
+int GET_SCRIPT_TASK_STATUS(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

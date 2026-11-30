@@ -24,6 +24,6 @@ void _REQUEST_DYNAMIC_ENTITY_STATE_UPDATE(Entity p0, BOOL p1, BOOL p2, BOOL p3);
  "return_cells": 0,
  "estimate": "ENTITY::_REQUEST_DYNAMIC_ENTITY_STATE_UPDATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (CDynamicEntity, bool, bool, bool): same component as 3C83; 140ac0b10 sets flags 0x20/0x40 of +0x2b8, re-evaluates and activates (bit 2), the third bool applies at once; always (e,0,0,0) after 765B and 3C83; bracket REMOVE_PICKUP..ROTATE_OBJECT fits REQUEST_, noun invented"
+ "estimate_evidence": "On the entity's dynamic component: sets +0x298 bit 3, flags 0x20/0x40 of +0x2b8 from the two bools, re-evaluates and activates (bit 2), the third bool applies at once; always called (e,0,0,0) right after 0x3C83(e, stateHash)."
 }
 ```

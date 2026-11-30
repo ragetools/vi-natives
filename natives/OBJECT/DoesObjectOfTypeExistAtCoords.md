@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0BE8DEC0405B71D0
-BOOL DOES_OBJECT_OF_TYPE_EXIST_AT_COORDS(Vector3 p0, float p1, unsigned int p2, BOOL p3);
+BOOL DOES_OBJECT_OF_TYPE_EXIST_AT_COORDS(Vector3 p0, float p1, Hash p2, BOOL p3);
 ```
 
 ## Parameters

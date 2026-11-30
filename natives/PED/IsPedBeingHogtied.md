@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x72E5B1FD17513080
-int IS_PED_BEING_HOGTIED(Entity p0);
+int IS_PED_BEING_HOGTIED(Ped p0);
 ```
 
 ## Parameters

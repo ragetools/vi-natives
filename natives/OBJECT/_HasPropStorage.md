@@ -23,6 +23,6 @@ BOOL _HAS_PROP_STORAGE(Entity p0);
  "return_cells": 1,
  "estimate": "OBJECT::_HAS_PROP_STORAGE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: entity (FUN_140350170) -> component 140d23460 != 0; gates 0x4CE7 (array of the component's entities) at call sites; must sort between HAS_OBJECT_BEEN_BROKEN and IS_COMMERCE_DATA_FETCH_IN_PROGRESS, so HAS_ or IS_A/IS_B"
+ "estimate_evidence": "Entity -> per-type component lookup (140d23460) != 0; scripts call it on tagged props/vehicles before 0x4CE7 (array of the component's entities) and 0xFEF0 (component occupied)."
 }
 ```

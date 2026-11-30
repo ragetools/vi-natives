@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xAADF1C2C629B28BF
-void STOP_PED_SPEAKING(Entity p0, BOOL p1);
+void STOP_PED_SPEAKING(Ped p0, BOOL p1);
 ```
 
 ## Parameters

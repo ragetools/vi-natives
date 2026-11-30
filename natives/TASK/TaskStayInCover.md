@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xA3AE83F2BD1CAD11
-void TASK_STAY_IN_COVER(Entity p0);
+void TASK_STAY_IN_COVER(Ped p0);
 ```
 
 ## Parameters

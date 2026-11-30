@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xD7732A927457C33B
-void _SET_PED_BRAWLING_STYLE(Entity p0, unsigned int p1);
+void _SET_PED_BRAWLING_STYLE(Ped p0, Hash p1);
 ```
 
 ## Parameters

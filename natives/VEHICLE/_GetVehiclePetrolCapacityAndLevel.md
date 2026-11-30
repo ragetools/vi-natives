@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9D3825FF88C2ACF0
-void _GET_VEHICLE_PETROL_CAPACITY_AND_LEVEL(Entity p0, Any* p1, Any* p2);
+void _GET_VEHICLE_PETROL_CAPACITY_AND_LEVEL(Vehicle p0, Vector3* p1, Vector3* p2);
 ```
 
 ## Parameters

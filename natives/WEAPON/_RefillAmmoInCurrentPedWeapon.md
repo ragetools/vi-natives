@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x543FAA0BF5D54848
-BOOL _REFILL_AMMO_IN_CURRENT_PED_WEAPON(Entity p0);
+BOOL _REFILL_AMMO_IN_CURRENT_PED_WEAPON(Ped p0);
 ```
 
 ## Parameters

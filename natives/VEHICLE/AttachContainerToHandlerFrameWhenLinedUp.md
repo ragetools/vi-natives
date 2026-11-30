@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x3834F382E4AF4596
-void ATTACH_CONTAINER_TO_HANDLER_FRAME_WHEN_LINED_UP(Entity p0, Entity p1);
+void ATTACH_CONTAINER_TO_HANDLER_FRAME_WHEN_LINED_UP(Vehicle p0, Entity p1);
 ```
 
 ## Parameters

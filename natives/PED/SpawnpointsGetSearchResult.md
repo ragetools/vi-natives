@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x380A916FD7F381C5
-void SPAWNPOINTS_GET_SEARCH_RESULT(int p0, Any* p1, Any* p2, Any* p3);
+void SPAWNPOINTS_GET_SEARCH_RESULT(int p0, Vector3* p1, Vector3* p2, Vector3* p3);
 ```
 
 ## Parameters

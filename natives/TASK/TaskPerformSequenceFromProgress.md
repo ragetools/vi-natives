@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8CFDCB0F76DDE4E9
-void TASK_PERFORM_SEQUENCE_FROM_PROGRESS(Entity p0, int p1, int p2, int p3);
+void TASK_PERFORM_SEQUENCE_FROM_PROGRESS(Ped p0, int p1, int p2, int p3);
 ```
 
 ## Parameters

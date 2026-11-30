@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF485D0741C588BD1
-void SHOOT_SINGLE_BULLET_BETWEEN_COORDS_IGNORE_ENTITY(Vector3 p0, Vector3 p1, int p2, BOOL p3, unsigned int p4, Entity p5, BOOL p6, float p7, BOOL p8, Entity p9, Entity p10);
+void SHOOT_SINGLE_BULLET_BETWEEN_COORDS_IGNORE_ENTITY(Vector3 p0, Vector3 p1, int p2, BOOL p3, Hash p4, Ped p5, BOOL p6, float p7, BOOL p8, Entity p9, Entity p10);
 ```
 
 ## Parameters

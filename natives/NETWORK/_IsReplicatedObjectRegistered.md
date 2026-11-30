@@ -23,6 +23,6 @@ int _IS_REPLICATED_OBJECT_REGISTERED(Any p0);
  "return_cells": 1,
  "estimate": "NETWORK::_IS_REPLICATED_OBJECT_REGISTERED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: stub: returns 0, argument unused; when it is non-zero the caller runs 0xE62A (stub) on the same object; between IS_POINT_IN_ANGLED_AREA and NETWORK_ARE_HANDLES_THE_SAME"
+ "estimate_evidence": "Stub: always returns 0, argument unused; when non-zero scripts run 0xE62A (stub) or 0xB844 on the same object."
 }
 ```

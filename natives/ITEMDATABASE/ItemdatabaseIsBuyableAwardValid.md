@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC05BDDEBB318ACDF
-BOOL ITEMDATABASE_IS_BUYABLE_AWARD_VALID(int p0, unsigned int p1);
+BOOL ITEMDATABASE_IS_BUYABLE_AWARD_VALID(int p0, Hash p1);
 ```
 
 ## Parameters

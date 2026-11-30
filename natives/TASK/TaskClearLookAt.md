@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4E646976F07FB0E2
-void TASK_CLEAR_LOOK_AT(Entity p0);
+void TASK_CLEAR_LOOK_AT(Ped p0);
 ```
 
 ## Parameters

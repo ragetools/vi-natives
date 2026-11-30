@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB400FB7162A3A5BE
-void _SET_VEHICLE_CONTROL_INPUT_INT(Entity p0, Any p1, int p2, int p3);
+void _SET_VEHICLE_CONTROL_INPUT_INT(Vehicle p0, Any p1, int p2, int p3);
 ```
 
 ## Parameters

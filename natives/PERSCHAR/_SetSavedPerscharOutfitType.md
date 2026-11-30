@@ -23,6 +23,6 @@ void _SET_SAVED_PERSCHAR_OUTFIT_TYPE(int p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "PERSCHAR::_SET_SAVED_PERSCHAR_OUTFIT_TYPE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (perschar hash, outfit hash, hash) -> void: 1427c4da0 stores the value at +0x8 of the same perschar outfit entry 0x5DEA writes +0xc of; scripts pass 0 after _SET_HANDLE_OF_PERSCHAR_OUTFIT, or 0xCBE62F7C; sorts after 0x5DEA"
+ "estimate_evidence": "Same perschar/outfit lookup as 0x5DEA but writes entry+0x8; scripts reset it to 0 after re-requesting the outfit collection with _SET_HANDLE_OF_PERSCHAR_OUTFIT. Field meaning unknown."
 }
 ```

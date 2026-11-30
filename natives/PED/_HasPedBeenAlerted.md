@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _HAS_PED_BEEN_ALERTED
 
 ```c
 // 0x57EBCFE1329660B8
-BOOL _HAS_PED_BEEN_ALERTED(Entity p0);
+BOOL _HAS_PED_BEEN_ALERTED(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _HAS_PED_BEEN_ALERTED(Entity p0);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_HAS_PED_BEEN_ALERTED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped -> component FUN_144fa1860 byte +0xe4d bit 4; scripts delete the ped when false and unblock its events when true; noun is a guess, sorts before _HAS_PED_BEEN_SHOVED_RECENTLY"
+ "evidence": "ped -> component slot 0x25 (FUN_144fa1860) byte +0xe4d bit 4; scripts delete the ped quietly when false and continue the event when true (atmmugging, backseatholdup); noun guessed | blind second reading: _HAS_PED_BEEN_SEEN"
 }
 ```

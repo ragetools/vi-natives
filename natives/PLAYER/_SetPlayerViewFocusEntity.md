@@ -23,6 +23,6 @@ void _SET_PLAYER_VIEW_FOCUS_ENTITY(int p0, Entity p1, Any* p2);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_VIEW_FOCUS_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player, entity CEntity, struct* params) -> FUN_14450ffd0: player-info component +0x10c0 object; when the entity differs from +0x708 calls FUN_1440f8090(obj, entity, -1.0); copies a 0x28-byte parameter struct (FUN_142837580), +0x6b9 = struct byte +0x22, +0x6b8 = struct byte +0x20, then FUN_142837b90(obj+0x20,...); no decompiled call site; word from the model estimate; sorts after S"
+ "estimate_evidence": "player-info +0x10c0 subobject (as 0xAC416AA3): when entity differs from +0x708 retargets it, copies a 0x28-byte params struct, bytes to +0x6b9/+0x6b8; scripts clear it with a null entity for a player"
 }
 ```

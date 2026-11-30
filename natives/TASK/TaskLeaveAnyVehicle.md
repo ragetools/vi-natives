@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC090DDB8AFB2AB20
-void TASK_LEAVE_ANY_VEHICLE(Entity p0, int p1, int p2);
+void TASK_LEAVE_ANY_VEHICLE(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

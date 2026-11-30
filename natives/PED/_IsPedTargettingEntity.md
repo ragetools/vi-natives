@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x85BB783A449A3082
-BOOL _IS_PED_TARGETTING_ENTITY(Entity p0, Entity p1, BOOL p2);
+BOOL _IS_PED_TARGETTING_ENTITY(Ped p0, Entity p1, BOOL p2);
 ```
 
 ## Parameters

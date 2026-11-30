@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xCA87839BF9056B37
-BOOL _PED_WAS_KILLED_BY_HEADSHOT(Entity p0);
+BOOL _PED_WAS_KILLED_BY_HEADSHOT(Ped p0);
 ```
 
 ## Parameters

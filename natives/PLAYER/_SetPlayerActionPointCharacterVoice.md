@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_POINT_CHARACTER_VOICE(int p0, int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_POINT_CHARACTER_VOICE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction group, hash): command vtable 0x146625C90 writes group +0xC0; hashes built from character names (san4san); unsettled"
+ "estimate_evidence": "FUN_1445117b0: on the interaction group a nonzero hash queues command 0x146625c90; scripts pass the same per-character hash they give 0x095E71ED26659C90 right after group registration"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x6D678B0C53CF4581
-void SET_PED_PATH_CLIMB_COST_MODIFIER(Entity p0, float p1);
+void SET_PED_PATH_CLIMB_COST_MODIFIER(Ped p0, float p1);
 ```
 
 ## Parameters

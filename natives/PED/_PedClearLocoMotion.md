@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xD45080B26CA3091B
-void _PED_CLEAR_LOCO_MOTION(Entity p0);
+void _PED_CLEAR_LOCO_MOTION(Ped p0);
 ```
 
 ## Parameters

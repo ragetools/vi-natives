@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBF48C5826C1F247B
-BOOL GET_RANDOM_VEHICLE_NODE(Vector3 p0, float p1, BOOL p2, BOOL p3, BOOL p4, Any* p5, Any* p6);
+BOOL GET_RANDOM_VEHICLE_NODE(Vector3 p0, float p1, BOOL p2, BOOL p3, BOOL p4, Vector3* p5, int* p6);
 ```
 
 ## Parameters

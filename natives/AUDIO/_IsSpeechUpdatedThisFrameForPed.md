@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA4426235FB123C00
-BOOL _IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED(Entity p0);
+BOOL _IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED(Ped p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED(Entity p0);
  "return_cells": 1,
  "estimate": "AUDIO::_IS_SPEECH_UPDATED_THIS_FRAME_FOR_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> 144c062e0: true when no ped or no component, else (frame DAT_14abbef44 - component(145009180 on +0x9c)+0x90) < 2; called near _PLAY_SOUND_FROM_SCRIPTED_PED_AMBIENT_SPEECH; component identity not proven; sorts IS_SCRIPTED_SPEECH_PLAYING < x < _IS_TRANSPORT_EMPTY"
+ "estimate_evidence": "144c062e0: true when no ped/no speech component, else frame counter 14abbef44 - component +0x90 < 2; called after _GET_STATUS_OF_SCRIPTED_PED_AMBIENT_SPEECH == 3"
 }
 ```

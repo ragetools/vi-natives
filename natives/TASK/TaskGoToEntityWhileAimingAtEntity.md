@@ -6,7 +6,7 @@ confidence: rage.tools model-listed
 
 ```c
 // 0x2CADEF1668B9A779
-void TASK_GO_TO_ENTITY_WHILE_AIMING_AT_ENTITY(Entity p0, Entity p1, Entity p2, float p3, float p4, int p5, int p6, unsigned int p7);
+void TASK_GO_TO_ENTITY_WHILE_AIMING_AT_ENTITY(Entity p0, Entity p1, Entity p2, float p3, float p4, int p5, int p6, Hash p7);
 ```
 
 ## Parameters

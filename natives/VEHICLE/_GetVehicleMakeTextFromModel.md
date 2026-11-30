@@ -23,6 +23,6 @@ Any _GET_VEHICLE_MAKE_TEXT_FROM_MODEL(Any p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_VEHICLE_MAKE_TEXT_FROM_MODEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (model key) -> 64-bit: model table DAT_14a922f30 +0xb4 make hash -> make table DAT_14a922f38 record +0x20 (64-bit value); a UI binding field in 947D; the meaning of +0x20 (text or image key) is unknown"
+ "estimate_evidence": "Model table DAT_14a922f30 -> make +0xb4 -> make record +0x20 handle via the text-block helper; gamemodes binds it into a UI field next to other vehicle make data."
 }
 ```

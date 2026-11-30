@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC3101D11E6A5114E
-void TASK_VEHICLE_GOTO_NAVMESH(Entity p0, Entity p1, Vector3 p2, float p3, unsigned int p4, float p5);
+void TASK_VEHICLE_GOTO_NAVMESH(Ped p0, Vehicle p1, Vector3 p2, float p3, Hash p4, float p5);
 ```
 
 ## Parameters

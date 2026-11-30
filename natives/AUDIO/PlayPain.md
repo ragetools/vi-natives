@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xFC75A31343651E99
-void PLAY_PAIN(Entity p0, int p1, float p2, BOOL p3, BOOL p4);
+void PLAY_PAIN(Ped p0, int p1, float p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

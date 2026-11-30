@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5ACCC56D14E3983C
-unsigned int START_NEW_SCRIPT_WITH_NAME_HASH(unsigned int p0, Any* p1, int p2, Any p3);
+Hash START_NEW_SCRIPT_WITH_NAME_HASH(Hash p0, Any* p1, int p2, Any p3);
 ```
 
 ## Parameters

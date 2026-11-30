@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x8AC5E6383DD0BCAC
-void _REMOVE_PED_BLACKBOARD_TIMER(Entity p0, int p1);
+void _REMOVE_PED_BLACKBOARD_TIMER(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x220A0FCDC8825C4C
-BOOL _EVENT_HAS_PED_TRACKED_EVENT_WITHIN_TIME(Entity p0, int p1, float p2, int p3);
+BOOL _EVENT_HAS_PED_TRACKED_EVENT_WITHIN_TIME(Ped p0, int p1, float p2, int p3);
 ```
 
 ## Parameters

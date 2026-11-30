@@ -18,6 +18,6 @@ void _AUDIO_ABORT_ALL_SCRIPT_SOUNDS();
  "return_cells": 0,
  "estimate": "AUDIO::_AUDIO_ABORT_ALL_SCRIPT_SOUNDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): thunk FUN_14243cf70: FUN_14243cfa0 (stops every slot of the DAT_14ab44500 array in state 4), FUN_142437860(1,1,250), FUN_142ab15a0(DAT_14ab7eca0); 0x783F, 0xE7DB and 0x5DCA run the identical body (release-stripped aliases?); bracket 0xFCBF < x < 0x4FFB < _AUDIO_ASSET_CREATE"
+ "estimate_evidence": "FUN_144c0fec0: stops every scripted speech slot in state 4 (FUN_145857fa0, shared with _STOP_SCRIPTED_PED_AMBIENT_SPEECH), FUN_142437860(1,1,250) and sets a flag +0x9e0; body folded with 0x783F/0xE7DB/0x5DCA, which scripts call in sibling switch cases; name is a guess"
 }
 ```

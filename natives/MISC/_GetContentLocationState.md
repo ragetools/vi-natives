@@ -1,16 +1,16 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_CONTENT_LOCATION_STATE
 
 ```c
 // 0xAD99F2BEBF0B1BA8
-BOOL _GET_CONTENT_LOCATION_STATE(int p0);
+int _GET_CONTENT_LOCATION_STATE(int location);
 ```
 
 ## Parameters
-* **p0**:
+* **location**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ BOOL _GET_CONTENT_LOCATION_STATE(int p0);
  "calls": 13,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "MISC::_GET_CONTENT_LOCATION_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location hash) -> state: thunk_FUN_142f6d2d0 looks up DAT_149e25070 and returns byte +0x14 if set, else 1 or 5 from child +0x34 and flag bits 10/7 of +0x10; scripts compare with 1 and feed it with the same location to 0x6C86541175C8A400/0xBA435D08165B8026; CONTENT_LOCATION follows the earlier waves' low vocabulary, prefix GET_C"
+ "evidence": "143ce3020 looks the location hash up in table 0x149e25070/78 (content locations) and returns byte +0x14, else 1 or 5 from child +0x34 and flag bits 10/7 of +0x10, else 0; gamemodes compares the result with 1 and passes it to a setter. | third blind reading agrees: _GET_CONTENT_LOCATION_STATE"
 }
 ```

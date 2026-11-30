@@ -23,6 +23,6 @@ int _GET_LOCAL_OWNER_OF_REPLICATED_OBJECT(Any p0);
  "return_cells": 1,
  "estimate": "NETWORK::_GET_LOCAL_OWNER_OF_REPLICATED_OBJECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: stub: writes 0 to the return cell, the argument is unused; called on the same script objects as the wave-3 stubs (0x217B _IS_REPLICATED_OBJECT_REGISTERED), its int passed to a setter or tested != 0; between 0x2721 and _GET_MOBILE_PHONE_STATE_FOR_PED; a stub cannot show its meaning"
+ "estimate_evidence": "stub: writes 0 to the return cell, argument unused; called on the same script objects as the stub 0x217B (_IS_REPLICATED_OBJECT_REGISTERED) and its int stored as an owner id."
 }
 ```

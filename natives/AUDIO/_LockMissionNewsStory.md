@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xB678156C2721AF31
-void _LOCK_MISSION_NEWS_STORY(unsigned int p0);
+void _LOCK_MISSION_NEWS_STORY(Hash p0);
 ```
 
 ## Parameters

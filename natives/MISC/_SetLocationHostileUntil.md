@@ -23,6 +23,6 @@ void _SET_LOCATION_HOSTILE_UNTIL(int p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "MISC::_SET_LOCATION_HOSTILE_UNTIL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id, bool, time) -> 141224220(id, 2, bool, time, 1, 1) under lock 147bd6148; story scripts pass the record int and flag +0x69 from _TRY_GET_GUID_RECORD_DATA with GET_GAME_TIMER()+delay, then 0x664F with flag +0x68; the id is the record's compound (+0x64) per _IS_ENTITY_ALLOWED_BY_GUID; words guessed"
+ "estimate_evidence": "(id, bool, time) -> 141224220(id, kind 2, bool, time, 1, 1) under lock 147bd6148, a hashed (id,kind,flag) timer map; story scripts pass a record id and flag with GET_GAME_TIMER()+20000; words guessed"
 }
 ```

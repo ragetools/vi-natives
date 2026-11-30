@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFF376882F3C34D19
-BOOL IS_PED_EXITING_SCENARIO(Entity p0, BOOL p1);
+BOOL IS_PED_EXITING_SCENARIO(Ped p0, BOOL p1);
 ```
 
 ## Parameters

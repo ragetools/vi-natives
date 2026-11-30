@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF7A6B2F189297C3E
-void SET_HORN_ENABLED(Entity p0, BOOL p1);
+void SET_HORN_ENABLED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
