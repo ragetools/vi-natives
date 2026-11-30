@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: TASK
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _IS_SCENARIO_INFO_FLAG_SET

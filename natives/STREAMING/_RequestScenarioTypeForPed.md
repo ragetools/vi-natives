@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: STREAMING
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _REQUEST_SCENARIO_TYPE_FOR_PED

@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: TASK
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _CREATE_SCENARIO_POINT_ATTACHED_TO_ENTITY

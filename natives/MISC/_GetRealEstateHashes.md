@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: MISC
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _GET_REAL_ESTATE_HASHES

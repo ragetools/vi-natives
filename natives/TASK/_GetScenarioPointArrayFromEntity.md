@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: TASK
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _GET_SCENARIO_POINT_ARRAY_FROM_ENTITY

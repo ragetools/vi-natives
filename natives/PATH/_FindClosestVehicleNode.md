@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: PATH
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _FIND_CLOSEST_VEHICLE_NODE

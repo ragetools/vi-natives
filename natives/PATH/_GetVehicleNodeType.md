@@ -1,5 +1,5 @@
 ---
-ns: UNKNOWN
+ns: PATH
 confidence: rage.tools exe-behaviour-medium
 ---
 ## _GET_VEHICLE_NODE_TYPE
