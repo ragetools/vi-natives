@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x22F74E670A7452D6
-unsigned int _STORE_VEHICLE_STATE(Entity p0);
+Hash _STORE_VEHICLE_STATE(Vehicle p0);
 ```
 
 ## Parameters

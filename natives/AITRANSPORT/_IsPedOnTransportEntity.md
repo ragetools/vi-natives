@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x1231FF17EA610A49
-BOOL _IS_PED_ON_TRANSPORT_ENTITY(Entity p0, Entity p1);
+BOOL _IS_PED_ON_TRANSPORT_ENTITY(Ped p0, Entity p1);
 ```
 
 ## Parameters

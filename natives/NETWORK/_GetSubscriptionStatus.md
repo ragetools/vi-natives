@@ -20,6 +20,6 @@ BOOL _GET_SUBSCRIPTION_STATUS();
  "return_cells": 1,
  "estimate": "NETWORK::_GET_SUBSCRIPTION_STATUS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: no args -> 1, 2 or 3: 141a04b10(&DAT_14aad5e08) -> 1, else 1420aed50 -> 2, else 1440ec070 -> 3 (0 none); gamemodes polls it with 0x2721 (both != 1); between wave-3 0x4CE7 and GET_TIME_DIFFERENCE; noun a guess"
+ "estimate_evidence": "No args -> 1, 2 or 3 (0 none) from three online-manager DAT_14aad5e08 entitlement checks in order; gamemodes combines ==1 with IS_COMMERCE_DATA_VALID and polls it beside 0x2721."
 }
 ```

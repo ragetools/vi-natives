@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5C5F0CEA1FABCB93
-void TASK_WANDER_IN_AREA(Entity p0, Vector3 p1, float p2, float p3, float p4, BOOL p5);
+void TASK_WANDER_IN_AREA(Ped p0, Vector3 p1, float p2, float p3, float p4, BOOL p5);
 ```
 
 ## Parameters

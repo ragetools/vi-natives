@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1F7F88DEDC5C5479
-void SET_VEHICLE_STAYS_FROZEN_WHEN_CLEANED_UP(Entity p0, BOOL p1);
+void SET_VEHICLE_STAYS_FROZEN_WHEN_CLEANED_UP(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

@@ -24,6 +24,6 @@ Any _GET_EXPANDED_KIT_HASHES(int p0, int p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_EXPANDED_KIT_HASHES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (byte db, kitHash) -> HashString[] (class 0xFB9ED3D410EDB0D9): kit lookup 140065fb0, 143e46030 gathers up to 0x28 hashes (attribute 0x1C65C1AA, then 143e46320/143e46410 expansion); called (0, hash) next to ITEMDATABASE checks"
+ "estimate_evidence": "(db, kit hash) -> HashString[] (class 0xFB9ED3D410EDB0D9): kit lookup 140065fb0, gathers up to 0x28 hashes with attribute expansion; scripts call with (0, kit) and loop the array."
 }
 ```

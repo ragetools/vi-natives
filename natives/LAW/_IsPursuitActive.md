@@ -20,6 +20,6 @@ BOOL _IS_PURSUIT_ACTIVE();
  "return_cells": 1,
  "estimate": "LAW::_IS_PURSUIT_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> manager DAT_1498f84c0 exists and (+0x764 > 1 or 140bee520 over its list +0xf44/+0xf48); word from the model estimate; sorts after IS_PROSPERO_VERSION"
+ "estimate_evidence": "() -> manager 0x1498f84c0 exists and (+0x764 > 1 or 140bee520 finds a live entry in its 400-byte list +0xf44/+0xf48); getaway-driver and story scripts toggle chase state on it; noun is a guess"
 }
 ```

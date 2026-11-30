@@ -23,6 +23,6 @@ BOOL _SUBMIT_LOCATION_REQUEST(int p0);
  "return_cells": 1,
  "estimate": "MISC::_SUBMIT_LOCATION_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> bool: 0x143cdbdf0 records (current thread +0x348, hash) in list 0x1492dfb20 (0x143cdbe70) and on success 0x142f6d410 inserts the hash into set 0x149e25470 of the location module and refreshes (0x142f6d0a0); 8EB3 is the inverse; scripts pair them on 0x04229453; SUBMIT keeps it between STOP_SCRIPT_GLOBAL_SHAKING and SUBTRACT_"
+ "estimate_evidence": "(hash) -> bool: 0x143cdbe70 records (calling thread +0x348, hash) in list 0x1492dfb20 unless already present, then inserts the hash into set 0x149e25470 of the location module; shared.cs calls it once with 0x04229453."
 }
 ```

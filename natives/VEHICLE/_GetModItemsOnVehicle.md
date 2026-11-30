@@ -1,17 +1,17 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _GET_MOD_ITEMS_ON_VEHICLE
 
 ```c
 // 0xA94B764BC661FD57
-void _GET_MOD_ITEMS_ON_VEHICLE(Entity p0, Any* p1);
+void _GET_MOD_ITEMS_ON_VEHICLE(Vehicle p0, Any* outItems);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **outItems**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _GET_MOD_ITEMS_ON_VEHICLE(Entity p0, Any* p1);
  "calls": 16,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "VEHICLE::_GET_MOD_ITEMS_ON_VEHICLE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: CVehicle, component 0x1E (144e68150) + 145301d10, fills a script array of every item; slot-less sibling of 0xE51D (IN_SLOT < ON keeps handler order); showroom/mechanic callers"
+ "evidence": "Vehicle component 0x1E (the fitted-item list _GET_MOD_ITEMS_IN_SLOT_ON_VEHICLE filters): pushes each entry's +0x20 item key into a script array; mechanic and showroom scripts iterate it. Slot-less sibling of 0xE51D7285. | adjudicated (A)"
 }
 ```

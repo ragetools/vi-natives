@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xADC7CC1D3363BC6C
-void _SET_AMMO_TYPE_FOR_PED_WEAPON(Entity p0, unsigned int p1, unsigned int p2);
+void _SET_AMMO_TYPE_FOR_PED_WEAPON(Ped p0, Hash p1, Hash p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC18C8131B14C7EA1
-void _TAG_RELEASE_GROUP(unsigned int p0, int p1);
+void _TAG_RELEASE_GROUP(Hash p0, int p1);
 ```
 
 ## Parameters

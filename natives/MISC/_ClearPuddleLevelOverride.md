@@ -1,6 +1,6 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CLEAR_PUDDLE_LEVEL_OVERRIDE
 
@@ -16,8 +16,6 @@ void _CLEAR_PUDDLE_LEVEL_OVERRIDE();
  "calls": 5,
  "arg_cells": 0,
  "return_cells": 0,
- "estimate": "MISC::_CLEAR_PUDDLE_LEVEL_OVERRIDE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): 0x143eb8720 writes -0.01 (unset) to 0x14ab46414, the value 0x6A9F030D8D984D25 (estimate SET_PUDDLE_LEVEL) sets right after SET_RAIN(0.6/1.0); weather reader 0x140d74d60 uses it only when >= 0; puddle is the estimate's word"
+ "evidence": "() writes -0.01 (unset sentinel) to weather float 0x14ab46414; scripts call it in weather resets between _SET_WEATHER_SEASON_DAY and _CLEAR_WIND_DIRECTION | blind second reading: _CLEAR_RAIN_LEVEL_OVERRIDE"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x38CE207FD2689242
-void _CLEAR_IDLE_DECISION_OVERRIDE(Entity p0);
+void _CLEAR_IDLE_DECISION_OVERRIDE(Ped p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _CLEAR_IDLE_DECISION_OVERRIDE(Entity p0);
  "return_cells": 0,
  "estimate": "PED::_CLEAR_IDLE_DECISION_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> 144bee870: decision maker component 144fdf400 int +0xd98 = 0; called beside SET_PED_KEEP_TASK and TASK_USE_SCENARIO_POINT; field unread; must sort in CLEAR_HAND_..CLEAR_INPUT"
+ "estimate_evidence": "(ped): decision/event component (ECS slot 0x1A) int +0xD98 = 0; called after SET_BLOCKING_OF_NON_TEMPORARY_EVENTS resets and collision restores at scene ends"
 }
 ```

@@ -21,6 +21,6 @@ void _SET_AWAITING_DEEPLINK(BOOL p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_AWAITING_DEEPLINK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> void: writes byte DAT_147bb4f18 +0x10, the flag 0x3D57 reads; scripts only call it with 0; sorts before SET_CAM_ACTIVE_WITH_INTERP"
+ "estimate_evidence": "Writes byte +0x10 of the singleton 0x147bb4f18 that 0x98CB releases and 0x3D57 reads; scripts only call it with 0 when 0x3D5707022479A126 is true."
 }
 ```

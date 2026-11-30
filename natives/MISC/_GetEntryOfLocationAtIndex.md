@@ -1,17 +1,17 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_ENTRY_OF_LOCATION_AT_INDEX
 
 ```c
 // 0xFA14CE15C4BEBA70
-int _GET_ENTRY_OF_LOCATION_AT_INDEX(int p0, int p1);
+Hash _GET_ENTRY_OF_LOCATION_AT_INDEX(int location, int index);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **location**:
+* **index**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ int _GET_ENTRY_OF_LOCATION_AT_INDEX(int p0, int p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_ENTRY_OF_LOCATION_AT_INDEX",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location, index) -> int: FUN_142f696c0 returns location +0x30[index] when index < +0x2c; activityhub loops the index over a count and compares with a hash; bracket after 0xE903/0xAB05 and before GET_GAMEPLAY_CAM_COORD"
+ "evidence": "142f696c0 returns location +0x30[index] when index < +0x2c, else 0; activityhub loops the index up to MISC._GET_NUM_CONTENT_LOCATION_TAGS and compares with a hash, so it is the tag at an index. | blind second reading: _GET_ENTRY_LOCATION_TAG_AT_INDEX"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF5F81D30CBD8EC18
-float _GET_DAMAGE_MODIFIER_FOR_DAMAGE_TYPE(Entity p0, int p1);
+float _GET_DAMAGE_MODIFIER_FOR_DAMAGE_TYPE(Ped p0, int p1);
 ```
 
 ## Parameters

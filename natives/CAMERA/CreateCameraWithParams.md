@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD81D29F467466460
-int CREATE_CAMERA_WITH_PARAMS(unsigned int p0, Vector3 p1, Vector3 p2, float p3, BOOL p4, int p5);
+Cam CREATE_CAMERA_WITH_PARAMS(Hash p0, Vector3 p1, Vector3 p2, float p3, BOOL p4, int p5);
 ```
 
 ## Parameters

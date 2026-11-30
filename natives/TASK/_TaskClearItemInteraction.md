@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x32E3EBB80583BA39
-Entity _TASK_CLEAR_ITEM_INTERACTION(Entity p0, BOOL p1, BOOL p2, BOOL p3);
+Entity _TASK_CLEAR_ITEM_INTERACTION(Ped p0, BOOL p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

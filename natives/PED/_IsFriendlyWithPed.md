@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x3FC6097E26843D85
-BOOL _IS_FRIENDLY_WITH_PED(Entity p0, Entity p1, BOOL p2, BOOL p3);
+BOOL _IS_FRIENDLY_WITH_PED(Ped p0, Ped p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

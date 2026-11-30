@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x01E1CACCFF56FEF3
-int GET_SEQUENCE_PROGRESS(Entity p0);
+int GET_SEQUENCE_PROGRESS(Ped p0);
 ```
 
 ## Parameters

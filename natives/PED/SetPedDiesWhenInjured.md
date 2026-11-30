@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x3AF3ADE13DC2D490
-void SET_PED_DIES_WHEN_INJURED(Entity p0, BOOL p1);
+void SET_PED_DIES_WHEN_INJURED(Ped p0, BOOL p1);
 ```
 
 ## Parameters

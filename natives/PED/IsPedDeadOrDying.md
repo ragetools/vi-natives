@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7736AFC7CCE82124
-BOOL IS_PED_DEAD_OR_DYING(Entity p0, BOOL p1);
+BOOL IS_PED_DEAD_OR_DYING(Ped p0, BOOL p1);
 ```
 
 ## Parameters

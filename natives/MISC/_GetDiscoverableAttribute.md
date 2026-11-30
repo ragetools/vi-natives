@@ -1,17 +1,17 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_DISCOVERABLE_ATTRIBUTE
 
 ```c
 // 0x52A875784069DC29
-int _GET_DISCOVERABLE_ATTRIBUTE(int p0, int p1);
+Hash _GET_DISCOVERABLE_ATTRIBUTE(int location, Hash key);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **location**:
+* **key**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ int _GET_DISCOVERABLE_ATTRIBUTE(int p0, int p1);
  "calls": 17,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "MISC::_GET_DISCOVERABLE_ATTRIBUTE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location hash, key hash) -> hash: FUN_143ce2b70 finds the record in location table DAT_149e25078 (SwissTable groups, FUN_142f6a010) and probes its +0x20 (key, value) table; keys 0xE6E17F14 \"name\", 0xF9BFC9A0, 0x538B0350; the bracket GET_DIFFERENCE..GET_DOOR forces a D[I-O] noun, DISCOVERABLE rests only on the \"Discovered\" key of 0x583F"
+ "evidence": "143ce2b70 finds the location record in table 0x149e25078 (142f6a010) and probes its +0x20 key/value table; gamemodes reads keys \"statId\" and \"challenge\" and feeds the result to STAT_ID_GET_INT. | blind second reading: _GET_DISCOVERABLE_ATTRIBUTE_HASH"
 }
 ```

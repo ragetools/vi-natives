@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x74C5D2DAF356C98E
-void _SET_PLAYER_SPECIAL_ABILITY_METER(Entity p0, int p1, float p2);
+void _SET_PLAYER_SPECIAL_ABILITY_METER(Ped p0, int p1, float p2);
 ```
 
 ## Parameters

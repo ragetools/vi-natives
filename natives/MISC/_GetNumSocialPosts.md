@@ -20,6 +20,6 @@ int _GET_NUM_SOCIAL_POSTS();
  "return_cells": 1,
  "estimate": "MISC::_GET_NUM_SOCIAL_POSTS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> int: DAT_1492dfb90 +0x24, the element count of its record SwissTable (+0x20 capacity, +0x28 slots, looked up by 0x9407); sizes the per-record script array rebuilt when 0xC632 changes"
+ "estimate_evidence": "Returns DAT_1492dfb90+0x24, the element count of the record SwissTable that 0x9407 probes; shared.cs sizes its per-record array with it and rebuilds it when 0xC632 (data version) changes."
 }
 ```

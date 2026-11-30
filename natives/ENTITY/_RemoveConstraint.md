@@ -21,6 +21,6 @@ void _REMOVE_CONSTRAINT(int p0);
  "return_cells": 0,
  "estimate": "ENTITY::_REMOVE_CONSTRAINT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id) -> 144fe1540(DAT_14a95dee0 + 0x20ba0, id): handle >= 0x10000 with generation check, deletes the record; ids come from 0xFE05D47DDFE3E5D4(entity, struct{entity, two Vector3 offsets, -1, -1, floats}) at 3c06880 (before CREATE_MARKER); scripts remove it on cleanup next to CLEAR_PED_TASKS_IMMEDIATELY; noun guessed"
+ "estimate_evidence": "(id >= 0x10000, generation in high 16 bits) looks up a record in pool 0x14a95dee0+0x20ba0 under lock and deletes it; ids come from 0xFE05D47D (entity, entity, two offsets); scripts call it when releasing a held boat/heli/vehicle."
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC094893CA71D1F0D
-void TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP(Entity p0, Vector3 p1, float p2, int p3, BOOL p4, BOOL p5, BOOL p6, BOOL p7);
+void TASK_USE_NEAREST_SCENARIO_TO_COORD_WARP(Ped p0, Vector3 p1, float p2, int p3, BOOL p4, BOOL p5, BOOL p6, BOOL p7);
 ```
 
 ## Parameters

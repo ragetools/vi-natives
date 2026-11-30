@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x9189233313C710AC
-BOOL IS_BOAT_ANCHORED(Entity p0);
+BOOL IS_BOAT_ANCHORED(Vehicle p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x97EFAD2028C369F5
-BOOL GET_COORDS_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Entity p0, unsigned int p1, float p2, Any* p3, BOOL p4, BOOL p5);
+BOOL GET_COORDS_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Ped p0, Hash p1, float p2, Vector3* p3, BOOL p4, BOOL p5);
 ```
 
 ## Parameters

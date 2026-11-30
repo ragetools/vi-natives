@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9959D871B7A60E03
-BOOL IS_PED_IN_COMBAT(Entity p0, Entity p1);
+BOOL IS_PED_IN_COMBAT(Ped p0, Ped p1);
 ```
 
 ## Parameters

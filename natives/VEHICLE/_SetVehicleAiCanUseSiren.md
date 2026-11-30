@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x313396396BBC68B5
-void _SET_VEHICLE_AI_CAN_USE_SIREN(Entity p0, BOOL p1);
+void _SET_VEHICLE_AI_CAN_USE_SIREN(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -23,7 +23,7 @@ void _SET_VEHICLE_AI_CAN_USE_SIREN(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_VEHICLE_AI_CAN_USE_SIREN",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> vehicle flag component 0x30011 +0x10 bit0, notify index 0 (142e52170); set 1 with a waypoint task, 0 after _CLEAR_VEHICLE_TASKS, near SET_SIREN_WITH_NO_DRIVER; inside (SET_VEHICLE_AI_CAN_USE_EXCLUSIVE_SEATS..SET_VEHICLE_ALARM); flag meaning guessed",
+ "estimate_evidence": "(vehicle, bool): vehicle flags component 0x30011 +0x10 bit0, notify 0, then posts an on/off event (1402e5b80); set 1 on armoured/police vehicles with engine on and SET_VEHICLE_INFLUENCES_WANTED_LEVEL; modpapi ACT_AS_IF_HAS_SIREN_ON sorts outside window",
  "scripthook_vi_guess": "SET_VEHICLE_ACT_AS_IF_HAS_SIREN_ON",
  "scripthook_vi_confidence": "inferred-medium"
 }

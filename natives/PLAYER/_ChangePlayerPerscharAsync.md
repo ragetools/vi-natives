@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xA0A1CFBB9A79C349
-Any _CHANGE_PLAYER_PERSCHAR_ASYNC(unsigned int p0, BOOL p1, BOOL p2, BOOL p3, Any p4, int p5);
+Any _CHANGE_PLAYER_PERSCHAR_ASYNC(Hash p0, BOOL p1, BOOL p2, BOOL p3, Any p4, int p5);
 ```
 
 ## Parameters

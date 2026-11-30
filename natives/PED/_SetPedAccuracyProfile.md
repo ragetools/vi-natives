@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x9B68CBAF97FBC591
-void _SET_PED_ACCURACY_PROFILE(Entity p0, unsigned int p1);
+void _SET_PED_ACCURACY_PROFILE(Ped p0, Hash p1);
 ```
 
 ## Parameters

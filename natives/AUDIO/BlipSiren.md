@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x73BC36E97F8814A2
-void BLIP_SIREN(Entity p0);
+void BLIP_SIREN(Vehicle p0);
 ```
 
 ## Parameters

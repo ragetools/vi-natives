@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xA2198AE3A7ABEE4B
-BOOL _STAT_ID_GET_UINT64(Any* p0, Any* p1);
+BOOL _STAT_ID_GET_UINT64(Any p0, Any* p1);
 ```
 
 ## Parameters

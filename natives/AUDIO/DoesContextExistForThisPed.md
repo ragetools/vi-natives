@@ -6,7 +6,7 @@ confidence: rage.tools layout+scripthook-vi
 
 ```c
 // 0x686575CC36EAAA0C
-BOOL DOES_CONTEXT_EXIST_FOR_THIS_PED(Entity p0, unsigned int p1, BOOL p2);
+BOOL DOES_CONTEXT_EXIST_FOR_THIS_PED(Ped p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xEE484EF528851B79
-void SET_PED_TO_PLAYER_WEAPON_DAMAGE_MODIFIER(Entity p0, float p1);
+void SET_PED_TO_PLAYER_WEAPON_DAMAGE_MODIFIER(Ped p0, float p1);
 ```
 
 ## Parameters

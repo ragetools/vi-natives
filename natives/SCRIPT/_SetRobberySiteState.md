@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4BE4B4294A8DD724
-void _SET_ROBBERY_SITE_STATE(unsigned int p0, int p1);
+void _SET_ROBBERY_SITE_STATE(Hash p0, int p1);
 ```
 
 ## Parameters

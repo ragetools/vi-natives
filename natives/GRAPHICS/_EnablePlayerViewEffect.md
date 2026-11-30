@@ -22,7 +22,7 @@ void _ENABLE_PLAYER_VIEW_EFFECT(BOOL p0);
  "return_cells": 0,
  "estimate": "GRAPHICS::_ENABLE_PLAYER_VIEW_EFFECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (BOOL) -> 143c34540 stores the byte DAT_14ab43358, read by 14073cd40/1425f6a50/1425f6b60 (not decompiled); scripts turn it off when IS_FIRST_PERSON_CAMERA_ACTIVE and on in cleanup; the global sits in the 14ab42e..14ab43 block of the bink/script-texture code; placeholder that sorts before ENABLE_PROCOBJ_CREATION",
+ "estimate_evidence": "stores the bool in global byte DAT_14ab43358 (read by render code); scripts turn it off when IS_FIRST_PERSON_CAMERA_ACTIVE and on again in cleanup; modpapi's ENABLE_MOVIE_SUBTITLES does not fit the use",
  "scripthook_vi_guess": "ENABLE_MOVIE_SUBTITLES",
  "scripthook_vi_confidence": "inferred-medium"
 }

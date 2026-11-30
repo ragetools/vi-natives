@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x0522993D57192214
-BOOL IS_VEHICLE_TYRE_BURST(Entity p0, int p1, BOOL p2);
+BOOL IS_VEHICLE_TYRE_BURST(Vehicle p0, int p1, BOOL p2);
 ```
 
 ## Parameters

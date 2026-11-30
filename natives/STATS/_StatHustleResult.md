@@ -23,6 +23,6 @@ void _STAT_HUSTLE_RESULT(int p0, int p1, Any p2);
  "return_cells": 0,
  "estimate": "STATS::_STAT_HUSTLE_RESULT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int, int, int64) -> 143334f00 posts message 0xdf (ctor 14332c050); one caller gamemodes.story000 passes (p1->f_80, p1->f_50, 0); noun a guess"
+ "estimate_evidence": "Posts stats event via 143334f00 (ctor 14332c050) with two ints and an int64; one caller gamemodes.story000 passes (p1.f_80, p1.f_50, 0). Noun a guess."
 }
 ```

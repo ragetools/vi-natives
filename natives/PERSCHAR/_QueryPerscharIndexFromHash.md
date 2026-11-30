@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCFF4391AEED220A9
-Entity _QUERY_PERSCHAR_INDEX_FROM_HASH(unsigned int p0);
+Entity _QUERY_PERSCHAR_INDEX_FROM_HASH(Hash p0);
 ```
 
 ## Parameters

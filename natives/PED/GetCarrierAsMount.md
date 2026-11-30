@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x697685707DB9A009
-Entity GET_CARRIER_AS_MOUNT(Entity p0);
+Entity GET_CARRIER_AS_MOUNT(Ped p0);
 ```
 
 ## Parameters

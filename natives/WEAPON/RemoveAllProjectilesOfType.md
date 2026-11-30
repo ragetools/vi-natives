@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x2E5EA8FE0EB8929E
-void REMOVE_ALL_PROJECTILES_OF_TYPE(unsigned int p0, BOOL p1);
+void REMOVE_ALL_PROJECTILES_OF_TYPE(Hash p0, BOOL p1);
 ```
 
 ## Parameters

@@ -1,17 +1,17 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_AMMO_TYPES_FOR_WEAPON_TYPE
 
 ```c
 // 0x0333B71EC5ECD7C7
-BOOL _GET_AMMO_TYPES_FOR_WEAPON_TYPE(int p0, Any* p1);
+BOOL _GET_AMMO_TYPES_FOR_WEAPON_TYPE(Hash weaponHash, Any* outAmmoTypes);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **weaponHash**:
+* **outAmmoTypes**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _GET_AMMO_TYPES_FOR_WEAPON_TYPE(int p0, Any* p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "WEAPON::_GET_AMMO_TYPES_FOR_WEAPON_TYPE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, &int[] out) -> bool: same lookup and list copy as 0xCAFA over table DAT_14a922f88; the shared script uses it as the else branch of 0xCAFA with p0->f_B8 and reads out[0]"
+ "evidence": "Same lookup and ammo-list copy as 0xCAFA over the table DAT_14a922f88, filtering entries through the weapon info (shared with _GET_DEFAULT_AMMO_TYPE_FOR_WEAPON); shared.cs uses it as the else branch of 0xCAFA. | blind second reading: _GET_AMMO_TYPES_OF_WEAPON_ITEM"
 }
 ```

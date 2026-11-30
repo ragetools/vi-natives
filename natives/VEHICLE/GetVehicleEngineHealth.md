@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBC4DDF7E6F240053
-float GET_VEHICLE_ENGINE_HEALTH(Entity p0);
+float GET_VEHICLE_ENGINE_HEALTH(Vehicle p0);
 ```
 
 ## Parameters

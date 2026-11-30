@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2802AEBAB1981F49
-void DESTROY_CAM(int p0, BOOL p1);
+void DESTROY_CAM(Cam p0, BOOL p1);
 ```
 
 ## Parameters

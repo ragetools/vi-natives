@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x95CCFF1AC6674ED8
-int IS_PED_AIMING_FROM_COVER(Entity p0);
+int IS_PED_AIMING_FROM_COVER(Ped p0);
 ```
 
 ## Parameters

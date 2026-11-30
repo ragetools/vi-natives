@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x28D1EA2EEAD34512
-void REMOVE_DECALS_FROM_VEHICLE(Entity p0);
+void REMOVE_DECALS_FROM_VEHICLE(Vehicle p0);
 ```
 
 ## Parameters

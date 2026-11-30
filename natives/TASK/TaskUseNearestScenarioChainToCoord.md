@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x818FD74C6025E4C2
-void TASK_USE_NEAREST_SCENARIO_CHAIN_TO_COORD(Entity p0, Entity p1, float p2, int p3, BOOL p4, BOOL p5, BOOL p6);
+void TASK_USE_NEAREST_SCENARIO_CHAIN_TO_COORD(Entity p0, Ped p1, float p2, int p3, BOOL p4, BOOL p5, BOOL p6);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x2169896E21509C68
-int _GET_PLAYER_ID_FROM_PED(Entity p0);
+int _GET_PLAYER_ID_FROM_PED(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x916B012A395823AB
-int _EVENT_GET_TIME_SINCE_EVENT(Entity p0, unsigned int p1, int p2, int p3);
+int _EVENT_GET_TIME_SINCE_EVENT(Ped p0, Hash p1, int p2, int p3);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA9A929595062E985
-unsigned int _GET_CURRENT_AMMO_TYPE_FROM_GUID(Entity p0, Any* p1);
+Hash _GET_CURRENT_AMMO_TYPE_FROM_GUID(Ped p0, Any* p1);
 ```
 
 ## Parameters

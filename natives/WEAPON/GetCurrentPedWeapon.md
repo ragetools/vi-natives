@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x465FE2ABC5781BB4
-BOOL GET_CURRENT_PED_WEAPON(Entity p0, Any* p1, int p2, BOOL p3);
+BOOL GET_CURRENT_PED_WEAPON(Ped p0, Hash* p1, int p2, BOOL p3);
 ```
 
 ## Parameters

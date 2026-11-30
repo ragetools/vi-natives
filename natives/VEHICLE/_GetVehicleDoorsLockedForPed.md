@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xBE533EC3A71E2B6E
-BOOL _GET_VEHICLE_DOORS_LOCKED_FOR_PED(Entity p0, Entity p1);
+BOOL _GET_VEHICLE_DOORS_LOCKED_FOR_PED(Vehicle p0, Ped p1);
 ```
 
 ## Parameters

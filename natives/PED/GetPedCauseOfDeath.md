@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4D2D23A6E9001BD5
-unsigned int GET_PED_CAUSE_OF_DEATH(Entity p0);
+Hash GET_PED_CAUSE_OF_DEATH(Ped p0);
 ```
 
 ## Parameters

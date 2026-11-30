@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x8D195A833E7B9681
-BOOL DOES_VEHICLE_HAVE_STUCK_VEHICLE_CHECK(Entity p0);
+BOOL DOES_VEHICLE_HAVE_STUCK_VEHICLE_CHECK(Vehicle p0);
 ```
 
 ## Parameters

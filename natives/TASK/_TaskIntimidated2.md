@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE88E5D776CC533E5
-BOOL _TASK_INTIMIDATED_2(Entity p0, Entity p1, int p2, BOOL p3, BOOL p4, BOOL p5, BOOL p6, BOOL p7);
+BOOL _TASK_INTIMIDATED_2(Ped p0, Ped p1, int p2, BOOL p3, BOOL p4, BOOL p5, BOOL p6, BOOL p7);
 ```
 
 ## Parameters

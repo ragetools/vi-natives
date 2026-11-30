@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x3B8DE6D73078E050
-BOOL IS_BIG_VEHICLE(Entity p0);
+BOOL IS_BIG_VEHICLE(Vehicle p0);
 ```
 
 ## Parameters

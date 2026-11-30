@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAFFE1F6BD8DF5558
-int GET_PED_WAYPOINT_PROGRESS(Entity p0);
+int GET_PED_WAYPOINT_PROGRESS(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFACA287A3CDA126B
-void _SET_PED_MAX_INJURY_LEVEL(Entity p0, int p1);
+void _SET_PED_MAX_INJURY_LEVEL(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PED_MAX_INJURY_LEVEL(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_MAX_INJURY_LEVEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,int<7): component 0x15 config (+0x20), FUN_144bbd250 stores +0xb0 when <= +0xb4 and refreshes; values 0..6; bracket (SET_PED_MAX_HEALTH, SET_PED_MAX_MOVE_BLEND_RATIO) forces SET_PED_MAX_[H..M]; the noun is guessed"
+ "estimate_evidence": "(ped,int 0..6): FUN_144be0c30 stores the level at +0xb0 of the incapacitation config when <= +0xb4 and re-enables each health entry whose rank reaches it; scripts set 4 before TASK_KNOCKED_OUT and 1 after _FAKE_SET_PED_LOCO_INJURED. Sorts between SET_PED_MAX_HEALTH and SET_PED_MAX_MOVE_BLEND_RATIO."
 }
 ```

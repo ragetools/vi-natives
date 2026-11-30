@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6DF1E48F3B3CD3CE
-void TASK_REACT(Entity p0, Entity p1, Vector3 p2, unsigned int p3, float p4, float p5, int p6);
+void TASK_REACT(Ped p0, Entity p1, Vector3 p2, Hash p3, float p4, float p5, int p6);
 ```
 
 ## Parameters

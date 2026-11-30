@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE9287C410F231E23
-BOOL _DOES_VOLUME_EXIST_IN_AREA(Vector3 p0, float p1, Any* p2);
+BOOL _DOES_VOLUME_EXIST_IN_AREA(Vector3 p0, float p1, Any p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x645D354421E46E97
-void _REVIVE_DYING_PED(Entity p0);
+void _REVIVE_DYING_PED(Ped p0);
 ```
 
 ## Parameters

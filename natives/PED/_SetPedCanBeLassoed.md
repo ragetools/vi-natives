@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x20881BB60296BC49
-void _SET_PED_CAN_BE_LASSOED(Entity p0, BOOL p1);
+void _SET_PED_CAN_BE_LASSOED(Ped p0, BOOL p1);
 ```
 
 ## Parameters

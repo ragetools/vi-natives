@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF05489EDD8A5D1D3
-int GET_INDEXED_ITEM_IN_ITEMSET(int p0, int p1);
+ScrHandle GET_INDEXED_ITEM_IN_ITEMSET(int p0, ScrHandle p1);
 ```
 
 ## Parameters

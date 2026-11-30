@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC353F42F8DF7CA46
-Any _CREATE_LOCALIZED_TEXT_WITH_ARGS(int p0, int p1, Any p2, Any* p3);
+Any _CREATE_LOCALIZED_TEXT_WITH_ARGS(int p0, int p1, Any p2, Any p3);
 ```
 
 ## Parameters

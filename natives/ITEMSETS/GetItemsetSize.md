@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x539FE756AA0D1C8A
-int GET_ITEMSET_SIZE(int p0);
+int GET_ITEMSET_SIZE(ScrHandle p0);
 ```
 
 ## Parameters

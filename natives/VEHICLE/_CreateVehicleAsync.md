@@ -1,6 +1,6 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _CREATE_VEHICLE_ASYNC
 
@@ -28,8 +28,6 @@ Any _CREATE_VEHICLE_ASYNC(Any p0, Any p1, Any p2, Any p3, Any p4, BOOL p5, Any p
  "calls": 1,
  "arg_cells": 8,
  "return_cells": 1,
- "estimate": "VEHICLE::_CREATE_VEHICLE_ASYNC",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (48-byte struct, object, int line) -> Task: 144ab94c0 keys a request in DAT_14a922f10 (next to the vehicle item table DAT_14a922f20) and returns an async handle; the last int is a source-line number (32120); shared polls the result; noun vehicle guessed"
+ "evidence": "144ab94c0 builds a creation request from a 6-cell setup struct, registers it in DAT_14a922f10 (beside the vehicle item table) and returns an async task; shared.cs awaits it and checks DOES_ENTITY_EXIST on the result. | third blind reading agrees: _CREATE_VEHICLE_FROM_SPAWN_DATA_ASYNC"
 }
 ```

@@ -20,6 +20,6 @@ Any _UICONTROLLER_GET_INSTANCE();
  "return_cells": 1,
  "estimate": "MISC::_UICONTROLLER_GET_INSTANCE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ()->object: FUN_1444cf580 ensures script class 0x3CD727ECA16C505B (FUN_1444cf5e0) and returns the shared refcounted instance DAT_149e249b8; scripts keep it at init (f_3D0, f_440) and call Method_1(obj,0/1), Method_6(obj,0,1,90,-80), Method_7(obj,4); class purpose unknown, noun invented to keep order"
+ "estimate_evidence": "() -> object: 1444cf580 ensures script class 0x3CD727ECA16C505B (1444cf5e0) and returns the shared refcounted instance at 149e249b8; scripts keep it and call its Method_2/3/6(..., 90.0, -80.0)/7. Noun guessed."
 }
 ```

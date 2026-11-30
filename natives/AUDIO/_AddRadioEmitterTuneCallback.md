@@ -24,6 +24,6 @@ int _ADD_RADIO_EMITTER_TUNE_CALLBACK(Entity p0, Any* p1);
  "return_cells": 1,
  "estimate": "AUDIO::_ADD_RADIO_EMITTER_TUNE_CALLBACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity,Delegate)->int: as 0x11D6 with callback type 2 (FUN_14591ad50 -> FUN_141c2efb0); registered first of the three on the same prop; bracket 0x162F < x < 0x0918; the event word is a guess"
+ "estimate_evidence": "as 0x11D6 with callback type 2 (FUN_14591ad50 -> FUN_141c2efb0); registered on the same prop/entity right before 0x162F, handle kept in a script field; bracket 0x162F < x < 0x0918"
 }
 ```

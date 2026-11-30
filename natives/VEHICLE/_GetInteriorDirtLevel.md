@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5F025CB9FDEB6D7D
-float _GET_INTERIOR_DIRT_LEVEL(Entity p0);
+float _GET_INTERIOR_DIRT_LEVEL(Vehicle p0);
 ```
 
 ## Parameters

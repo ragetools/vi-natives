@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEE3A097B6582F6EB
-void TASK_WARP_PED_INTO_VEHICLE(Entity p0, Entity p1, int p2);
+void TASK_WARP_PED_INTO_VEHICLE(Ped p0, Vehicle p1, int p2);
 ```
 
 ## Parameters

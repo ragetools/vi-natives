@@ -24,6 +24,6 @@ BOOL _SET_LONGARM_CARRY_LIMIT(int p0, int p1);
  "return_cells": 1,
  "estimate": "INVENTORY::_SET_LONGARM_CARRY_LIMIT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventoryId, int) -> bool: DAT_14a922bd8 record, 141aac8d0(rec+400, n) sets +0x234 = clamp(n, 0, +0x24c), counts class-3 items (140d52a40) and drops the excess; 0xE099 restores +0x3cc; a script sets 1 for the player with SET_PED_USING_ACTION_MODE; must sort below 0x13F6 and _SET_MAX_HELI_WEAPON_BURST"
+ "estimate_evidence": "(inventoryId, int) -> bool found: inventory map DAT_14a922bd8 record, 141aac8d0(rec+400, n) clamps a carry limit and drops excess weapon items (140d52a40, shared with _GET_HAS_PED_GOT_WEAPON); caller passes _INVENTORY_GET_INVENTORY_ID_FROM_PED, 1"
 }
 ```

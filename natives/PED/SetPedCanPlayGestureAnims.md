@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCDFA7FDB450DF3AB
-void SET_PED_CAN_PLAY_GESTURE_ANIMS(Entity p0, BOOL p1, int p2);
+void SET_PED_CAN_PLAY_GESTURE_ANIMS(Ped p0, BOOL p1, int p2);
 ```
 
 ## Parameters

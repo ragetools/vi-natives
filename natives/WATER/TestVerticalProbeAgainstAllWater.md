@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE1CEBD1DD4CBAE05
-unsigned int TEST_VERTICAL_PROBE_AGAINST_ALL_WATER(Vector3 p0, int p1, Any* p2);
+Hash TEST_VERTICAL_PROBE_AGAINST_ALL_WATER(Vector3 p0, int p1, Vector3* p2);
 ```
 
 ## Parameters

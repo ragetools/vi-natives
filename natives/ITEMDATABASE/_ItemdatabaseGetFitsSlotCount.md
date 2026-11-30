@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x403064B9D68F2E29
-unsigned int _ITEMDATABASE_GET_FITS_SLOT_COUNT(int p0, unsigned int p1);
+Hash _ITEMDATABASE_GET_FITS_SLOT_COUNT(int p0, Hash p1);
 ```
 
 ## Parameters

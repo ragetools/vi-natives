@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x14C1554868ED714E
-BOOL _GET_IS_PED_SAYING_HELLO_TO_PED(Entity p0, Entity p1);
+BOOL _GET_IS_PED_SAYING_HELLO_TO_PED(Ped p0, Ped p1);
 ```
 
 ## Parameters

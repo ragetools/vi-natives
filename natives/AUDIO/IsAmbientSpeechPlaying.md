@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x66F840526F8D374B
-BOOL IS_AMBIENT_SPEECH_PLAYING(Entity p0);
+BOOL IS_AMBIENT_SPEECH_PLAYING(Ped p0);
 ```
 
 ## Parameters

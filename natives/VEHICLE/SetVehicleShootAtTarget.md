@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x99A4C19248641873
-void SET_VEHICLE_SHOOT_AT_TARGET(Entity p0, Entity p1, Entity p2, BOOL p3, BOOL p4);
+void SET_VEHICLE_SHOOT_AT_TARGET(Ped p0, Entity p1, Entity p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

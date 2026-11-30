@@ -7,7 +7,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x021421D81C64B00B
-void TASK_GOTO_ENTITY_OFFSET_XY_AIMING(Entity p0, Entity p1, int p2, float p3, float p4, float p5, int p6);
+void TASK_GOTO_ENTITY_OFFSET_XY_AIMING(Ped p0, Entity p1, int p2, float p3, float p4, float p5, int p6);
 ```
 
 ## Parameters

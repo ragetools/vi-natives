@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x16F545DA2066C11A
-void SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT(Entity p0, BOOL p1);
+void SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT(Ped p0, BOOL p1);
 ```
 
 ## Parameters

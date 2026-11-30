@@ -6,7 +6,7 @@ confidence: rage.tools model-listed
 
 ```c
 // 0x18C6D4AAB7600333
-void TASK_FOLLOW_AND_CONVERSE_WITH_PED(Entity p0, Entity p1, BOOL p2, BOOL p3, float p4, float p5, int p6, float p7, float p8, float p9, float p10, int p11, Entity p12);
+void TASK_FOLLOW_AND_CONVERSE_WITH_PED(Entity p0, Ped p1, BOOL p2, BOOL p3, float p4, float p5, Any p6, float p7, float p8, float p9, float p10, int p11, Entity p12);
 ```
 
 ## Parameters

@@ -27,6 +27,6 @@ BOOL _GET_INTERACTION_POINT_COORDS(Entity p0, int p1, Any* p2, Any* p3, Any* p4)
  "return_cells": 1,
  "estimate": "ENTITY::_GET_INTERACTION_POINT_COORDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, point hash, &vec, &vec, &bool) -> bool: archetype extension (vfunc +0x120, slot DAT_14a95df40) hash table of 0x50-byte entries keyed by hash; entry type byte +0x5c 8/9 computes a world position through 14003a520 (bool true), else copies local +0x40 and NaN; always called after 0x9076 with the same hash in a switch over 13 hashes; noun from the estimate"
+ "estimate_evidence": "143c2f2d0: archetype extension (vfunc +0x120, slot 0x14a95df40), hash table of points keyed by pointHash; writes two vectors and a bool. shared.cs calls it right after 0x9076 with the same entity and hash."
 }
 ```

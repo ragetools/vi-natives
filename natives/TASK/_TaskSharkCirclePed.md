@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x42DF04CF8F2D2B40
-void _TASK_SHARK_CIRCLE_PED(Entity p0, Entity p1, float p2, float p3);
+void _TASK_SHARK_CIRCLE_PED(Entity p0, Ped p1, float p2, float p3);
 ```
 
 ## Parameters

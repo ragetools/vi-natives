@@ -20,6 +20,6 @@ Any _CREATE_ANIM_REQUEST_SET();
  "return_cells": 1,
  "estimate": "TASK::_CREATE_ANIM_REQUEST_SET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> object: thunk 1458ee3e0 creates an object via 1458ee410 and registers it (145171ef0); B407AF85 wraps the result in a new script object stored at +0x168; noun guessed"
+ "estimate_evidence": "() -> thunk 1458ee3e0 allocates and registers a new object (145171ef0); the 0xE977 subnetwork builders copy it as their second argument; noun guessed"
 }
 ```

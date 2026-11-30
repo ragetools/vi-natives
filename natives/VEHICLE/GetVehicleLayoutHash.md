@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xB9DE77E58B70307F
-unsigned int GET_VEHICLE_LAYOUT_HASH(Entity p0);
+Hash GET_VEHICLE_LAYOUT_HASH(Vehicle p0);
 ```
 
 ## Parameters

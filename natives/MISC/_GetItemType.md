@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x87206AAC2372D00B
-unsigned int _GET_ITEM_TYPE(int p0);
+Hash _GET_ITEM_TYPE(ScrHandle p0);
 ```
 
 ## Parameters

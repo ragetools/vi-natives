@@ -22,6 +22,6 @@ void _GET_SCRIPT_AREA_MEMBER_IDS(int p0, Any* p1);
  "return_cells": 0,
  "estimate": "MISC::_GET_SCRIPT_AREA_MEMBER_IDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int id, &int array) -> 143c1ed00: record 1406ecc50(id) with flag +0x61 bit 2 and extension 0x69 (area-style list +0x24/+0x28) fills up to 64 ints through vfunc +0x28 into a new script array; story000 tests the array length; what the ids are is unknown"
+ "estimate_evidence": "Record (shared lookup with _HAS_MAP_STATE_PENDING_CHANGE) with extension 0x69: fills up to 64 ints into a new script array; scripts iterate the ids."
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC4007492FEC69C85
-unsigned int GET_DISCOVERABLE_NAME_HASH_AND_TYPE_FOR_ENTITY(Entity p0, Any* p1);
+Hash GET_DISCOVERABLE_NAME_HASH_AND_TYPE_FOR_ENTITY(Entity p0, Hash* p1);
 ```
 
 ## Parameters

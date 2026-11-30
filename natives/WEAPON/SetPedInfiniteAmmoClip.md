@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x494358BE0455E1F9
-void SET_PED_INFINITE_AMMO_CLIP(Entity p0, BOOL p1);
+void SET_PED_INFINITE_AMMO_CLIP(Ped p0, BOOL p1);
 ```
 
 ## Parameters

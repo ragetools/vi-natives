@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xAE27153E35C785F7
-void _ALTER_PLAYER_ACTION_CLEAR_ALL_OVERRIDES(Any p0, Any p1, int p2, Any p3, Any p4, Any p5);
+void _ALTER_PLAYER_ACTION_CLEAR_ALL_OVERRIDES(Vector3* p0, Any p1, Any* p2, Any p3, Any p4, Any p5);
 ```
 
 ## Parameters
@@ -26,6 +26,6 @@ void _ALTER_PLAYER_ACTION_CLEAR_ALL_OVERRIDES(Any p0, Any p1, int p2, Any p3, An
  "return_cells": 0,
  "estimate": "PLAYER::_ALTER_PLAYER_ACTION_CLEAR_ALL_OVERRIDES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (target): same library; FUN_1436d8700 deletes the whole override record for (hash, target), FUN_1436d87c0 the hash-only entry; scripts pass (0x0D8F68CC, empty) on cleanup"
+ "estimate_evidence": "Same player-action library: FUN_1436d8700 deletes the whole override record for (hash, target), FUN_1436d87c0 the hash-only entry; script passes (0x0D8F68CC, empty target) on cleanup."
 }
 ```

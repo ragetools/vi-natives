@@ -23,6 +23,6 @@ Any _GET_OUTFIT_TAG_HASHES(int p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_OUTFIT_TAG_HASHES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: int -> 142b12ee0 record, builds a HashString[]; after _GET_OBJECT_FROM_INDEXED_ITEM"
+ "estimate_evidence": "int -> record via 142b12ee0, then allocates a script array of type 0xfb9ed3d410edb0d9 and copies the record's hash list into it; gamemodes passes a HashString's hash and stores the array."
 }
 ```

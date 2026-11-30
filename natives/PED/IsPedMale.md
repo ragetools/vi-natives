@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8B7745B99260A055
-BOOL IS_PED_MALE(Entity p0);
+BOOL IS_PED_MALE(Ped p0);
 ```
 
 ## Parameters

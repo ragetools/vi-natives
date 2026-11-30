@@ -23,6 +23,6 @@ BOOL _REMOVE_ENTITY_RADIO_STATION_OVERRIDE(Entity p0);
  "return_cells": 1,
  "estimate": "AUDIO::_REMOVE_ENTITY_RADIO_STATION_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> bool: as A39D with 1424703d0 / 1457281e0; called first, right after SET_VEHICLE_DOORS_LOCKED; field identity guessed"
+ "estimate_evidence": "(entity) -> bool: same shape as A39D but clears through 1424703d0 (shared with REMOVE_PORTAL_SETTINGS_OVERRIDE); called on a vehicle right before A39D; field identity guessed"
 }
 ```

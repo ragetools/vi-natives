@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x8FEF5D9811B475D3
-unsigned int _GET_COMPOUND_NUM_COMPLETED_TASKS(int p0);
+Hash _GET_COMPOUND_NUM_COMPLETED_TASKS(int p0);
 ```
 
 ## Parameters

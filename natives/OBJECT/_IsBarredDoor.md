@@ -23,6 +23,6 @@ BOOL _IS_BARRED_DOOR(Any p0);
  "return_cells": 1,
  "estimate": "OBJECT::_IS_BARRED_DOOR",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (door id 64-bit) -> bool: door record (140686700) (flags +0x34 & 0x200400) == 0x400; follows the shipped _IS_LOCKED_DOOR word order (IS_<adj>_DOOR) because the handler sorts before IS_CAM_ACTIVE; meaning of bit 0x400 not identified"
+ "estimate_evidence": "Door record lookup (140686700), returns (flags+0x34 & 0x200400)==0x400; heist script tests it on a door from _GET_DOOR_FROM_HASH before proceeding; sibling of the other IS_<adj>_DOOR flag tests; adjective guessed"
 }
 ```

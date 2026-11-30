@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xBB6F93202184D4BE
-void _REMOVE_MOTION_TYPE_ASSET(unsigned int p0, Entity p1);
+void _REMOVE_MOTION_TYPE_ASSET(Hash p0, Ped p1);
 ```
 
 ## Parameters

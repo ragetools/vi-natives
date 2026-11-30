@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD809B4AB263B9F59
-Any _GET_CARRIED_WEAPONS(Entity p0);
+Any _GET_CARRIED_WEAPONS(Ped p0);
 ```
 
 ## Parameters

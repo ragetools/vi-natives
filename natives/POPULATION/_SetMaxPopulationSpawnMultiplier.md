@@ -21,6 +21,6 @@ void _SET_MAX_POPULATION_SPAWN_MULTIPLIER(float p0);
  "return_cells": 0,
  "estimate": "POPULATION::_SET_MAX_POPULATION_SPAWN_MULTIPLIER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (float) -> thunk_FUN_143b6e490 stores it in DAT_146d31b58 only if 0..1; FUN_140040580 takes min(b58, budget) as the multiplier FUN_140040610 applies to a spawn count (max - current); worldevents density helper calls it for flag 1024 beside SET_RANDOM_BOATS/TRAINS; its twin 0x78EDA3613BACC1C1 (b54, shipped as SET_AI_WEAPON_DAMAGE_MODIFIER) is the override"
+ "estimate_evidence": "(float) -> FUN_144512260 stores global DAT_146d31b58 only if 0..1; spawn code takes min(b58, budget) as a spawn-count multiplier; worldevents calls it beside SET_AMBIENT_VEHICLE_RANGE_MULTIPLIER_THIS_FRAME"
 }
 ```

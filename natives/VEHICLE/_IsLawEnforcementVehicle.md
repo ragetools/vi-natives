@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1A222320871FDED3
-BOOL _IS_LAW_ENFORCEMENT_VEHICLE(Entity p0);
+BOOL _IS_LAW_ENFORCEMENT_VEHICLE(Vehicle p0);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xA1F1DEE0AEDBD5CF
-void SET_VEHICLE_BRAKE(Entity p0, float p1);
+void SET_VEHICLE_BRAKE(Vehicle p0, float p1);
 ```
 
 ## Parameters

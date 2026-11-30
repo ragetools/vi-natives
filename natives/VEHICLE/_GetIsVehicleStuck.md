@@ -23,6 +23,6 @@ int _GET_IS_VEHICLE_STUCK(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_IS_VEHICLE_STUCK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: stub: writes 0 to the result and reads no argument; scripts pass a vehicle beside IS_VEHICLE_STUCK_TIMER_UP and IS_VEHICLE_STOPPED; name from use only, last handler before GET_IS_WAYPOINT_RECORDING_LOADED"
+ "estimate_evidence": "Stub: writes 0 to the result and reads no argument. One script calls it on a vehicle before IS_PED_IN_VEHICLE checks; name from position only (last before GET_IS_WAYPOINT_RECORDING_LOADED)."
 }
 ```

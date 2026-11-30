@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x27C85A0306D96E51
-Entity GET_VEHICLE_PED_IS_ENTERING(Entity p0, BOOL p1);
+Vehicle GET_VEHICLE_PED_IS_ENTERING(Ped p0, BOOL p1);
 ```
 
 ## Parameters

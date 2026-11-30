@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_PROGRESS_VISIBLE(BOOL p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_PROGRESS_VISIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): gated setter -> FUN_142396540 byte +0x18e, binding +0x80; script mirror f_AE, toggled with 0x0FEB (timer) and 0x9C03; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes byte +0x196; script mirror f_AE, cleared with the tracker flags and _SET_MISSION_HUD_SHOW_TIMER on reset; meaning guessed"
 }
 ```

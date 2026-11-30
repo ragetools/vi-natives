@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA70C535418D0A6E6
-BOOL _REQUEST_PROP_SET_2(unsigned int p0);
+BOOL _REQUEST_PROP_SET_2(Hash p0);
 ```
 
 ## Parameters

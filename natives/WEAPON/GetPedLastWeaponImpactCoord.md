@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0x6C87037D8038A882
-BOOL GET_PED_LAST_WEAPON_IMPACT_COORD(Entity p0, int p1);
+BOOL GET_PED_LAST_WEAPON_IMPACT_COORD(Ped p0, int p1);
 ```
 
 ## Parameters

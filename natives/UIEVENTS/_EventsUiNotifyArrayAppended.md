@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBDA2D65CB47B15BE
-void _EVENTS_UI_NOTIFY_ARRAY_APPENDED(Any* p0);
+void _EVENTS_UI_NOTIFY_ARRAY_APPENDED(Any p0);
 ```
 
 ## Parameters

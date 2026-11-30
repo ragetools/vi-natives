@@ -23,6 +23,6 @@ BOOL _POPULATION_PLACE_PERSCHAR_AT_COORDS(Vector3 p0);
  "return_cells": 1,
  "estimate": "POPULATION::_POPULATION_PLACE_PERSCHAR_AT_COORDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vec3) -> bool: 144be5de0 -> 142865520(pos, zero) (same core as 0xBAC8 without the reference position); story000 calls it instead of 0xBAC8 when its flag 0x1000 is set"
+ "estimate_evidence": "same core 142865520(pos, zero) as 0xBAC8 without the reference position; story000 uses it when its flag 0x1000 is set"
 }
 ```

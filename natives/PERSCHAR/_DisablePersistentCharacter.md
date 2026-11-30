@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x06270AD55E098FD2
-void _DISABLE_PERSISTENT_CHARACTER(unsigned int p0);
+void _DISABLE_PERSISTENT_CHARACTER(Hash p0);
 ```
 
 ## Parameters

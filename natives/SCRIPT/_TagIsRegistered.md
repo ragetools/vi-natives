@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xED2B2554E328B4B2
-BOOL _TAG_IS_REGISTERED(unsigned int p0);
+BOOL _TAG_IS_REGISTERED(Hash p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6A74796B707524B6
-void _STAT_LOG_ELAPSED_TIME(unsigned int p0);
+void _STAT_LOG_ELAPSED_TIME(Hash p0);
 ```
 
 ## Parameters

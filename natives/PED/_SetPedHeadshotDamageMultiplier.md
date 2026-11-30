@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xDC4745A9D456E737
-void _SET_PED_HEADSHOT_DAMAGE_MULTIPLIER(Entity p0, float p1);
+void _SET_PED_HEADSHOT_DAMAGE_MULTIPLIER(Ped p0, float p1);
 ```
 
 ## Parameters

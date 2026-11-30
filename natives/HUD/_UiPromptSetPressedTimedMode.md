@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xAE2ABD89EB8C2C50
-void _UI_PROMPT_SET_PRESSED_TIMED_MODE(int p0, int p1);
+void _UI_PROMPT_SET_PRESSED_TIMED_MODE(Prompt p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x5C72F0C5D2FA312C
-void EXPLODE_PED_HEAD(Entity p0, unsigned int p1);
+void EXPLODE_PED_HEAD(Ped p0, Hash p1);
 ```
 
 ## Parameters

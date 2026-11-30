@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE2EB7E2EB1B8BA6C
-BOOL _IS_CELL_CAM_ACTIVE_FOR_PED(Entity p0);
+BOOL _IS_CELL_CAM_ACTIVE_FOR_PED(Ped p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _IS_CELL_CAM_ACTIVE_FOR_PED(Entity p0);
  "return_cells": 1,
  "estimate": "MOBILE::_IS_CELL_CAM_ACTIVE_FOR_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped -> 144c1ea20: engine task 0x1cd in the task tree +0x650 (1411bc470); gamemodes calls 0x63F2 (quit that task) when true; the task the 0x19A0 counters read; before IS_COMMERCE_DATA_FETCH_IN_PROGRESS"
+ "estimate_evidence": "Ped -> task tree +0x650 lookup of engine task 0x1cd (144f3ea40) != 0; gamemodes calls 0x63F2 (quit that task) on PLAYER_PED_ID when true; noun is a guess."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xEABE5875CDD97EE6
-unsigned int _GET_SCRIPTED_CONVERSATION_RESULT(int p0);
+Hash _GET_SCRIPTED_CONVERSATION_RESULT(int p0);
 ```
 
 ## Parameters

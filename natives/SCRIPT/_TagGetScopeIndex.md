@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF79AD226796B2023
-int _TAG_GET_SCOPE_INDEX(unsigned int p0);
+int _TAG_GET_SCOPE_INDEX(Hash p0);
 ```
 
 ## Parameters

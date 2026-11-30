@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x15A8D414E7A35DC4
-void SET_AIRCRAFT_PILOT_SKILL_NOISE_SCALAR(Entity p0, float p1);
+void SET_AIRCRAFT_PILOT_SKILL_NOISE_SCALAR(Vehicle p0, float p1);
 ```
 
 ## Parameters

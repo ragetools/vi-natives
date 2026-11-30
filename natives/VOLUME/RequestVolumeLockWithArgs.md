@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0xABC5EDE96572F653
-unsigned int REQUEST_VOLUME_LOCK_WITH_ARGS(Any* p0);
+Hash REQUEST_VOLUME_LOCK_WITH_ARGS(Any p0);
 ```
 
 ## Parameters

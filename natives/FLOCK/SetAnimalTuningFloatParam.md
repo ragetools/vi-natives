@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x8688DBB03425DD37
-void SET_ANIMAL_TUNING_FLOAT_PARAM(Entity p0, int p1, float p2);
+void SET_ANIMAL_TUNING_FLOAT_PARAM(Ped p0, int p1, float p2);
 ```
 
 ## Parameters

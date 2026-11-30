@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x008104EC861E1AEE
-BOOL MAKE_PED_RELOAD(Entity p0);
+BOOL MAKE_PED_RELOAD(Ped p0);
 ```
 
 ## Parameters

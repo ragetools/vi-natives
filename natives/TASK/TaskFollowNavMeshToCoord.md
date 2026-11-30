@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB1BB46ECEA2C5862
-void TASK_FOLLOW_NAV_MESH_TO_COORD(Entity p0, Any* p1);
+void TASK_FOLLOW_NAV_MESH_TO_COORD(Ped p0, float p1);
 ```
 
 ## Parameters

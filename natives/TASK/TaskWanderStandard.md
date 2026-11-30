@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD8B095E444631F88
-void TASK_WANDER_STANDARD(Entity p0, float p1, int p2);
+void TASK_WANDER_STANDARD(Ped p0, float p1, int p2);
 ```
 
 ## Parameters

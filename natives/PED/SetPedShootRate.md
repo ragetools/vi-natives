@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x66F8AD239EB25FDD
-void SET_PED_SHOOT_RATE(Entity p0, int p1);
+void SET_PED_SHOOT_RATE(Ped p0, int p1);
 ```
 
 ## Parameters

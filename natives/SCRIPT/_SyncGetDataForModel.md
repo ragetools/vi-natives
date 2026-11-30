@@ -25,6 +25,6 @@ BOOL _SYNC_GET_DATA_FOR_MODEL(int p0, Any p1, Any* p2);
  "return_cells": 1,
  "estimate": "SCRIPT::_SYNC_GET_DATA_FOR_MODEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, model, &out) -> bool; scripts pass GET_ENTITY_MODEL of an entity and break on success; placeholder"
+ "estimate_evidence": "14447b030: same record lookup as 0x0CD6; finds the member whose model +0x1d8 (or an alternative in the 0x30-stride list at +0x40) equals model and writes its id. Scripts pass GET_ENTITY_MODEL and break on success."
 }
 ```

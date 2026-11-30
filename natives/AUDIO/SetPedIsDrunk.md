@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xFB20B8A5825E7177
-void SET_PED_IS_DRUNK(Entity p0, BOOL p1);
+void SET_PED_IS_DRUNK(Ped p0, BOOL p1);
 ```
 
 ## Parameters

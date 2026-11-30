@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xFE57DAA503C454E7
-void _REMOVE_EMOTIONAL_PRESET_FROM_PED(Entity p0, int p1);
+void _REMOVE_EMOTIONAL_PRESET_FROM_PED(Ped p0, int p1);
 ```
 
 ## Parameters

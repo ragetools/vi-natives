@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3020D780C1CFFDD7
-BOOL _QUEUE_LAW_REPORT_STOLEN_VEHICLE(Entity p0, Entity p1);
+BOOL _QUEUE_LAW_REPORT_STOLEN_VEHICLE(Vehicle p0, Ped p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _QUEUE_LAW_REPORT_STOLEN_VEHICLE(Entity p0, Entity p1);
  "return_cells": 1,
  "estimate": "AUDIO::_QUEUE_LAW_REPORT_STOLEN_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, ped) -> bool: vehicle (140d35050) description (14037d980/14037e810) plus ped -> 142466d50 report -> 140365c60; called with the vehicle the ped uses, in a crime-type switch"
+ "estimate_evidence": "vehicle description (14037d980/14037e810) plus ped -> 142466d50 report -> 140365c60 queue; called with the vehicle the ped uses in a crime-type switch"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x40EE23F48CCDCC65
-BOOL _REQUEST_POLICE_SPAWN_AT_COORDS(Vector3 p0, Vector3 p1, int p2, Entity p3, int p4, BOOL p5);
+BOOL _REQUEST_POLICE_SPAWN_AT_COORDS(Vector3 p0, Vector3 p1, int p2, Ped p3, int p4, BOOL p5);
 ```
 
 ## Parameters
@@ -28,6 +28,6 @@ BOOL _REQUEST_POLICE_SPAWN_AT_COORDS(Vector3 p0, Vector3 p1, int p2, Entity p3, 
  "return_cells": 1,
  "estimate": "LAW::_REQUEST_POLICE_SPAWN_AT_COORDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (coords, direction, type hash, ped, jurisdiction, bool) -> bool: FUN_143e97550 takes the ped law component (FUN_1420a0320, default jurisdiction +0xcc00) and its incident (FUN_140e4f370), then FUN_142f38e10 rejects a blocked position (FUN_142f39060 on incident +0x2ab8), normalises the direction, looks the hash up in table 0x149e40a68+0x158 and appends a 0x40-byte (entry, pos, dir, 1"
+ "estimate_evidence": "takes the ped's law incident (shared with REPORT_POLICE_SPOTTED_PLAYER) and asks the law manager 0x14a9515f0 to place a response at the transform; scripts pass _TAG_GET_TRANSFORM output, player ped and retry until true"
 }
 ```

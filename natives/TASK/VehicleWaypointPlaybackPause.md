@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8C99943A75B1953C
-void VEHICLE_WAYPOINT_PLAYBACK_PAUSE(Entity p0);
+void VEHICLE_WAYPOINT_PLAYBACK_PAUSE(Vehicle p0);
 ```
 
 ## Parameters

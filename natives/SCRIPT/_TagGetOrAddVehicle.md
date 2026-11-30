@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x50309267421BFAA2
-BOOL _TAG_GET_OR_ADD_VEHICLE(unsigned int p0, unsigned int p1, int p2);
+BOOL _TAG_GET_OR_ADD_VEHICLE(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters

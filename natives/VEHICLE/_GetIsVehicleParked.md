@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x37092468DD860B52
-BOOL _GET_IS_VEHICLE_PARKED(Entity p0);
+BOOL _GET_IS_VEHICLE_PARKED(Vehicle p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _GET_IS_VEHICLE_PARKED(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_IS_VEHICLE_PARKED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> bool: component 144eb34d0 +0x10, true when bit 1 is set, else bit 3; scripts use \"IS_POINT_IN_VOLUME || this\" and \"!this && !IS_VEHICLE_STOPPED\"; before GET_IS_WAYPOINT_RECORDING_LOADED"
+ "estimate_evidence": "Vehicle component 144eb34d0 flags +0x10: true when bit1 set, else bit3; scripts use it with !IS_VEHICLE_STOPPED and to advance decorator states on a tagged vehicle; meaning of the bits guessed."
 }
 ```

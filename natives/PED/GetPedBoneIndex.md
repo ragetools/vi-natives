@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x41A551CEC0BD72F7
-int GET_PED_BONE_INDEX(Entity p0, int p1);
+int GET_PED_BONE_INDEX(Ped p0, int p1);
 ```
 
 ## Parameters

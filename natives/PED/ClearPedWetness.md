@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x255BC181638DF889
-void CLEAR_PED_WETNESS(Entity p0);
+void CLEAR_PED_WETNESS(Ped p0);
 ```
 
 ## Parameters

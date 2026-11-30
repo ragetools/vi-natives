@@ -20,6 +20,6 @@ Any _GET_DIRT_TYPE_HASHES();
  "return_cells": 1,
  "estimate": "MISC::_GET_DIRT_TYPE_HASHES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: builds a HashString[] (type 0xFB9ED3D410EDB0D9) from global key list 1478aba78 (count 1478aba74), the keys 1C1C/BC7A/0x7F8ADB03 work on; script loops them with _GET_PED_WETNESS_AMOUNT"
+ "estimate_evidence": "No args; builds a HashString[] (type 0xFB9ED3D410EDB0D9) from a list keyed by the local player's character record (+0x348); scripts call it after _GET_PED_WETNESS_AMOUNT>=0.5 / SET_PED_WETNESS_HEIGHT and foreach the entries. Noun is a guess."
 }
 ```

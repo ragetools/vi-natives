@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC981A23D29869D65
-BOOL _IS_CURRENT_PED_WEAPON_IN_GROUP(Entity p0, unsigned int p1);
+BOOL _IS_CURRENT_PED_WEAPON_IN_GROUP(Ped p0, Hash p1);
 ```
 
 ## Parameters

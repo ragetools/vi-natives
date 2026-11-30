@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE66892DEEDA3D25F
-void _TASK_FLEE_COORD_ADVANCED(Entity p0, Vector3 p1, int p2, BOOL p3, float p4, int p5, Entity p6);
+void _TASK_FLEE_COORD_ADVANCED(Entity p0, Vector3 p1, int p2, Any p3, float p4, int p5, Entity p6);
 ```
 
 ## Parameters

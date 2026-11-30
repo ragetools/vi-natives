@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x8213FCAC2369AA2B
-unsigned int _GET_PERSCHAR_OUTFIT(unsigned int p0);
+Hash _GET_PERSCHAR_OUTFIT(Hash p0);
 ```
 
 ## Parameters

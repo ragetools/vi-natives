@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF1508EDE145A52C5
-unsigned int GET_RELATIONSHIP_BETWEEN_PEDS(Entity p0, Entity p1);
+Hash GET_RELATIONSHIP_BETWEEN_PEDS(Ped p0, Ped p1);
 ```
 
 ## Parameters

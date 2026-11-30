@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD1C9210493224FBF
-void _SET_VEHICLE_DIGGER_ARM_POSITION(Entity p0, float p1);
+void _SET_VEHICLE_DIGGER_ARM_POSITION(Vehicle p0, float p1);
 ```
 
 ## Parameters

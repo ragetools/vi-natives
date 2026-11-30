@@ -7,7 +7,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x4BFEB469A5C1A308
-void REMOVE_IPL_HASH(Any p0);
+void REMOVE_IPL_HASH(const char* p0);
 ```
 
 ## Parameters

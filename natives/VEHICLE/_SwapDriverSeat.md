@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x7582F73F5741F1F4
-void _SWAP_DRIVER_SEAT(Entity p0, BOOL p1);
+void _SWAP_DRIVER_SEAT(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

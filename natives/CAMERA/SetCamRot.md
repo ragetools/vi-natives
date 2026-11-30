@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF52878E69C20597E
-void SET_CAM_ROT(int p0, Vector3 p1, int p2, BOOL p3);
+void SET_CAM_ROT(Cam p0, Vector3 p1, int p2, BOOL p3);
 ```
 
 ## Parameters

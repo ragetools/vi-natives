@@ -21,6 +21,6 @@ void _LOAD_RENDER_PRESET(int p0);
  "return_cells": 0,
  "estimate": "GRAPHICS::_LOAD_RENDER_PRESET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash): 143c2afe0 maps four hashes (0x92D05850, 0xBFD7A2F0, 0xFD707EDE \"hunter\", 0x7A5A6C19) to ids 0xED/0xEB/0xEC/0xEE (else 0x2AA) and FUN_1440574f0(id) looks the id up in the 0xC0-byte table DAT_14abcd238 and loads a resource (145b63a70) into DAT_1499a2f70/80; caller pairs it with 0x7FD1 (0 args, U range) and toggles _DISABLE_FAR_ARTIFICIAL_LIGHTS and region/water vfx in the sam"
+ "estimate_evidence": "maps four hashes (incl. 'hunter') to ids 0xEB..0xEE (else 0x2AA), looks the id up in 0xC0-byte records of 14abcd238 and applies it via 145b63a70; script calls it when a flag is set, else 0x7FD1"
 }
 ```

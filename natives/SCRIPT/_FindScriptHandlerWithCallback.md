@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD833EE07CA6271BA
-int _FIND_SCRIPT_HANDLER_WITH_CALLBACK(int p0, Any* p1, Any* p2);
+int _FIND_SCRIPT_HANDLER_WITH_CALLBACK(int p0, Any p1, Any p2);
 ```
 
 ## Parameters

@@ -22,6 +22,6 @@ void _SET_SAVED_BIT_OF_COMPOUND(int p0, int p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_SAVED_BIT_OF_COMPOUND",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash, index): thunk_FUN_142afb230 -> compound record FUN_142afa5f0, bitset +0x60 or= 1<<index (never cleared); shared calls it when index >= 0, else 3DC7(hash, 1); must sort after _SET_ROUTE_IN_GPS_SLOT_ENABLED and before SET_SCRIPT_GFX_DRAW_ORDER; noun a guess"
+ "estimate_evidence": "compound record (142afa5f0) bitset +0x60 |= 1<<index, never cleared here; shared calls it when index >= 0, else 0x3DC7(hash, 1) to set all"
 }
 ```

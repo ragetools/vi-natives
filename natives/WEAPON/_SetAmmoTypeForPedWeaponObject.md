@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1EEE791FC7DFAD5E
-void _SET_AMMO_TYPE_FOR_PED_WEAPON_OBJECT(Entity p0, Entity p1, unsigned int p2);
+void _SET_AMMO_TYPE_FOR_PED_WEAPON_OBJECT(Entity p0, Entity p1, Hash p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3785B81DE362C478
-int _REMOVE_INVENTORY_ITEM_BY_GUID(int p0, Any* p1);
+int _REMOVE_INVENTORY_ITEM_BY_GUID(int p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ int _REMOVE_INVENTORY_ITEM_BY_GUID(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "INVENTORY::_REMOVE_INVENTORY_ITEM_BY_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventory id, &guid) -> int: inventory DAT_14a922bd8 (140b44d50), guid key (1410ff7b0) resolved by 140c59a70, then 142ec0d10(inventory+400, &result, item, 0x8F86DE4F); 0x8F86DE4F is the reason REMOVE_ALL_PED_WEAPONS (0xB6BD) passes; scripts call it on the player's weapon guids before SET_CURRENT_PED_WEAPON"
+ "estimate_evidence": "Inventory id + guid resolved as in 0xD751, then the _REMOVE_PED_WEAPONS_OF_TYPE remover (inv+400,&out,item,0x8F86DE4F), returns out; scripts call it on launcher items and per-character weapon guids."
 }
 ```

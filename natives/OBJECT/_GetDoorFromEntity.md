@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x00D31BCE46639701
-Any _GET_DOOR_FROM_ENTITY(Entity p0);
+Any _GET_DOOR_FROM_ENTITY(Object p0);
 ```
 
 ## Parameters

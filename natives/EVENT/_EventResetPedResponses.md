@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC3552586DCA41B1C
-void _EVENT_RESET_PED_RESPONSES(Entity p0);
+void _EVENT_RESET_PED_RESPONSES(Ped p0);
 ```
 
 ## Parameters

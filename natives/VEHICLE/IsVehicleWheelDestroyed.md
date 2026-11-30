@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xD1B461FC37233075
-BOOL IS_VEHICLE_WHEEL_DESTROYED(Entity p0, Any* p1);
+BOOL IS_VEHICLE_WHEEL_DESTROYED(Vehicle p0, Any* p1);
 ```
 
 ## Parameters

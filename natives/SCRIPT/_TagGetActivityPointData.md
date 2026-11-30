@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEEDDBDF1A91D70A6
-BOOL _TAG_GET_ACTIVITY_POINT_DATA(unsigned int p0, unsigned int p1, Any* p2);
+BOOL _TAG_GET_ACTIVITY_POINT_DATA(Hash p0, Hash p1, Any p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _TAG_GET_ACTIVITY_POINT_DATA(unsigned int p0, unsigned int p1, Any* p2);
  "return_cells": 1,
  "estimate": "SCRIPT::_TAG_GET_ACTIVITY_POINT_DATA",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (tag, scope, &out) -> 142a042d0 copies a 48-byte record, returns found: the _DATA getter shape; its container is not one of the scope record type lists (reads [r9]+0xe8/+0xf0); scripts use the position and heading for _0x15BC (deferred coords and heading) of the player; type word is a guess"
+ "estimate_evidence": "144477a50: calls the _TAG_GET_TRANSFORM helper 142a042d0(mgr, tag, scope, 0) and copies the 48-byte record found to out; returns found. Scripts read two tags of a scope into coords; the record kind is a guess."
 }
 ```

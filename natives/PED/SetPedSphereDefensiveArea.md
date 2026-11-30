@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8C68B7FB62CEAE5C
-void SET_PED_SPHERE_DEFENSIVE_AREA(Entity p0, Vector3 p1, float p2, BOOL p3, BOOL p4, BOOL p5);
+void SET_PED_SPHERE_DEFENSIVE_AREA(Ped p0, Vector3 p1, float p2, BOOL p3, BOOL p4, BOOL p5);
 ```
 
 ## Parameters

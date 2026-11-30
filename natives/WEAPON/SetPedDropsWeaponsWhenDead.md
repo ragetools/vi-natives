@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xE2E62E57B89518D3
-void SET_PED_DROPS_WEAPONS_WHEN_DEAD(Entity p0, int p1, BOOL p2);
+void SET_PED_DROPS_WEAPONS_WHEN_DEAD(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

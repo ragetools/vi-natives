@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xC5915E096167EC72
-void SWAP_REINS_FOR_PEDS(Entity p0);
+void SWAP_REINS_FOR_PEDS(Ped p0);
 ```
 
 ## Parameters

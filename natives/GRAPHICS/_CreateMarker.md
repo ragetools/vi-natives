@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x3EE3A8EDB00C611A
-int _CREATE_MARKER(Any* p0);
+int _CREATE_MARKER(Any p0);
 ```
 
 ## Parameters

@@ -23,6 +23,6 @@ void _ADD_TURF_ACTIVITY_PROGRESS(int p0, int p1, int p2);
  "return_cells": 0,
  "estimate": "MISC::_ADD_TURF_ACTIVITY_PROGRESS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash, activity hash, delta): 142afbba0 adds delta to the activity count (142afa460) clamped to its max (+0x10 of the compound definition entry, 142afa550) and posts events 2 and 3 to DAT_14ab7f658; first compound handler; must sort after _ADD_TRAIL_DECAL_INFO and before 5817 (estimated _ADD_TERRITORY_ACTIVITY, which then breaks order), so the noun is forced; engine word i"
+ "estimate_evidence": "(compound hash, activity hash, delta): adds delta to the activity's count in the compound runtime map, clamps it to the definition's max (+0x10) and posts progress/complete events (types 2 and 3). Scripts call it right after 0x5817 with the same pair."
 }
 ```

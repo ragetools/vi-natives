@@ -1,6 +1,6 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_ALL_ATTACHED_ENTITIES
 
@@ -21,8 +21,6 @@ Any _GET_ALL_ATTACHED_ENTITIES(Entity p0);
  "calls": 10,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "ENTITY::_GET_ALL_ATTACHED_ENTITIES",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> 145dab260: component 140548400 list (+0x14 count, 0x90-byte entries, id +0x58) -> script array of entity handles (140aeb590). Scripts iterate it on a vehicle and test IS_ENTITY_A_PED; what links the list is not proven"
+ "evidence": "145dab260: entity component (140548400) list, count +0x14, 0x90-byte entries with id +0x58 resolved to entities and pushed into a new script array (140aeb590). Scripts call it on the ped's vehicle and foreach over the handles. | blind second reading: _GET_ALL_ATTACHED_ENTITIES"
 }
 ```

@@ -1,18 +1,18 @@
 ---
 ns: TASK
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _BREACH_DOOR
 
 ```c
 // 0x51410BD04F41FE3C
-BOOL _BREACH_DOOR(Entity p0, int p1, int p2);
+BOOL _BREACH_DOOR(Ped p0, int doorHash, int giveTask);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
-* **p2**:
+* **doorHash**:
+* **giveTask**:
 
 ## Return value
 
@@ -23,8 +23,6 @@ BOOL _BREACH_DOOR(Entity p0, int p1, int p2);
  "calls": 19,
  "arg_cells": 4,
  "return_cells": 1,
- "estimate": "TASK::_BREACH_DOOR",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 1444f8090: door by hash (142c12ff0 -> door lookup 140686700), door entity +0x2c, its component 14106b3a0; bool 1 allocates from pool DAT_14ab56668; used inside OPEN_SEQUENCE_TASK with a null ped like a task; verb guessed"
+ "evidence": "door looked up by hash (door registry shared with _GET_DOOR_FROM_HASH), door entity component; when p2==1 allocates a task from a pool and gives it to the ped; scripts call it inside OPEN_SEQUENCE_TASK before TASK_COMBAT_HATED_TARGETS | third blind reading agrees: _BREACH_DOOR"
 }
 ```

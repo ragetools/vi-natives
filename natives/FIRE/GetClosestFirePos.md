@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x80BB7D9E49B9049A
-BOOL GET_CLOSEST_FIRE_POS(Any* p0, Vector3 p1);
+BOOL GET_CLOSEST_FIRE_POS(Vector3* p0, Vector3 p1);
 ```
 
 ## Parameters

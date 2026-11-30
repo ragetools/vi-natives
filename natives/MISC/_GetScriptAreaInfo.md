@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x709FD3E754324D2A
-BOOL _GET_SCRIPT_AREA_INFO(int p0, Any* p1);
+BOOL _GET_SCRIPT_AREA_INFO(int p0, Any p1);
 ```
 
 ## Parameters

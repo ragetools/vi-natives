@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3465D18749B305EB
-void SET_VEHICLE_ENGINE_ON(Entity p0, BOOL p1, BOOL p2, BOOL p3);
+void SET_VEHICLE_ENGINE_ON(Vehicle p0, BOOL p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

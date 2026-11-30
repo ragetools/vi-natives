@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x2B0F9CBA8D1367CD
-int _REGISTER_STANDALONE_INTERACTION_FROM_STRUCT(Any p0, Any p1, Any p2, Any p3, Any p4, Any p5, Any p6, BOOL p7, Any p8, int p9, Any p10, Any p11, Any p12, Any p13, Any p14, Any p15, Any p16, Any p17, Any p18, Any p19, Any p20, int p21);
+int _REGISTER_STANDALONE_INTERACTION_FROM_STRUCT(Any p0, Any p1, Any p2, Any p3, Any* p4, Any p5, Any p6, Any p7, Any* p8, Any p9, Any p10, Any p11, Any p12, Any p13, Any p14, Any p15, Any* p16, Any p17, Any p18, Any p19, Any* p20, int p21);
 ```
 
 ## Parameters

@@ -24,6 +24,6 @@ BOOL _GET_SCENARIO_ITEM_ROTATION(Entity p0, Any* p1);
  "return_cells": 1,
  "estimate": "TASK::_GET_SCENARIO_ITEM_ROTATION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (point, &vec) -> bool: 1420f3480 copies the first 16 bytes of the same type-11 extension record as AFE1; on false scripts use (0,0,_GET_SCENARIO_POINT_HEADING), so it is a rotation; noun guessed"
+ "estimate_evidence": "(point,&vec)->bool: copies the first 16 bytes of the same type-11 extension record as AFE1; on false scripts use (0,0,_GET_SCENARIO_POINT_DIRECTION), so a rotation; noun guessed"
 }
 ```

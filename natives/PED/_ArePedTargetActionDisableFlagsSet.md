@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6598E15722018E76
-BOOL _ARE_PED_TARGET_ACTION_DISABLE_FLAGS_SET(Entity p0, Any* p1);
+BOOL _ARE_PED_TARGET_ACTION_DISABLE_FLAGS_SET(Ped p0, Any p1);
 ```
 
 ## Parameters

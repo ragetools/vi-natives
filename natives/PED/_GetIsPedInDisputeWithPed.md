@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xEDFEB46DCCEAAF4D
-BOOL _GET_IS_PED_IN_DISPUTE_WITH_PED(Entity p0, Entity p1);
+BOOL _GET_IS_PED_IN_DISPUTE_WITH_PED(Ped p0, Ped p1);
 ```
 
 ## Parameters

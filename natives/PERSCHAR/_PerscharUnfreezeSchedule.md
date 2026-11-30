@@ -21,6 +21,6 @@ void _PERSCHAR_UNFREEZE_SCHEDULE(Entity p0);
  "return_cells": 0,
  "estimate": "PERSCHAR::_PERSCHAR_UNFREEZE_SCHEDULE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar handle -> FUN_144be6080: resolver FUN_140445600, *(rec+0x28)+0x41 = 0, the flag 0xFDDFBFA4BF97F79E sets; followed in scripts by _RETASK_PERSISTENT_CHARACTER"
+ "estimate_evidence": "perschar index via resolver 140445600; clears *(rec+0x28)+0x41, the flag 0xFDDF sets; scripts call it on release, followed by _ENABLE_PERSISTENT_CHARACTER"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x2C331D45C6EF8C46
-void _TASK_VEHICLE_DRIVE_TO_DESTINATION_2(Entity p0, Vector3 p1, float p2, unsigned int p3, int p4, float p5, float p6);
+void _TASK_VEHICLE_DRIVE_TO_DESTINATION_2(Vehicle p0, Vector3 p1, float p2, Hash p3, int p4, float p5, float p6);
 ```
 
 ## Parameters

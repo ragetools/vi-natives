@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xD0487A38CFFAC0C9
-unsigned int _CREATE_DECAL_WITH_ENTITY(Vector3 p0, Vector3 p1, float p2, float p3, BOOL p4, float p5, float p6, float p7, BOOL p8, Entity p9, float p10, float p11, float p12, float p13);
+Hash _CREATE_DECAL_WITH_ENTITY(Vector3 p0, Vector3 p1, float p2, float p3, BOOL p4, float p5, float p6, float p7, BOOL p8, Entity p9, float p10, float p11, float p12, float p13);
 ```
 
 ## Parameters
@@ -36,6 +36,6 @@ unsigned int _CREATE_DECAL_WITH_ENTITY(Vector3 p0, Vector3 p1, float p2, float p
  "return_cells": 1,
  "estimate": "GRAPHICS::_CREATE_DECAL_WITH_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (Vector3 pos, Vector3 dir, w, h, BOOL, f, f, f, BOOL, entity, f, f, f, f) -> handle: 143c35b10 fills a 0x84-byte request (vtable 0x14637adc8, entity via 140350170) into a 32-entry pool (1435a16d0, 0x1492aefa8); one call with a ground position (GET_GROUND_Z_AND_NORMAL_FOR_3D_COORD), 50x50 and 1000.0; model estimate CREATE_DECAL kept, unverified"
+ "estimate_evidence": "fills a 0x84-byte request (vtable 14637adc8, entity via ResolveEntityRef) into a 32-entry pool (1435a16d0) and returns its index; script passes ground position and normal, 50x50 size, 1000.0"
 }
 ```

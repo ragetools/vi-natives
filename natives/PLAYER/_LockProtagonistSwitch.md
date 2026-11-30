@@ -18,6 +18,6 @@ void _LOCK_PROTAGONIST_SWITCH();
  "return_cells": 0,
  "estimate": "PLAYER::_LOCK_PROTAGONIST_SWITCH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> void: FUN_144515230 sets player manager byte +0x191 once (the byte 0x7FDE reads) and posts event 0x83E5B5BF through DAT_14ab7f658; scripts call it right after 0x5D46 (which latches +0x190) at story end points; latch meaning guessed"
+ "estimate_evidence": "Sets player manager byte +0x191 once and posts event 0x83E5B5BF with the mode FUN_14284a8f0 derives from +0x190/+0x191; scripts call it right after 0x5D46 (which sets +0x190)."
 }
 ```

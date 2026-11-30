@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x36FC48F69C23E0DD
-void SET_DONT_ALLOW_PLAYER_TO_ENTER_VEHICLE_IF_LOCKED_FOR_PLAYER(Entity p0, BOOL p1);
+void SET_DONT_ALLOW_PLAYER_TO_ENTER_VEHICLE_IF_LOCKED_FOR_PLAYER(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

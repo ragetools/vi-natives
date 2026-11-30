@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x578EFCBCA05A775E
-BOOL GET_VEHICLE_NODE_PROPERTIES(Vector3 p0, Any* p1, Any* p2);
+BOOL GET_VEHICLE_NODE_PROPERTIES(Vector3 p0, int* p1, int* p2);
 ```
 
 ## Parameters

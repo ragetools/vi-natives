@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x573F05454566636A
-BOOL IS_HELI_PART_BROKEN(Entity p0, BOOL p1, BOOL p2, BOOL p3);
+BOOL IS_HELI_PART_BROKEN(Vehicle p0, BOOL p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

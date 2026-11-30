@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA357B0379CABDC2A
-unsigned int _GET_NUM_CARS_FROM_TRAIN_CONFIG(unsigned int p0);
+Hash _GET_NUM_CARS_FROM_TRAIN_CONFIG(Hash p0);
 ```
 
 ## Parameters

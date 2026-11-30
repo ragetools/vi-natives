@@ -22,6 +22,6 @@ void _SET_ENTITY_COLLIDES_WHEN_ATTACHED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_ENTITY_COLLIDES_WHEN_ATTACHED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, BOOL): FUN_143c27c50 -> component FUN_144efd450; when its byte +0x14c is set, bit 0 of +0x150 = BOOL; both call sites pass 1 right after ATTACH_ENTITY_TO_ENTITY (a heli on a ship, props on a vehicle); bracket _SET_ENTITY_CARRYING_FLAG..SET_ENTITY_COLLISION; meaning guessed from those sites"
+ "estimate_evidence": "(entity, BOOL): component shared with SET_PED_CAN_BE_KNOCKED_OFF_VEHICLE; when its byte +0x14C is set, bit 0 of +0x150 = BOOL; every call passes 1 right after ATTACH_ENTITY_TO_ENTITY of a prop to a vehicle."
 }
 ```

@@ -23,6 +23,6 @@ Entity _REQUEST_OUTFIT_PRELOAD(int p0);
  "return_cells": 2,
  "estimate": "MISC::_REQUEST_OUTFIT_PRELOAD",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> 12-byte handle: FUN_143e975a0 -> FUN_142797850(out, hash, 6, 1) looks the hash up in map DAT_14ab567b8 (0x20-byte entries, FUN_1414739b0) and creates a type-6 request (FUN_145815860); 0 gives the invalid handle DAT_14aaeb6ec; yardsale calls it on lists of global hashes and drops the result (prefetch); type 6 matches the outfit collection type only by number; after 0x0D705"
+ "estimate_evidence": "hash 0 gives the null handle; else looks the outfit up (shared with _REQUEST_OUTFIT_NAMED) and creates a type-6 request, returning a 12-byte handle that 0x73D9 releases; scripts request several global outfit hashes"
 }
 ```

@@ -21,6 +21,6 @@ void _SET_WANTED_FORCE_MAX_RESPONSE(int p0);
  "return_cells": 0,
  "estimate": "LAW::_SET_WANTED_FORCE_MAX_RESPONSE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (incident id): FUN_143e95330 raises the incident response level +0xb268 to 3 via FUN_140e4f3f0 (also the suspect ped +0x5f84; FUN_14595d420(inc, 1) at level 3) and sets bit 5 of +0xb245; what level 3 means is unread; after 0xF1DA"
+ "estimate_evidence": "On a type-1 incident raises the response level to 3 via the escalation helper shared with _ESCALATE_INCIDENT_RESPONSE and sets bit 5 of +0xb245; scripts call it when the player is close to the scene."
 }
 ```

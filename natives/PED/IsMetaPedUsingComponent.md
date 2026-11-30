@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0xB9548C32BD16DC09
-BOOL IS_META_PED_USING_COMPONENT(Entity p0, int p1);
+BOOL IS_META_PED_USING_COMPONENT(Ped p0, int p1);
 ```
 
 ## Parameters

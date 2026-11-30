@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBEC8F63383D6598D
-BOOL _ARE_VEHICLE_PROP_SETS_LOADED(Entity p0);
+BOOL _ARE_VEHICLE_PROP_SETS_LOADED(Vehicle p0);
 ```
 
 ## Parameters

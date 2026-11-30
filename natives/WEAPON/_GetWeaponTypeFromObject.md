@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCBF8B37FBB89EB79
-int _GET_WEAPON_TYPE_FROM_OBJECT(Entity p0);
+int _GET_WEAPON_TYPE_FROM_OBJECT(Object p0);
 ```
 
 ## Parameters

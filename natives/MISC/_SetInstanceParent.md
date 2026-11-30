@@ -22,6 +22,6 @@ void _SET_INSTANCE_PARENT(int p0, int p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_INSTANCE_PARENT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (instance handle, instance handle) -> record(h1) +0x1c = record(h2) +4 in pool DAT_14a922ec8; gamemodes passes a handle from _TRY_GET_GUID_HANDLE as the second; parent is a guess"
+ "estimate_evidence": "(handle, handle) -> record(h1) +0x1c = record(h2) +4 in pool DAT_14a922ec8; gamemodes passes a handle obtained from a GUID lookup as the second; relation word guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x60C53ABAFCC11B47
-int INVENTORY_GET_CHILDREN_IN_SLOT_COUNT(int p0, Any* p1, unsigned int p2);
+int INVENTORY_GET_CHILDREN_IN_SLOT_COUNT(int p0, Any* p1, Hash p2);
 ```
 
 ## Parameters

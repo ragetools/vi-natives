@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0xB0FD0B996326BA85
-unsigned int GET_CONVERTIBLE_ROOF_STATE(Entity p0);
+Hash GET_CONVERTIBLE_ROOF_STATE(Vehicle p0);
 ```
 
 ## Parameters

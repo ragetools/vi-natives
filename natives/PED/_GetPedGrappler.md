@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9DD62CE82F48514A
-Entity _GET_PED_GRAPPLER(Entity p0);
+Ped _GET_PED_GRAPPLER(Ped p0);
 ```
 
 ## Parameters

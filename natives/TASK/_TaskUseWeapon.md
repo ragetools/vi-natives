@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xD675188DF7556A17
-void _TASK_USE_WEAPON(Entity p0, Any* p1);
+void _TASK_USE_WEAPON(Ped p0, Any* p1);
 ```
 
 ## Parameters

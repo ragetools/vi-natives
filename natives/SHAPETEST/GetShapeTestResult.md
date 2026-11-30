@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAEF704E212175383
-unsigned int GET_SHAPE_TEST_RESULT(int p0, Any* p1, Any* p2, Any* p3, Any* p4, BOOL p5);
+Hash GET_SHAPE_TEST_RESULT(int p0, BOOL* p1, Vector3* p2, Vector3* p3, Any* p4, BOOL p5);
 ```
 
 ## Parameters

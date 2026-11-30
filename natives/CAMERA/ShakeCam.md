@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2FAF2B180658430A
-void SHAKE_CAM(int p0, int p1, float p2);
+void SHAKE_CAM(Cam p0, int p1, float p2);
 ```
 
 ## Parameters

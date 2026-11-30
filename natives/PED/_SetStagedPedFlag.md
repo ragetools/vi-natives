@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x45F42D03FD7184C4
-void _SET_STAGED_PED_FLAG(Entity p0);
+void _SET_STAGED_PED_FLAG(Ped p0);
 ```
 
 ## Parameters

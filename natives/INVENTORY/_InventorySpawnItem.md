@@ -24,6 +24,6 @@ int _INVENTORY_SPAWN_ITEM(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "INVENTORY::_INVENTORY_SPAWN_ITEM",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: Request type 0x23D1470118D0F6AD (item key +0x14 that ITEMDATABASE_FILLOUT_ITEM_BY_NAME must report as category 0x52C1A636, count +0x18 > 0, reason +8), submitted via 142ed4920, returns a transaction id: adds an item by key with no guid; verb chosen to sort between SET_ and _INVENTORY_SWAP_INVENTORY_ITEM"
+ "estimate_evidence": "request object typed 0x23D1470118D0F6AD (item key, count, reason) copied into a request and submitted via 142ed4920; returns a transaction id, the invalid id when the inventory or request is bad"
 }
 ```

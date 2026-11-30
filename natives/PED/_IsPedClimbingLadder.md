@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x4972AD4AA69BCBDB
-BOOL _IS_PED_CLIMBING_LADDER(Entity p0);
+BOOL _IS_PED_CLIMBING_LADDER(Ped p0);
 ```
 
 ## Parameters

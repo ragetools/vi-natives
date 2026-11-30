@@ -1,12 +1,12 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_PED_MODE
 
 ```c
 // 0xC70D608404473FE8
-int _GET_PED_MODE(Entity p0);
+int _GET_PED_MODE(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ int _GET_PED_MODE(Entity p0);
  "calls": 177,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PED::_GET_PED_MODE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: returns int +0x14 (0..4) of the move-blend struct FUN_144d9f7c0; setter 0xD1E1C64DF6DEA04F sits between SET_PED_MIN_MOVE_BLEND_RATIO and SET_PED_MONEY and this getter after _GET_PED_MAX_STAMINA, so the stem lies in (MIN_MOVE_BLEND_RATIO, MONEY) (not MENTAL_STATE, not MOOD/MOTION/MOVEMENT); no list name fits (GET_PED_MELEE_ACTION_PHASE, GET_PED_META_OUTFIT_HASH do other things)"
+ "evidence": "Returns int +0x14 of the motion component (shared with IS_PED_WALKING/RUNNING); scripts reset it with 0xD1E1C64DF6DEA04F(ped,0,0) when it is 1 and test != 1 before walking checks. Sorts before GET_PED_MONEY, so not MOVE_/MOTION_. | blind second reading: _GET_PED_MODE"
 }
 ```

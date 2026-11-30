@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x277BE279758C4C86
-Entity _GET_PED_INTERACTION_ENTITY(Entity p0);
+Entity _GET_PED_INTERACTION_ENTITY(Ped p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ Entity _GET_PED_INTERACTION_ENTITY(Entity p0);
  "return_cells": 2,
  "estimate": "PED::_GET_PED_INTERACTION_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> entity: 14300a000 checks ped flag +0x15 & 0x40, finds task 0x44 in 144da10f0 +0x660 and returns its entity (vfunc +0x4d8) as a handle (1402a6520); scripts hide and show it with the ped (SET_ENTITY_VISIBLE)"
+ "estimate_evidence": "Ped: checks flag +0x15 & 0x40, finds task 0x44 in the ped's task tree and returns that task's entity (vfunc +0x4d8) as a handle. Scripts toggle SET_ENTITY_VISIBLE on the ped and then on the returned entity."
 }
 ```

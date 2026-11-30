@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x545B9DF63BF0C37A
-void REQUEST_PED_VEHICLE_VISIBILITY_TRACKING(Entity p0, BOOL p1);
+void REQUEST_PED_VEHICLE_VISIBILITY_TRACKING(Ped p0, BOOL p1);
 ```
 
 ## Parameters

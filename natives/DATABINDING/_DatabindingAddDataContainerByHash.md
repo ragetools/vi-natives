@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA4497DA86744EBCB
-unsigned int _DATABINDING_ADD_DATA_CONTAINER_BY_HASH(int p0, unsigned int p1);
+Hash _DATABINDING_ADD_DATA_CONTAINER_BY_HASH(int p0, Hash p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCD3C022E858E82B5
-BOOL _ITEMDATABASE_GET_BUNDLE_INFO(int p0, Any* p1, int p2);
+BOOL _ITEMDATABASE_GET_BUNDLE_INFO(int p0, Any p1, int p2);
 ```
 
 ## Parameters

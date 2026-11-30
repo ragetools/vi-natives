@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x6210BAEAC5E57E0E
-void REMOVE_PED_PREFERRED_COVER_SET(Entity p0);
+void REMOVE_PED_PREFERRED_COVER_SET(Ped p0);
 ```
 
 ## Parameters

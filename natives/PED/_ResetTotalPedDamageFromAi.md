@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xE6FAEF125DAE0161
-void _RESET_TOTAL_PED_DAMAGE_FROM_AI(Entity p0);
+void _RESET_TOTAL_PED_DAMAGE_FROM_AI(Ped p0);
 ```
 
 ## Parameters

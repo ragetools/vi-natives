@@ -23,6 +23,6 @@ BOOL _IS_SCRIPTED_LOCATION_ACTIVE(int p0);
  "return_cells": 1,
  "estimate": "MISC::_IS_SCRIPTED_LOCATION_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> int via 142b1b620: a map at 0x1498f80b8 then the location table lookup 142f04fe0; script stores the result as a byte flag"
+ "estimate_evidence": "(hash) -> found in map 0x1498f80b8 (0x30-byte entries) then the location table lookup 142f04fe0; gamemodes stores the byte in a UI field and notifies on change"
 }
 ```

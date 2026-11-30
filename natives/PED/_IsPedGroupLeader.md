@@ -7,7 +7,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xF3E3D5CA78749769
-BOOL _IS_PED_GROUP_LEADER(Entity p0, Entity p1);
+BOOL _IS_PED_GROUP_LEADER(Ped p0, Entity p1);
 ```
 
 ## Parameters

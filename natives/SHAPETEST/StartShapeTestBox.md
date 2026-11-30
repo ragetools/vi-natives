@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3BBFE2E701B99E9D
-int START_SHAPE_TEST_BOX(Vector3 p0, Vector3 p1, Vector3 p2, int p3, int p4, Entity p5, int p6);
+ScrHandle START_SHAPE_TEST_BOX(Vector3 p0, Vector3 p1, Vector3 p2, int p3, int p4, Entity p5, int p6);
 ```
 
 ## Parameters

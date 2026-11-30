@@ -20,6 +20,6 @@ Any _CREATE_DATA_OBJECT();
  "return_cells": 1,
  "estimate": "MISC::_CREATE_DATA_OBJECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: zero-arg factory in the 0x3212 block: allocates from pool 0x148012b80 with vtable 0x1463dad40 and three empty sub-arrays; the result is stored in a field; class not identified"
+ "estimate_evidence": "Zero-arg factory: 141cbd830 instantiates script type 0x8D9FCAE49342FD98 (pool 0x148012b80, size 0x58, several array members). 89 sites store it and set Method_5(index,1) flags; class not identified."
 }
 ```

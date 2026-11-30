@@ -23,6 +23,6 @@ BOOL _IS_SCRIPTED_SPOT_LIGHT_VALID(Any p0);
  "return_cells": 1,
  "estimate": "GRAPHICS::_IS_SCRIPTED_SPOT_LIGHT_VALID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (64-bit key) -> FUN_141ab1580(key) != 0: linear search of pool DAT_14712b5f0 for a record whose +0xc18 == key (same pool and key as 0x1901 create / 0xCA35 config / 0xA199 update); scripts test it before calling 0xA199 / 0x2FAD and recreate with 0x1901 when false; noun follows the wave-3 reading of 0xA199 (light template +0x470), disputed (raycast cone / streaming frustum)"
+ "estimate_evidence": "(64-bit handle) -> 141ab1580 lookup != 0: search of pool DAT_14712b5f0 for the record with this key, the pool 0x1901 creates and 0xA199 updates. Scripts call 0xA199(h, coords, direction, 37.0, 0.1, 5.0) only while it is true."
 }
 ```

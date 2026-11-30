@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x041DB127F268CA75
-void ADD_AMBIENT_SPAWN_RESTRICTION(int p0, unsigned int p1, int p2, int p3, int p4, int p5, int p6);
+void ADD_AMBIENT_SPAWN_RESTRICTION(int p0, Hash p1, int p2, int p3, int p4, int p5, int p6);
 ```
 
 ## Parameters

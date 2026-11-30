@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x74380FC4AD815C24
-void TASK_WANDER_SWIM(Entity p0, float p1);
+void TASK_WANDER_SWIM(Ped p0, float p1);
 ```
 
 ## Parameters

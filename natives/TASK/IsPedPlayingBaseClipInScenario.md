@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x7648196AFD1444C6
-BOOL IS_PED_PLAYING_BASE_CLIP_IN_SCENARIO(Entity p0);
+BOOL IS_PED_PLAYING_BASE_CLIP_IN_SCENARIO(Ped p0);
 ```
 
 ## Parameters

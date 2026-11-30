@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x3197B0F710D26128
-Entity _FIND_ENTITY_LOOTING_PED(Entity p0);
+Ped _FIND_ENTITY_LOOTING_PED(Entity p0);
 ```
 
 ## Parameters

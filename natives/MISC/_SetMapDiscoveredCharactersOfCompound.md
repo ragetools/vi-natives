@@ -22,6 +22,6 @@ void _SET_MAP_DISCOVERED_CHARACTERS_OF_COMPOUND(int p0, int p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_MAP_DISCOVERED_CHARACTERS_OF_COMPOUND",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash, byte): thunk_FUN_142afb570 -> compound record (142af9690) byte +0x78; scripts OR a character bit into the value read by 0x58257ED08C62A66A (wave 3 _GET_LOCAL_TERRITORY_FLAG) and write it back, or clear it to 0: a per-character mask; must sort LOCKON..MATERIAL"
+ "estimate_evidence": "compound record lookup (142afa5f0) then byte +0x78 = value; scripts read it with 0x58257ED0, OR in a character bit (or clear bit 0) and write it back; cleared with 0xBA22(c,0) on reset"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3CE0E8AFED6E86CE
-void RESET_PLAYER_ARREST_STATE(Entity p0);
+void RESET_PLAYER_ARREST_STATE(Ped p0);
 ```
 
 ## Parameters

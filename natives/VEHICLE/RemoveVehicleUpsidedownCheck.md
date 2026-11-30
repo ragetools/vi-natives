@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x90DCE48DDC4A0657
-void REMOVE_VEHICLE_UPSIDEDOWN_CHECK(Entity p0);
+void REMOVE_VEHICLE_UPSIDEDOWN_CHECK(Vehicle p0);
 ```
 
 ## Parameters

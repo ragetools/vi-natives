@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x57AB07049545284F
-BOOL _IS_WEAPON_NON_LETHAL(unsigned int p0);
+BOOL _IS_WEAPON_NON_LETHAL(Hash p0);
 ```
 
 ## Parameters

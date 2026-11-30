@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB97496400434A90C
-void _SET_PED_INFINITE_AMMO_ALL_WEAPONS(Entity p0, BOOL p1);
+void _SET_PED_INFINITE_AMMO_ALL_WEAPONS(Ped p0, BOOL p1);
 ```
 
 ## Parameters

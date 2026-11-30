@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEE449C98F1661C40
-BOOL GET_PED_IS_GRAPPLING(Entity p0);
+BOOL GET_PED_IS_GRAPPLING(Ped p0);
 ```
 
 ## Parameters

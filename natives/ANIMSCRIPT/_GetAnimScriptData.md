@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xC4B8BF0E06733F78
-Any _GET_ANIM_SCRIPT_DATA(unsigned int p0, BOOL p1);
+Any _GET_ANIM_SCRIPT_DATA(Hash p0, BOOL p1);
 ```
 
 ## Parameters

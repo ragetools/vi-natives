@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x045C4FA1175DA798
-BOOL SET_CONTROL_VALUE_NEXT_FRAME(int p0, unsigned int p1, float p2);
+BOOL SET_CONTROL_VALUE_NEXT_FRAME(int p0, Hash p1, float p2);
 ```
 
 ## Parameters

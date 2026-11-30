@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x972F65B47FA3C102
-Any _ADD_EVENT_LISTENER(Any* p0, Any p1);
+Any _ADD_EVENT_LISTENER(Any p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ Any _ADD_EVENT_LISTENER(Any* p0, Any p1);
  "return_cells": 1,
  "estimate": "MISC::_ADD_EVENT_LISTENER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (object, System.Delegate) -> handle: FUN_140976e30 -> FUN_140976e40(delegate, object); one program (0xED6778B1) stores the result after building a delegate on a class method; no bracket (handler 0x3ED6EC0 has no named neighbour); word from the model"
+ "estimate_evidence": "140976E30 allocates a listener from pool 0x1498FA980 binding a script delegate to an object (same machinery as ANIMSCRIPT blackboard listeners) and returns it; scripts store the result after building a delegate on a class method."
 }
 ```

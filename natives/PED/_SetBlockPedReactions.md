@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB60F8316E79B116D
-void _SET_BLOCK_PED_REACTIONS(Entity p0, BOOL p1);
+void _SET_BLOCK_PED_REACTIONS(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_BLOCK_PED_REACTIONS(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "PED::_SET_BLOCK_PED_REACTIONS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, bool) -> 144be39c0: mood/personality component 144fa1860 +0xE68 bit 54 = bool; clubvideo sets it with _SET_PED_PERSONALITY, billionairepickup clears it with combat attributes; SET_BLOCK_ < SET_BLOCKING; reaction noun is the estimate's"
+ "estimate_evidence": "(ped,bool) -> 144be39c0: mood/personality component 144fa1860 +0xE68 bit 54 = bool; clubvideo sets it with _SET_PED_PERSONALITY, billionairepickup clears it with combat attributes"
 }
 ```

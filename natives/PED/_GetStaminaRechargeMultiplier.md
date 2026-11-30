@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x09CB540F1897814D
-float _GET_STAMINA_RECHARGE_MULTIPLIER(Entity p0);
+float _GET_STAMINA_RECHARGE_MULTIPLIER(Ped p0);
 ```
 
 ## Parameters

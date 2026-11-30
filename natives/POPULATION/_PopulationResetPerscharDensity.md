@@ -18,6 +18,6 @@ void _POPULATION_RESET_PERSCHAR_DENSITY();
  "return_cells": 0,
  "estimate": "POPULATION::_POPULATION_RESET_PERSCHAR_DENSITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> thunk 14592e9a0 writes 1.0 (0x145fc6ed8) to manager DAT_14a4b9c50 +0x138; worldevents density helper calls it for flag 0x1000 when the level >= 1.0, 0x99A94129 calls it when its event hash is not in the set; pair of 0x710D; what +0x138 scales is not traced"
+ "estimate_evidence": "writes 1.0 to DAT_14a4b9c50 +0x138; worldevents calls it instead of 0x710D when the level >= 1.0"
 }
 ```

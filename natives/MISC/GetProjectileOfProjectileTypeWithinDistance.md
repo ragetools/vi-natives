@@ -6,7 +6,7 @@ confidence: rage.tools context+layout+scripthook-vi
 
 ```c
 // 0x9EFA59526A876795
-BOOL GET_PROJECTILE_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Entity p0, unsigned int p1, float p2, Any* p3, Any* p4, BOOL p5, BOOL p6);
+BOOL GET_PROJECTILE_OF_PROJECTILE_TYPE_WITHIN_DISTANCE(Ped p0, Hash p1, float p2, Vector3* p3, Any* p4, BOOL p5, BOOL p6);
 ```
 
 ## Parameters

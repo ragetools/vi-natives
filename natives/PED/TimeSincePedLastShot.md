@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x38D4FA96D7A2C93A
-float TIME_SINCE_PED_LAST_SHOT(Entity p0);
+float TIME_SINCE_PED_LAST_SHOT(Ped p0);
 ```
 
 ## Parameters

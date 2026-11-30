@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5E5F5D677AF55278
-unsigned int _GET_LOADED_ROBBERY_SITE_COUNT();
+Hash _GET_LOADED_ROBBERY_SITE_COUNT();
 ```
 
 ## Return value

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x716F71EAC14E0161
-void TASK_COWER(Entity p0, int p1, Entity p2, int p3);
+void TASK_COWER(Ped p0, int p1, Ped p2, int p3);
 ```
 
 ## Parameters

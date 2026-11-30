@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF043FD1068E2C789
-void SET_PED_KEEP_TASK(Entity p0, BOOL p1);
+void SET_PED_KEEP_TASK(Ped p0, BOOL p1);
 ```
 
 ## Parameters

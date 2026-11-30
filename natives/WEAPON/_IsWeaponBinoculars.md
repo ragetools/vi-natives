@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x895EAD2037ACDCF1
-BOOL _IS_WEAPON_BINOCULARS(unsigned int p0);
+BOOL _IS_WEAPON_BINOCULARS(Hash p0);
 ```
 
 ## Parameters

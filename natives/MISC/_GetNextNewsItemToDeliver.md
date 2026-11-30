@@ -23,6 +23,6 @@ int _GET_NEXT_NEWS_ITEM_TO_DELIVER(Entity p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_NEXT_NEWS_ITEM_TO_DELIVER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (array 2 cells) -> hash: 142f74ff0 walks DAT_1492dfbe8 entries skipping the hashes already in the script array; shared.cs calls it when _0xC214 (clock moment passed) fires, hands the hash to the 0xDE4A owner type, then re-arms the moment 36..84 h later; sibling of 0xA536 over the other table"
+ "estimate_evidence": "Takes a 2-cell script array; picks a random start in DAT_1492dfbe8's SwissTable and returns the first enabled entry (+0x38 == 1) not already in the array. shared.cs calls it on a timer and hands the hash on."
 }
 ```

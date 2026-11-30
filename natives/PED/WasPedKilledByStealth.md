@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x588E4FFF067FF55E
-BOOL WAS_PED_KILLED_BY_STEALTH(Entity p0);
+BOOL WAS_PED_KILLED_BY_STEALTH(Ped p0);
 ```
 
 ## Parameters

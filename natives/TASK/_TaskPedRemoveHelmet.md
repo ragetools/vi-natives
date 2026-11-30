@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x03660B6150CC4169
-BOOL _TASK_PED_REMOVE_HELMET(Entity p0, BOOL p1, BOOL p2, int p3, BOOL p4);
+BOOL _TASK_PED_REMOVE_HELMET(Ped p0, BOOL p1, BOOL p2, int p3, BOOL p4);
 ```
 
 ## Parameters

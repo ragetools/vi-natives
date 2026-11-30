@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5DBFBFC6CB70DEE3
-int NAVMESH_REQUEST_PATH(Entity p0, Vector3 p1, Vector3 p2, int p3);
+int NAVMESH_REQUEST_PATH(Ped p0, Vector3 p1, Vector3 p2, int p3);
 ```
 
 ## Parameters

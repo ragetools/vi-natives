@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x530F84B8F3334ACC
-BOOL _TAG_GET_TRANSFORM(int p0, int p1, Any* p2, Any* p3);
+BOOL _TAG_GET_TRANSFORM(int p0, int p1, Any p2, Any p3);
 ```
 
 ## Parameters

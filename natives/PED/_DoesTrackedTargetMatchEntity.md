@@ -24,6 +24,6 @@ BOOL _DOES_TRACKED_TARGET_MATCH_ENTITY(Entity p0, Entity p1);
  "return_cells": 1,
  "estimate": "PED::_DOES_TRACKED_TARGET_MATCH_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, entity) -> bool: ped comp FUN_144f20050, FUN_144ffa120(comp, entity) finds the entity's entry, true when byte +0x204 == 1; called with the player and a mission entity; sorts after _DOES_THREAD_OWN_PERSCHAR, before ENABLE_CONTROL_ACTION"
+ "estimate_evidence": "ped targeting comp FUN_144f20050, finds entity's entry via the function CAN_PED_SEE_PED_CACHED uses, true when entry byte +0x204 == 1; scripts call with ped/player pairs beside CAN_PED_SEE_PED_CACHED"
 }
 ```

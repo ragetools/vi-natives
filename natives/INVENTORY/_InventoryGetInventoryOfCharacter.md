@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE31904351FEC1B2A
-int _INVENTORY_GET_INVENTORY_OF_CHARACTER(unsigned int p0);
+int _INVENTORY_GET_INVENTORY_OF_CHARACTER(Hash p0);
 ```
 
 ## Parameters

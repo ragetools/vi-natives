@@ -18,6 +18,6 @@ void _CANCEL_POPULATION_SUPPRESSION_ZONE();
  "return_cells": 0,
  "estimate": "POPULATION::_CANCEL_POPULATION_SUPPRESSION_ZONE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): zeroes 0x149e25664 (countdown) and 0x149e25668 (radius) of the zone timer FUN_1413b64b0 cancels when the player leaves the radius around 0x149274000 (set by FUN_1456db0a0); always called right after 0x3940"
+ "estimate_evidence": "(): zeroes 0x149E25664 (countdown) and 0x149E25668 (radius) of the zone timer cancelled when the player leaves the radius; always called right after 0x3940 in the same resets; sorts after it"
 }
 ```

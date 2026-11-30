@@ -1,17 +1,17 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_LIGHT_SHADOWS_ENABLED
 
 ```c
 // 0xFD87F42BFDE69021
-void _SET_LIGHT_SHADOWS_ENABLED(int p0, BOOL p1);
+void _SET_LIGHT_SHADOWS_ENABLED(int light, BOOL toggle);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **light**:
+* **toggle**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_LIGHT_SHADOWS_ENABLED(int p0, BOOL p1);
  "calls": 3,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "GRAPHICS::_SET_LIGHT_SHADOWS_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (light,bool) -> FUN_144512360: entry byte +0x42, dirty +0x81; property unknown, name sorts between POSITION and TANGENT"
+ "evidence": "(light,bool) -> FUN_144512360: light entry byte +0x42, dirty +0x81; flag meaning guessed, name sorts between _SET_LIGHT_POSITION and _SET_LIGHT_TANGENT | third blind reading agrees: _SET_LIGHT_SHADOWS_ENABLED"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x96E960A6566F49B5
-BOOL _DOES_PED_MATCH_OUTFIT_CONDITION(Entity p0, int p1);
+BOOL _DOES_PED_MATCH_OUTFIT_CONDITION(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _DOES_PED_MATCH_OUTFIT_CONDITION(Entity p0, int p1);
  "return_cells": 1,
  "estimate": "PED::_DOES_PED_MATCH_OUTFIT_CONDITION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped + hash -> 140fa2820: hash looked up in sorted 0x30-byte table DAT_14ab569e0 (outfit manager 145c7c9d0); a perschar ped (component +0x58 valid in DAT_14aae3b70) forwards to 0x99AD's core 1427a3dc0, otherwise 1402255d0 on appearance component 7; literals 0xF263EEE5, 0x434FA23F shared with 0x99AD; what the condition hashes mean is unknown"
+ "estimate_evidence": "resolves ped, binary-searches the 0x30-byte outfit condition table 0x14ab569e0 for the hash and checks the ped appearance against it (perschar peds forward to 0x99AD1AF85893C271's path); scripts test 0x434FA23F/0x9D84E0AF"
 }
 ```

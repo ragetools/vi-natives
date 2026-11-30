@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x644FAD83099BCA80
-void _SET_VEHICLE_CAN_PULL_OVER(Entity p0, BOOL p1);
+void _SET_VEHICLE_CAN_PULL_OVER(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_VEHICLE_CAN_PULL_OVER(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_VEHICLE_CAN_PULL_OVER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> 144a9e810: driver AI component 0x30011 (144e24670) +0x14 bit 24 = bool, notify 0x38; callers set 1 beside TASK_VEHICLE_DRIVE_WANDER and drive sequences; bracket SET_VEHICLE_CAN_LEAK_PETROL..SET_VEHICLE_DAMAGE_SCALES"
+ "estimate_evidence": "Driver-AI component (index 0x11) flags +0x14 bit 24 = bool with change notify 0x38; set 1 after TASK_VEHICLE_DRIVE_TO_DESTINATION sequences and beside SET_TRANSPORT_CONFIG_FLAG; exact behaviour unknown"
 }
 ```

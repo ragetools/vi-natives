@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB18F2271E4EB8ABE
-void TASK_FOLLOW_PAVEMENT_TO_COORD(Entity p0, Any p1, Any p2, Any p3, Any p4);
+void TASK_FOLLOW_PAVEMENT_TO_COORD(Ped p0, Any p1, Any p2, Any p3, Any* p4);
 ```
 
 ## Parameters

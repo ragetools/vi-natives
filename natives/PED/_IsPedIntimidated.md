@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x47C1D415A88864AA
-BOOL _IS_PED_INTIMIDATED(Entity p0);
+BOOL _IS_PED_INTIMIDATED(Ped p0);
 ```
 
 ## Parameters

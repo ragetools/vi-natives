@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x439300A7595560A9
-BOOL _INVENTORY_USE_MISSION_INVENTORY(BOOL p0, Any* p1, Any* p2);
+BOOL _INVENTORY_USE_MISSION_INVENTORY(BOOL p0, Any* p1, BOOL p2);
 ```
 
 ## Parameters

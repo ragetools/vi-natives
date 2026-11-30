@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x88C97E5E37D82C5F
-void _SET_WANTED_LEVEL_FOR_PED(Entity p0, int p1);
+void _SET_WANTED_LEVEL_FOR_PED(Ped p0, int p1);
 ```
 
 ## Parameters

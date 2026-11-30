@@ -1,17 +1,17 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _WEAPON_GET_OBJECT_FROM_INVENTORY_ITEM
 
 ```c
 // 0x6C2584EC05513F56
-Entity _WEAPON_GET_OBJECT_FROM_INVENTORY_ITEM(int p0, Any* p1);
+Entity _WEAPON_GET_OBJECT_FROM_INVENTORY_ITEM(int inventoryId, Any* itemGuid);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **inventoryId**:
+* **itemGuid**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ Entity _WEAPON_GET_OBJECT_FROM_INVENTORY_ITEM(int p0, Any* p1);
  "calls": 4,
  "arg_cells": 2,
  "return_cells": 2,
- "estimate": "WEAPON::_WEAPON_GET_OBJECT_FROM_INVENTORY_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventory id, item guid*) -> entity: 140b44d50(DAT_14a922bd8, id) record +0x130 is the owner ped, its component map +0x58 is searched for the item guid, else objects whose +0x2010 guid matches are scanned; returns a handle (1402a6520); the id comes from _INVENTORY_GET_INVENTORY_ID_FROM_PED; sorts after _UPDATE_OUTFIT_COLLECTION_ITEM and before 0xB5AD; the WEAPON word is not proven"
+ "evidence": "Inventory id -> registry 0x14A922BD8 -> owner +0x130 (type 3); looks the 16-byte guid up in its weapon component, else scans the object pool for +0x2010 == guid; returns the entity. Scripts pass _INVENTORY_GET_INVENTORY_ID_FROM_PED and break fragments of it. Region tail after UPDATE_*. | adjudicated (A)"
 }
 ```

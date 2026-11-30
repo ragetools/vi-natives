@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD5FD8059A5ADD7F7
-int _ADD_DECAL_WITH_PARAMS(Any* p0);
+int _ADD_DECAL_WITH_PARAMS(Any p0);
 ```
 
 ## Parameters

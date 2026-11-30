@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x528B413D75A2E3E8
-void _STOP_FOLLOW_VEHICLE_OFFSET(Entity p0);
+void _STOP_FOLLOW_VEHICLE_OFFSET(Vehicle p0);
 ```
 
 ## Parameters
@@ -22,7 +22,7 @@ void _STOP_FOLLOW_VEHICLE_OFFSET(Entity p0);
  "return_cells": 0,
  "estimate": "VEHICLE::_STOP_FOLLOW_VEHICLE_OFFSET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> 144a9a850: same task lookup 144a11ba0 (engine task 0x224..0x226 by vehicle type) then 144a11b90 ends it; airportheistfinale calls it before re-issuing 0xBD34 with new values and at cleanup with CLEAR_PED_TASKS/_CLEAR_VEHICLE_TASKS; pairs with 0xBD34",
+ "estimate_evidence": "Same engine-task lookup as 0xBD34 (task 0x224..0x226 by vehicle type) and writes 0x1ffff (no target) into its +600; airportheistfinale calls it before re-issuing 0xBD34 and before _CLEAR_VEHICLE_TASKS.",
  "scripthook_vi_guess": "STOP_PLAYBACK_RECORDED_VEHICLE",
  "scripthook_vi_confidence": "inferred-medium"
 }

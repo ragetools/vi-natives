@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3C57127C15FAD15A
-void _CLEAR_INPUT_STATE_OVERRIDE(unsigned int p0);
+void _CLEAR_INPUT_STATE_OVERRIDE(Hash p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _CLEAR_INPUT_STATE_OVERRIDE(unsigned int p0);
  "return_cells": 0,
  "estimate": "PAD::_CLEAR_INPUT_STATE_OVERRIDE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) looks up the registry DAT_14ab77b90 (input-action/layer map that FUN_1436e9720 reads sticks 0x165/0x166 through) and, for entry kind +0x19 == 1, zeroes +0x18; setter 0x5E0E983A5EDC26DE sorts in SET_INPUT_EXCLUSIVE..SET_PED_ACCURACY, so the shared stem lies in (INPUT_EXCLUSIVE, PED_ACCURACY); here after CLEAR_FLOATING_HELP; STATE_OVERRIDE guessed"
+ "estimate_evidence": "(hash): looks the hash up in the input registry 14ab77b90 and, for an entry of kind +0x19 == 1, zeroes its active byte +0x18; 110 calls, often right after the control-request release 0xB02B"
 }
 ```

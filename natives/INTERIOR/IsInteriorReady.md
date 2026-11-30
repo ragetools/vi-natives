@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2BA240376BEA9F2D
-BOOL IS_INTERIOR_READY(int p0);
+BOOL IS_INTERIOR_READY(Interior p0);
 ```
 
 ## Parameters

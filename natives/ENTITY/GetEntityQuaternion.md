@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x2EDAE1E0ED4ED0A7
-void GET_ENTITY_QUATERNION(Entity p0, Any* p1, Any* p2, Any* p3, Any* p4);
+void GET_ENTITY_QUATERNION(Vector3 p0, Vector3* p1, float* p2, float* p3, float* p4);
 ```
 
 ## Parameters

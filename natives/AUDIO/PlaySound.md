@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x2DD645A598C57886
-void PLAY_SOUND(Entity p0, Vector3 p1, BOOL p2, BOOL p3);
+void PLAY_SOUND(Ped p0, Vector3 p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

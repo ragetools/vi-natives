@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4DAD90609788D24D
-BOOL IS_ANY_HOSTILE_PED_NEAR_POINT(Entity p0, Vector3 p1, float p2);
+BOOL IS_ANY_HOSTILE_PED_NEAR_POINT(Ped p0, Vector3 p1, float p2);
 ```
 
 ## Parameters

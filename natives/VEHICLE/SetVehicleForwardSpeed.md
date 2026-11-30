@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x60ED09180606D50B
-void SET_VEHICLE_FORWARD_SPEED(Entity p0, float p1, BOOL p2);
+void SET_VEHICLE_FORWARD_SPEED(Vehicle p0, float p1, BOOL p2);
 ```
 
 ## Parameters

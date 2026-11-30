@@ -1,27 +1,26 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+aliases: ["_SET_STATIC_AUDIO_VARIABLE"]
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_SOUND_GLOBAL_VARIABLE
 
 ```c
-// 0x1D82BA756DD3D2ED
-void _SET_SOUND_GLOBAL_VARIABLE(int p0, int p1);
+// 0x449EEE1BC16C2223
+void _SET_SOUND_GLOBAL_VARIABLE(Hash variableName, float value);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **variableName**:
+* **value**:
 
 ## Research
 ```json
 {
- "rva": "0x04BF9490",
- "calls": 2,
+ "rva": "0x04BF94E0",
+ "calls": 5,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "AUDIO::_SET_SOUND_GLOBAL_VARIABLE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, value bits as float) -> 145213d30(hash, value, 0): global hash -> value table (DAT_14aa31a28/48, read by 144f22cb0 from 40 places); the core of 449E; sorts SET_SIREN_WITH_NO_DRIVER < x < 449E"
+ "evidence": "(hash, float) -> same global variable table as 1D82 (145213d60, 14aa31a28/48), value read as float; clubvideo passes 0x2461767B with a lerped amount each frame and 0 at cleanup | third blind reading agrees: _SET_SOUND_GLOBAL_VARIABLE"
 }
 ```

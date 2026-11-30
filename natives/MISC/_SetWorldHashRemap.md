@@ -22,6 +22,6 @@ void _SET_WORLD_HASH_REMAP(int p0, int p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_WORLD_HASH_REMAP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash a, hash b): 0x143cdc6b0, when a != b, inserts a into map 0x149e25450 (beside the location table) and stores b as its value; scripts pass (record hash, value) and (p1, 0xFDE509DAE3D96C66(guid)); placeholder name"
+ "estimate_evidence": "(hash a, hash b): when a != b inserts a into map 0x149e25450 (beside the content-location tables) with value b; scripts pass (location hash, discoverable string hash) and (location, name hash of a Guid)."
 }
 ```

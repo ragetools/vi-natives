@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCC88631CFFBC6758
-void _BRING_VEHICLE_TO_HALT_MS(Entity p0, float p1, int p2, BOOL p3, BOOL p4);
+void _BRING_VEHICLE_TO_HALT_MS(Vehicle p0, float p1, int p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

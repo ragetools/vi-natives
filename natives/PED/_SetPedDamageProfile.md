@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC1ADE66288E969C9
-void _SET_PED_DAMAGE_PROFILE(Entity p0, unsigned int p1);
+void _SET_PED_DAMAGE_PROFILE(Ped p0, Hash p1);
 ```
 
 ## Parameters

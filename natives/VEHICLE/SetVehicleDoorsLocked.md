@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF8A2AA2669087595
-void SET_VEHICLE_DOORS_LOCKED(Entity p0, int p1);
+void SET_VEHICLE_DOORS_LOCKED(Vehicle p0, int p1);
 ```
 
 ## Parameters

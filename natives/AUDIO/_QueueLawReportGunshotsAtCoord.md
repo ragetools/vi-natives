@@ -23,6 +23,6 @@ BOOL _QUEUE_LAW_REPORT_GUNSHOTS_AT_COORD(Vector3 p0);
  "return_cells": 1,
  "estimate": "AUDIO::_QUEUE_LAW_REPORT_GUNSHOTS_AT_COORD",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (coords) -> bool: non-zero vector -> 14246bf40 report -> 140365c60; scripts call it with the player's coords right after LAW._REPORT_CRIME and before _SET_CUSTOM_LAW_DISPATCH_RESPONSE; 'gunshots' is a guess"
+ "estimate_evidence": "non-zero coords -> 14246bf40 report record -> 140365c60 queue; scripts call it with the player's coords right after LAW._REPORT_CRIME"
 }
 ```

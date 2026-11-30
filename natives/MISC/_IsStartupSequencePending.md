@@ -20,6 +20,6 @@ BOOL _IS_STARTUP_SEQUENCE_PENDING();
  "return_cells": 1,
  "estimate": "MISC::_IS_STARTUP_SEQUENCE_PENDING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: returns the byte 0x1498f84aa, set by 1421b6e20 while the state 0x1471275f8 waits in step 1 and cleared at step 2; 142f5a3d0 refuses while it is set; used next to SET_GAME_PAUSED"
+ "estimate_evidence": "Returns the byte 0x1498F84AA, set while a startup state machine waits in step 1 and cleared at step 2; scripts skip their work while it is true."
 }
 ```

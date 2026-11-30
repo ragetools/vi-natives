@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CAN_PED_PICK_UP_ITEM
 
 ```c
 // 0x886750AC410F0141
-BOOL _CAN_PED_PICK_UP_ITEM(Entity p0, Any p1);
+BOOL _CAN_PED_PICK_UP_ITEM(Ped p0, Any item);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **item**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _CAN_PED_PICK_UP_ITEM(Entity p0, Any p1);
  "calls": 2,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PED::_CAN_PED_PICK_UP_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, i64 item key) -> bool: 144beeef0: 140a35100(DAT_14ab7f988, key) then the same 144beef50 test; scripts pass inventory item keys such as 0xCC8B2EC5037E818D beside CREATE_ITEMSET and FIND_ALL_ATTACHED_CARRIABLE_ENTITIES"
+ "evidence": "64-bit item key -> carriable definition in DAT_14ab7f988 (140a35100), then the 144beef50 can-carry test; scripts pass inventory item keys such as 0xCC8B2EC5037E818D for the player | blind second reading: _CAN_PED_PICK_UP_CARRIABLE"
 }
 ```

@@ -1,12 +1,12 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_PARTNER_PLAYER_PED
 
 ```c
 // 0x105DBD64EA6217F7
-void _SET_PARTNER_PLAYER_PED(Entity p0);
+void _SET_PARTNER_PLAYER_PED(Ped p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _SET_PARTNER_PLAYER_PED(Entity p0);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "PLAYER::_SET_PARTNER_PLAYER_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> FUN_144511ab0: FUN_145506990() (player manager +0x158) +0x18 = ped, i.e. manager +0x170; story000 passes the perschar ped (_GET_PERSCHAR_PED_INDEX) or null at cleanup; that it is the partner ped is inferred from the neighbours"
+ "evidence": "(ped) -> FUN_144511ab0: player manager (+0x158 object) +0x18 = ped; story000 passes the perschar ped or null at cleanup; follows _SET_PARTNER_PLAYER_CHARACTER_HASH | third blind reading agrees: _SET_PARTNER_PLAYER_PED"
 }
 ```

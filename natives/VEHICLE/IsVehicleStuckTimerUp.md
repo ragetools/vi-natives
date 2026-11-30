@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6C6AFC3AE54568AC
-BOOL IS_VEHICLE_STUCK_TIMER_UP(Entity p0, int p1, int p2);
+BOOL IS_VEHICLE_STUCK_TIMER_UP(Vehicle p0, int p1, int p2);
 ```
 
 ## Parameters

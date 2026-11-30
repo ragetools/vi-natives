@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4A36708A59FA5270
-void _RESET_SPECIFIC_PERSCHAR_DIRT_ZONES(int p0, Any* p1);
+void _RESET_SPECIFIC_PERSCHAR_DIRT_ZONES(int p0, Any p1);
 ```
 
 ## Parameters

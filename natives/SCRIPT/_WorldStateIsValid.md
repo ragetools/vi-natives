@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB10C245BE06C34AA
-BOOL _WORLD_STATE_IS_VALID(unsigned int p0);
+BOOL _WORLD_STATE_IS_VALID(Hash p0);
 ```
 
 ## Parameters

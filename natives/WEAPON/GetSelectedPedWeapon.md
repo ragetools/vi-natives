@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xA8FED2547BDA3A0F
-unsigned int GET_SELECTED_PED_WEAPON(Entity p0);
+Hash GET_SELECTED_PED_WEAPON(Ped p0);
 ```
 
 ## Parameters

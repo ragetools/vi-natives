@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xAB0564C417F0A05F
-unsigned int GET_AMBIENT_VOICE_NAME_HASH(Entity p0);
+Hash GET_AMBIENT_VOICE_NAME_HASH(Ped p0);
 ```
 
 ## Parameters

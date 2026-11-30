@@ -21,6 +21,6 @@ void _TOGGLE_GAME_MODE_STATE(BOOL p0);
  "return_cells": 0,
  "estimate": "PLAYER::_TOGGLE_GAME_MODE_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> thunk_FUN_1428eadb0 -> FUN_1428eadc0(DAT_147b943c8, bool); gamemodes only, values 0 or a stored byte; no decompile (Ghidra I/O errors) and no consumer read; sorts STOP_PLAYER_TELEPORT..UNLATCH_OBJECT_JOINT; guess"
+ "estimate_evidence": "FUN_14450f5a0: writes toggle to byte +0x17a of singleton 0x147b943c8 (read back by 0x81CF99FFBB51FFFD); on true saves global 0x148528166 into +0x17b and sets it. gamemodes.cs toggles it when its state differs; meaning of the state unknown."
 }
 ```

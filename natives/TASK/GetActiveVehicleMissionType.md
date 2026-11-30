@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1A12B354ACB51459
-unsigned int GET_ACTIVE_VEHICLE_MISSION_TYPE(Entity p0);
+Hash GET_ACTIVE_VEHICLE_MISSION_TYPE(Vehicle p0);
 ```
 
 ## Parameters

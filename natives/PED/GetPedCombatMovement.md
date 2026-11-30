@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x03514C0A2156DBED
-int GET_PED_COMBAT_MOVEMENT(Entity p0);
+int GET_PED_COMBAT_MOVEMENT(Ped p0);
 ```
 
 ## Parameters

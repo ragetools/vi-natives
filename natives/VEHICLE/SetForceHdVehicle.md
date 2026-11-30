@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xEDCA3A43F7A24C2B
-void SET_FORCE_HD_VEHICLE(Entity p0, BOOL p1);
+void SET_FORCE_HD_VEHICLE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

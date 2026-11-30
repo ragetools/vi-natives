@@ -1,20 +1,20 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-medium
 ---
 ## _INSTRUCT_ELEVATOR_TO_GO_TO_FLOOR
 
 ```c
 // 0x5C92280F8C31EFBB
-void _INSTRUCT_ELEVATOR_TO_GO_TO_FLOOR(int p0, int p1, BOOL p2, float p3, int p4);
+void _INSTRUCT_ELEVATOR_TO_GO_TO_FLOOR(int elevator, Hash requester, BOOL toggle, float duration, int floor);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
-* **p3**:
-* **p4**:
+* **elevator**:
+* **requester**:
+* **toggle**:
+* **duration**:
+* **floor**:
 
 ## Research
 ```json
@@ -23,6 +23,7 @@ void _INSTRUCT_ELEVATOR_TO_GO_TO_FLOOR(int p0, int p1, BOOL p2, float p3, int p4
  "calls": 324,
  "arg_cells": 5,
  "return_cells": 0,
+ "evidence": "143c1e470: request type 3 into the elevator request list; floor -1 picks the floor nearest the requester; scripts call (elevator, script, 1, -1.0, -1) then _GET_CAR_ENTITY_OF_ELEVATOR.",
  "estimate": "MISC::_INSTRUCT_ELEVATOR_TO_GO_TO_FLOOR",
  "estimate_confidence": "low",
  "estimate_evidence": "confidence:low: unchanged: request type 3; most calls are (elevator, owner, 1, -1.0, floor or -1 = nearest floor to the requester's position)"

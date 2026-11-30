@@ -23,6 +23,6 @@ int _JUNCTION_GET_LIGHT_STATE_AT_COORDS(Vector3 p0);
  "return_cells": 1,
  "estimate": "PATH::_JUNCTION_GET_LIGHT_STATE_AT_COORDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (coords) -> int; 14446c6f0: 144ed8850(coords, 2500.0, 0), the same junction search the junction-id native uses, returns junction +0x754; backseatholdup extends a timer when > 0; the field meaning is a guess"
+ "estimate_evidence": "14446c6f0: 144ed8850(coords, 2500.0, 0), the junction search the junction natives use, returns junction +0x754; backseatholdup extends a timer when > 0; sorts after _JUNCTION_GET_ENTRANCE_INFO; field meaning is a guess"
 }
 ```

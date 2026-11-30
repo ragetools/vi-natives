@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xAB0C12C0A0139DE5
-int _GET_DETECTED_ENTITIES(int p0, Any* p1);
+int _GET_DETECTED_ENTITIES(int p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ int _GET_DETECTED_ENTITIES(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_DETECTED_ENTITIES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (id, &array) -> count: 143b2a530(id, list) collects handles from table 0x1492e2900/0x1492e1d48 and 145a84e00 copies them to the script array; one call site after 0xE9287C410F231E23; noun a guess"
+ "estimate_evidence": "143ce2c90: 143b2a530 walks table 0x1492e2900 of pool handles, filters each by 143b2a720 and collects them, 145a84e00 copies the list to the script array and returns the count. gamemodes calls it with p0.f_58 and a ref array."
 }
 ```

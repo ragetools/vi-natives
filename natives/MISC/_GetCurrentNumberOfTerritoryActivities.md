@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3AD0964A4EA29E71
-unsigned int _GET_CURRENT_NUMBER_OF_TERRITORY_ACTIVITIES(int p0);
+Hash _GET_CURRENT_NUMBER_OF_TERRITORY_ACTIVITIES(int p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ unsigned int _GET_CURRENT_NUMBER_OF_TERRITORY_ACTIVITIES(int p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_CURRENT_NUMBER_OF_TERRITORY_ACTIVITIES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash) -> int: thunk 142afbea0 returns record +0x84 (142ace490), the word beside the active map's group count +0x80; scripts add it to the completed count (8FEF) to score compounds; bracket after _GET_CURRENT_NUMBER_OF_LOCAL_PHOTOS"
+ "estimate_evidence": "143c31370: swiss-table record (142ace480) dword +0x84, 0 when missing. shared.cs adds it to _GET_COMPOUND_NUM_COMPLETED_TASKS and state-flag bonuses to score a compound."
 }
 ```

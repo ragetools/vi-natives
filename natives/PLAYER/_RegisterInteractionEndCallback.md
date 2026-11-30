@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x40CFD84F380A3AC0
-void _REGISTER_INTERACTION_END_CALLBACK(int p0, Any p1);
+void _REGISTER_INTERACTION_END_CALLBACK(int p0, Any* p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF9BD99BB3DCD64FD
-Any TASK_ENTER_ANIM_SCENE(Entity p0, Any* p1);
+Any TASK_ENTER_ANIM_SCENE(Ped p0, AnimScene p1);
 ```
 
 ## Parameters

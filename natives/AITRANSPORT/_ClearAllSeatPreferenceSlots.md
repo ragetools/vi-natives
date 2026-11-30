@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x6DD87725A9C60415
-void _CLEAR_ALL_SEAT_PREFERENCE_SLOTS(Entity p0);
+void _CLEAR_ALL_SEAT_PREFERENCE_SLOTS(Ped p0);
 ```
 
 ## Parameters

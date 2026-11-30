@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4B3E1B3FD14BEF8D
-void GET_STREET_NAME_AT_COORD(Vector3 p0, Any* p1, Any* p2);
+void GET_STREET_NAME_AT_COORD(Vector3 p0, Hash* p1, Hash* p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9388A28D14C34CC7
-void RESET_MINIMAP_FOW(unsigned int p0);
+void RESET_MINIMAP_FOW(Hash p0);
 ```
 
 ## Parameters

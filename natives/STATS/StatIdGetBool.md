@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x518C0B70EE4A192D
-BOOL STAT_ID_GET_BOOL(Any* p0, Any* p1);
+BOOL STAT_ID_GET_BOOL(Any* p0, BOOL* p1);
 ```
 
 ## Parameters

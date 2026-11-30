@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1ACCEB7BC3D619F5
-void _MAKE_PED_DROP_ALL_WEAPONS(Entity p0, BOOL p1, BOOL p2);
+void _MAKE_PED_DROP_ALL_WEAPONS(Ped p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

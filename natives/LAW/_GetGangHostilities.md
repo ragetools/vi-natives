@@ -20,6 +20,6 @@ Any _GET_GANG_HOSTILITIES();
  "return_cells": 1,
  "estimate": "LAW::_GET_GANG_HOSTILITIES",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> script array (140aeb590, DAT_147bd1c8c elements) of every key of the faction-record table DAT_147bd1c88/90, filled by 1453c7f30; the only caller loops it calling 0x9DE5 per key; GANG/HOSTILITY are guesses forced to sort after GALLERY and before 0xD792"
+ "estimate_evidence": "143c2f6d0: script array (140aeb590) sized by 0x147bd1c8c with every key of the faction-record table 0x147bd1c88/90; the only caller loops it calling 0x9DE5 (_GET_FACTION_HOSTILITY_TIME) per key."
 }
 ```

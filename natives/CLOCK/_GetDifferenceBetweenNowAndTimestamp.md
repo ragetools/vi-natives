@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB900CCD4D815908B
-void _GET_DIFFERENCE_BETWEEN_NOW_AND_TIMESTAMP(int p0, Any* p1, Any* p2, Any* p3, Entity p4, Any* p5);
+void _GET_DIFFERENCE_BETWEEN_NOW_AND_TIMESTAMP(int p0, Any p1, Any* p2, Any* p3, Entity p4, Any* p5);
 ```
 
 ## Parameters

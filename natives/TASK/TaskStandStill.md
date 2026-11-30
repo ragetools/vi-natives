@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x126CE6A66E641EC1
-void TASK_STAND_STILL(Entity p0, int p1);
+void TASK_STAND_STILL(Ped p0, int p1);
 ```
 
 ## Parameters

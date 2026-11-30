@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x73ECAFC5B85FCEBB
-BOOL DOES_VEHICLE_HAVE_WEAPONS(Entity p0);
+BOOL DOES_VEHICLE_HAVE_WEAPONS(Vehicle p0);
 ```
 
 ## Parameters

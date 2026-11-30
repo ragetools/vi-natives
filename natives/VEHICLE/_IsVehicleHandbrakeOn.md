@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x2BDACD959D4223F0
-BOOL _IS_VEHICLE_HANDBRAKE_ON(Entity p0);
+BOOL _IS_VEHICLE_HANDBRAKE_ON(Vehicle p0);
 ```
 
 ## Parameters

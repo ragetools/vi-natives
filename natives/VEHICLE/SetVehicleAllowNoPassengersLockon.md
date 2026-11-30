@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xBD1954EDD1219FC6
-void SET_VEHICLE_ALLOW_NO_PASSENGERS_LOCKON(Entity p0, BOOL p1);
+void SET_VEHICLE_ALLOW_NO_PASSENGERS_LOCKON(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

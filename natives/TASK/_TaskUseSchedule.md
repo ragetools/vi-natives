@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x71D00491649F6893
-void _TASK_USE_SCHEDULE(Entity p0, int p1, BOOL p2);
+void _TASK_USE_SCHEDULE(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

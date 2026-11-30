@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEFD72B9234D304F3
-void _SET_GUARD_ALERTNESS(Entity p0, int p1);
+void _SET_GUARD_ALERTNESS(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_GUARD_ALERTNESS(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "PED::_SET_GUARD_ALERTNESS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, int) -> 144be2d90: component 0xC blackboard (144e6e9f0) int key 0x9DE80C50 = value, flags 0x8000; lifeguardtower sets 2 after SET_PED_RELATIONSHIP_GROUP_HASH; between SET_GROUP_SEPARATION_RANGE and _SET_HEALTH_RECHARGE_MULTIPLIER; key name unknown"
+ "estimate_evidence": "Writes an int under key 0x9DE80C50 into the ped's blackboard (component 0xC +0x40, flags 0x8000) like _SET_PED_BLACKBOARD_INT; lifeguardtower sets 2 after SET_PED_RELATIONSHIP_GROUP_HASH."
 }
 ```

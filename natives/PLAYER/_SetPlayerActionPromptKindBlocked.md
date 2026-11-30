@@ -21,6 +21,6 @@ void _SET_PLAYER_ACTION_PROMPT_KIND_BLOCKED(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_KIND_BLOCKED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (index) -> FUN_1445112e0 sets the bit index in the player-action library bitset DAT_14a9b3e18+0x1adc; callers pass 0 and 2 (with SET_PED_CONFIG_FLAG 519)"
+ "estimate_evidence": "FUN_1445112e0 sets bit index in the interaction-library bitset (DAT_14a9b3e18 +0x1adc); callers pass 0, 1 and 2, once beside SET_PED_CONFIG_FLAG 519"
 }
 ```

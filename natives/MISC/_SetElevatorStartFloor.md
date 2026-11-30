@@ -22,6 +22,6 @@ void _SET_ELEVATOR_START_FLOOR(int p0, int p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_ELEVATOR_START_FLOOR",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 143c1cc40: same override record as 0xC40C: int field = arg, bytes 0..2 = 0; values -1 (clear), 0, 6; floor reading of the int is a guess"
+ "estimate_evidence": "143c1cc40 -> 142c11970: writes the int field of the elevator override record; scripts pass -1 (clear), 0, 6. The floor reading is a guess."
 }
 ```

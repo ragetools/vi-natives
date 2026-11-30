@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x82CBE33BD59EF411
-BOOL ITEMDATABASE_FILLOUT_ITEM_BY_NAME(unsigned int p0, Any* p1, int p2);
+BOOL ITEMDATABASE_FILLOUT_ITEM_BY_NAME(Hash p0, Any* p1, int p2);
 ```
 
 ## Parameters

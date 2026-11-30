@@ -1,17 +1,17 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_AMMO_TYPES_FOR_WEAPON_ITEM
 
 ```c
 // 0xCAFAF0FE05C5742D
-BOOL _GET_AMMO_TYPES_FOR_WEAPON_ITEM(int p0, Any* p1);
+BOOL _GET_AMMO_TYPES_FOR_WEAPON_ITEM(Hash itemHash, Any* outAmmoTypes);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **itemHash**:
+* **outAmmoTypes**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _GET_AMMO_TYPES_FOR_WEAPON_ITEM(int p0, Any* p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "WEAPON::_GET_AMMO_TYPES_FOR_WEAPON_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, &int[] out) -> bool: finds the hash in the item table DAT_14aae38b8 (+0x20 key, +0x19 valid), takes +0x28 -> 141899950 and copies the hashes (+0x28 -> +0x20) of its +0x110/+0x118 list, the ammo list shape 0xE779 indexes; a shared script uses out[0] as the ammo to give; 0x0333 is the same over table DAT_14a922f88"
+ "evidence": "Binary-searches the item table DAT_14aae38b8 for the hash (+0x20 key, +0x19 valid), takes its weapon info and copies the hashes (+0x28 -> +0x20) of its ammo list (+0x110, count +0x118) into the out array; returns true when found. | blind second reading: _GET_AMMO_TYPES_FOR_WEAPON"
 }
 ```

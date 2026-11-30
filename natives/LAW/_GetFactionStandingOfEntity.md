@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x1DF6322485C715F2
-unsigned int _GET_FACTION_STANDING_OF_ENTITY(Entity p0, int p1, Entity p2, BOOL p3);
+Hash _GET_FACTION_STANDING_OF_ENTITY(Entity p0, int p1, Entity p2, BOOL p3);
 ```
 
 ## Parameters
@@ -26,6 +26,6 @@ unsigned int _GET_FACTION_STANDING_OF_ENTITY(Entity p0, int p1, Entity p2, BOOL 
  "return_cells": 1,
  "estimate": "LAW::_GET_FACTION_STANDING_OF_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, faction hash, ped, bool) -> int via 14155a430/14155a4e0: faction component 144fc04a0 (as _GET_ENTITY_FACTION), lock 1492c73e8 (as 8E36), 142aef980. Called with \"law\" (result >= 5 tested) and 0x15EC0179"
+ "estimate_evidence": "14155a430: faction component (as _GET_ENTITY_FACTION) under lock 0x1492c73e8, looks up the ped's entry and 142aef980 returns a hash. Scripts pass PLAYER_PED_ID twice and compare to \"none\" or switch on it."
 }
 ```

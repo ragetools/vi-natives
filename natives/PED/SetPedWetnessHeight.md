@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2DA8E55FBB349BB8
-void SET_PED_WETNESS_HEIGHT(Entity p0, float p1);
+void SET_PED_WETNESS_HEIGHT(Ped p0, float p1);
 ```
 
 ## Parameters

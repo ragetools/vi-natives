@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x0A6AED2813CDC146
-unsigned int GET_PED_QUALITY(Entity p0);
+Hash GET_PED_QUALITY(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0F91BE31F8AE2B9E
-void _MODIFY_PLAYER_UI_PROMPT(int p0, unsigned int p1, int p2, BOOL p3);
+void _MODIFY_PLAYER_UI_PROMPT(int p0, Hash p1, int p2, BOOL p3);
 ```
 
 ## Parameters

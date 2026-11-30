@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x06D92CB2E2B94BE8
-BOOL IS_PED_ENTERING_ANY_TRANSPORT(Entity p0);
+BOOL IS_PED_ENTERING_ANY_TRANSPORT(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x1D1E7FC0A9F1892A
-void _UI_PROMPT_SET_ATTRIBUTE(int p0, int p1, BOOL p2);
+void _UI_PROMPT_SET_ATTRIBUTE(Prompt p0, int p1, BOOL p2);
 ```
 
 ## Parameters

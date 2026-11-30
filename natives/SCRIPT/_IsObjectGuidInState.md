@@ -24,6 +24,6 @@ BOOL _IS_OBJECT_GUID_IN_STATE(Entity p0, int p1);
  "return_cells": 1,
  "estimate": "SCRIPT::_IS_OBJECT_GUID_IN_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 16-byte GUID, int -> 14213bfa0 on GUID map DAT_14a922c08, a record state test; callers pass state 2 after 0xBDC5878F83A3A124(guid, 2, ...)"
+ "estimate_evidence": "Same GUID map DAT_14a922c08 lookup as 0xEADD, then a state test of the record for the int (14213bfa0); scripts call it with 2 after 0xBDC5878F(guid,2,...) and with 0 after CAN_PERSCHAR_OWNERSHIP_BE_CLAIMED, bailing when false."
 }
 ```

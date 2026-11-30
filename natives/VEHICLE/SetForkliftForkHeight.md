@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0xC4FFB93352332618
-void SET_FORKLIFT_FORK_HEIGHT(Entity p0, float p1);
+void SET_FORKLIFT_FORK_HEIGHT(Vehicle p0, float p1);
 ```
 
 ## Parameters

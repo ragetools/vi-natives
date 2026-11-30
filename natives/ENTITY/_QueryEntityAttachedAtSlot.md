@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD53C9847DDA58665
-BOOL _QUERY_ENTITY_ATTACHED_AT_SLOT(Entity p0, unsigned int p1, Any* p2);
+BOOL _QUERY_ENTITY_ATTACHED_AT_SLOT(Entity p0, Hash p1, Any* p2);
 ```
 
 ## Parameters

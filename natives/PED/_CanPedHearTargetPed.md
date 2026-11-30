@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x5C4FE9FEF1561534
-BOOL _CAN_PED_HEAR_TARGET_PED(Entity p0, Entity p1);
+BOOL _CAN_PED_HEAR_TARGET_PED(Ped p0, Ped p1);
 ```
 
 ## Parameters

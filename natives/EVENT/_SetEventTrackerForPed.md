@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC2C39DAF44E1BE22
-void _SET_EVENT_TRACKER_FOR_PED(Entity p0, int p1, int p2);
+void _SET_EVENT_TRACKER_FOR_PED(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

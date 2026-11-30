@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xA090BB4E508ADB54
-BOOL _GET_MODIFIER_KEYS_OF_OBJECT(Entity p0, Any* p1);
+BOOL _GET_MODIFIER_KEYS_OF_OBJECT(Object p0, Any* p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _GET_MODIFIER_KEYS_OF_OBJECT(Entity p0, Any* p1);
  "return_cells": 1,
  "estimate": "OBJECT::_GET_MODIFIER_KEYS_OF_OBJECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (CObject, &int[]) -> bool: object component 144eaa5c0, fills a script array from three lists; noun guessed"
+ "estimate_evidence": "CObject -> component (144eaa5c0) +0x1f08 data, copies the +0x20 hash of each list entry into the script array; scripts foreach the result; noun guessed"
 }
 ```

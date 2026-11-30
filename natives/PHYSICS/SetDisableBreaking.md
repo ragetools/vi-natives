@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9DF182A4A313E57B
-void SET_DISABLE_BREAKING(Entity p0, BOOL p1);
+void SET_DISABLE_BREAKING(Object p0, BOOL p1);
 ```
 
 ## Parameters

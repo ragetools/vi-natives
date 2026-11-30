@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x19FD7C058006B8CD
-void _REGISTER_INTERACTION_ON_TRIGGERED(int p0, Any p1);
+void _REGISTER_INTERACTION_ON_TRIGGERED(int p0, Any* p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xCAC66A344CAC8F2A
-void _SET_ITEM_INTERACTION_STATE(Entity p0, unsigned int p1, float p2);
+void _SET_ITEM_INTERACTION_STATE(Ped p0, Hash p1, float p2);
 ```
 
 ## Parameters

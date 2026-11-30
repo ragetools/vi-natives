@@ -22,6 +22,6 @@ void _SET_ENTITY_INTERACTION_STATE(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_ENTITY_INTERACTION_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, int): FUN_143c26b70 -> FUN_142ff2da0, component-0x22 family; scripts pass 1 or 2 next to 945A and _SET_ENTITY_INTERACTION_FLAGS (D2E2); sorts before 945A"
+ "estimate_evidence": "Dynamic entity: writes int +0x8b8 of component 0x22 (queued add when missing; 0 writes without creating). Scripts pass 1 or 2 right before 945A and the interaction flags setter (D2E2) on loot props."
 }
 ```

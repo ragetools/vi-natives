@@ -1,18 +1,18 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _RESET_STORED_PERSCHAR_OUTFIT
 
 ```c
 // 0xA70D7ED4A603BE28
-BOOL _RESET_STORED_PERSCHAR_OUTFIT(int p0, unsigned int p1, Any* p2);
+BOOL _RESET_STORED_PERSCHAR_OUTFIT(Hash perscharHash, Hash outfit, Any* outValue);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
-* **p2**:
+* **perscharHash**:
+* **outfit**:
+* **outValue**:
 
 ## Return value
 
@@ -23,8 +23,6 @@ BOOL _RESET_STORED_PERSCHAR_OUTFIT(int p0, unsigned int p1, Any* p2);
  "calls": 31,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "PERSCHAR::_RESET_STORED_PERSCHAR_OUTFIT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (perschar hash, outfit hash, &out) -> bool: FUN_143e97280 writes FUN_1427c3000's value to out, then FUN_1427c51f0 finds the collection handle stored for (perschar, outfit) (FUN_1427c30e0), removes it from the perschar record (FUN_1427c4bb0 on DAT_1478aba10, 0x948 records, outfit key check FUN_142778150) and frees the slot (FUN_141ad8a70, the pool _RELEASE_OUTFIT_COLLECTION frees); "
+ "evidence": "writes a default value to out, finds the collection stored for (perschar, outfit slot) (1427c30e0) and, if any, copies it back (1427c4bb0, shared with _COPY_OUTFIT_COLLECTION_TO_PERSCHAR_OUTFIT) and releases it; scripts loop over outfit slot hashes | blind second reading: _RESET_TO_PERSCHAR_OUTFIT"
 }
 ```

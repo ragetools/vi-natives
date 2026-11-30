@@ -1,16 +1,16 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _HALT_INTERACTION_GROUP
 
 ```c
 // 0xEE180F2C60D99935
-void _HALT_INTERACTION_GROUP(int p0);
+void _HALT_INTERACTION_GROUP(int interactionGroup);
 ```
 
 ## Parameters
-* **p0**:
+* **interactionGroup**:
 
 ## Research
 ```json
@@ -19,8 +19,6 @@ void _HALT_INTERACTION_GROUP(int p0);
  "calls": 2253,
  "arg_cells": 1,
  "return_cells": 0,
- "estimate": "PLAYER::_HALT_INTERACTION_GROUP",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction group): sets bit 1 of +0x148 (FUN_145e53e50); counterpart of 0x2BE0; verb invented, held by GRANT < HALT < HAS order"
+ "evidence": "(interaction group) -> sets bit 1 of group flags +0x148; counterpart of 0x2BE0; 2253 sites. Verb invented, held by the clear < set order before HAS_*. | third blind reading agrees: _HALT_INTERACTION_GROUP"
 }
 ```

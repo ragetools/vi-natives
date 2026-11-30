@@ -7,7 +7,7 @@ confidence: rage.tools listing
 
 ```c
 // 0xBE5AA4907B9D41DC
-void BREAK_ALL_OBJECT_FRAGMENT_BONES(Entity p0);
+void BREAK_ALL_OBJECT_FRAGMENT_BONES(Object p0);
 ```
 
 ## Parameters

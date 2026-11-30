@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x04745BDC452B1AF1
-int GET_OBJECT_TINT_INDEX(Entity p0);
+int GET_OBJECT_TINT_INDEX(Object p0);
 ```
 
 ## Parameters

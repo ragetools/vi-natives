@@ -23,6 +23,6 @@ BOOL _IS_SCRIPT_DIALOGUE_BANK_LOADED(int p0);
  "return_cells": 1,
  "estimate": "AUDIO::_IS_SCRIPT_DIALOGUE_BANK_LOADED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> bool: thunk_FUN_142f71d10 finds the hash at +0x18 in table DAT_147efe948 (0x28-byte entries, count DAT_147efe944) and returns byte +0x21; scripts call 0x214EBCB2 (x28: _REGISTER_SCRIPTED_DIALOGUE_BANK, low) on the same hash first; SCRIPT_ sorts below SCRIPTED_"
+ "estimate_evidence": "144c06470: finds the hash at +0x18 in table 147efe948 (0x28-byte entries) and returns byte +0x21; scripts call 0x214EBCB2(hash) (request) first and poll this; what the table holds is a guess"
 }
 ```

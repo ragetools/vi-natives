@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB1316A2A38AC79E8
-BOOL IS_WEAPON_SHOTGUN(unsigned int p0);
+BOOL IS_WEAPON_SHOTGUN(Hash p0);
 ```
 
 ## Parameters

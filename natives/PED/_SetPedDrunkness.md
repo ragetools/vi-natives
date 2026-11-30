@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA4FB052CBF9330AA
-void _SET_PED_DRUNKNESS(Entity p0, BOOL p1, float p2);
+void _SET_PED_DRUNKNESS(Ped p0, BOOL p1, float p2);
 ```
 
 ## Parameters

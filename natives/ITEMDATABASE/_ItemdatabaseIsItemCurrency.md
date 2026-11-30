@@ -23,6 +23,6 @@ BOOL _ITEMDATABASE_IS_ITEM_CURRENCY(int p0);
  "return_cells": 1,
  "estimate": "ITEMDATABASE::_ITEMDATABASE_IS_ITEM_CURRENCY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> a global flag (0x147453dbe bit 2) and the hash is one of 0x86C4F67D, 0x06210773, 0x38586BE1 (1433397d0), the same check the cost getters make; script passes 0x86C4F67D; sorts between _IS_INTRINSIC_ITEM and _IS_KEY_VALID"
+ "estimate_evidence": "(hash) -> a global feature flag set AND hash is one of 0x86C4F67D, 0x06210773, 0x38586BE1; the cost getters return nothing for the same check. Scripts skip such items and bail out for 0x86C4F67D."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCA84E292EA0B8CD3
-void _PED_SET_INTERACTED_WITH_PLAYER(Entity p0, int p1, int p2);
+void _PED_SET_INTERACTED_WITH_PLAYER(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

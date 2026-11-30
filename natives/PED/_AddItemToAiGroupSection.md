@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xEC9C32E731043EA8
-void _ADD_ITEM_TO_AI_GROUP_SECTION(Entity p0, Any p1, int p2);
+void _ADD_ITEM_TO_AI_GROUP_SECTION(Entity p0, Any* p1, int p2);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ void _ADD_ITEM_TO_AI_GROUP_SECTION(Entity p0, Any p1, int p2);
  "return_cells": 0,
  "estimate": "PED::_ADD_ITEM_TO_AI_GROUP_SECTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (group handle 2 cells, script object, section<4): 14599a920 resolves the group through the current script's object registry and appends an item built from the script object's type hash to section[idx] (group+0x1e0 + idx*0x290); the only list name in ADD_ENTITY_TO_AUDIO_MIX_GROUP..ADD_PED_TO_CONVERSATION near it, RDR2 ADD_FORMATION_LOCATION, does not fit; noun unsettled"
+ "estimate_evidence": "FUN_14599a920 resolves the group handle (same resolver as _REMOVE_MEMBER_FROM_AI_GROUP), requires section<4, builds an item from the script object's type hash (FUN_141a7be30 switch) and appends it (FUN_14599a9b0); 939 calls on handles from 0x9E922CE01563A2C8"
 }
 ```

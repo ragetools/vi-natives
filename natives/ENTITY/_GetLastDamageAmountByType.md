@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0576C0D444F18393
-float _GET_LAST_DAMAGE_AMOUNT_BY_TYPE(Entity p0, unsigned int p1, int p2);
+float _GET_LAST_DAMAGE_AMOUNT_BY_TYPE(Entity p0, Hash p1, int p2);
 ```
 
 ## Parameters

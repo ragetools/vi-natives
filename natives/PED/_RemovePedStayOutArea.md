@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x55F58B62FE399A9B
-BOOL _REMOVE_PED_STAY_OUT_AREA(Entity p0, int p1);
+BOOL _REMOVE_PED_STAY_OUT_AREA(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA1F17A1773FC3294
-BOOL SCRIPT_OVERRIDE_ENTITY_LOOT_TABLE_PERMANENT(Entity p0, unsigned int p1);
+BOOL SCRIPT_OVERRIDE_ENTITY_LOOT_TABLE_PERMANENT(Entity p0, Hash p1);
 ```
 
 ## Parameters

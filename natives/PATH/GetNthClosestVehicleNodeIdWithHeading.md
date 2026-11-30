@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x58088992BEEB1557
-int GET_NTH_CLOSEST_VEHICLE_NODE_ID_WITH_HEADING(Vector3 p0, int p1, Any* p2, Any* p3, int p4, float p5, BOOL p6);
+int GET_NTH_CLOSEST_VEHICLE_NODE_ID_WITH_HEADING(Vector3 p0, int p1, float* p2, int* p3, int p4, float p5, BOOL p6);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x8C63A2329E25363C
-void _CHANGE_PED_SPECIAL_ABILITY_METER(Entity p0, int p1, float p2, BOOL p3, BOOL p4);
+void _CHANGE_PED_SPECIAL_ABILITY_METER(Ped p0, int p1, float p2, BOOL p3, BOOL p4);
 ```
 
 ## Parameters

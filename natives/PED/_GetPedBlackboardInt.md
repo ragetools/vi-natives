@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xEA39920003C072AF
-int _GET_PED_BLACKBOARD_INT(Entity p0, int p1);
+int _GET_PED_BLACKBOARD_INT(Ped p0, int p1);
 ```
 
 ## Parameters

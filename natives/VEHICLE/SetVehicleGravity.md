@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x588ADBCC60B33179
-void SET_VEHICLE_GRAVITY(Entity p0, BOOL p1);
+void SET_VEHICLE_GRAVITY(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

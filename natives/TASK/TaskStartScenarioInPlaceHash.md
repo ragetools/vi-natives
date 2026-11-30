@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEDD6EAB0ADB4ABC9
-void TASK_START_SCENARIO_IN_PLACE_HASH(Entity p0, unsigned int p1, int p2, BOOL p3, unsigned int p4, float p5, BOOL p6);
+void TASK_START_SCENARIO_IN_PLACE_HASH(Ped p0, Hash p1, int p2, BOOL p3, Hash p4, float p5, BOOL p6);
 ```
 
 ## Parameters

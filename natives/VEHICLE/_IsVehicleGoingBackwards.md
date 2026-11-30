@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x065EEE33E7F82B83
-BOOL _IS_VEHICLE_GOING_BACKWARDS(Entity p0);
+BOOL _IS_VEHICLE_GOING_BACKWARDS(Vehicle p0);
 ```
 
 ## Parameters

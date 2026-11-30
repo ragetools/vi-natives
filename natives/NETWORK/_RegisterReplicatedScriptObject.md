@@ -27,6 +27,6 @@ Any _REGISTER_REPLICATED_SCRIPT_OBJECT(Any p0, Any p1, Any p2, Any p3, int p4);
  "return_cells": 1,
  "estimate": "NETWORK::_REGISTER_REPLICATED_SCRIPT_OBJECT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (script object, hash, ?, ?, 30570) -> Task; the handler only uses cells 3 and 4 (a runtime type lookup through TLS+0x1478 by id 30570) to build the returned Task; the caller hashes the object's type with the script hash, awaits the Task, then calls 0x217B (registered?) and 0xB844; sorts before RELEASE_ (0x5B9D)"
+ "estimate_evidence": "Uses only cells 3 and 4: looks up a runtime type by handle (TLS+0x1478) and builds an async Task it returns (awaited by the caller); caller passes a combined hash of its struct and typeof(...). Purpose not identified."
 }
 ```

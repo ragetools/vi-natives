@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x14471D15B8105FBF
-void WAYPOINT_PLAYBACK_STOP_AIMING_OR_SHOOTING(Entity p0);
+void WAYPOINT_PLAYBACK_STOP_AIMING_OR_SHOOTING(Ped p0);
 ```
 
 ## Parameters

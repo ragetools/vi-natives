@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x969EC4B3DBF5952A
-void _SET_CONVERSATION_PED_VOICE(Entity p0, unsigned int p1);
+void _SET_CONVERSATION_PED_VOICE(Ped p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_CONVERSATION_PED_VOICE(Entity p0, unsigned int p1);
  "return_cells": 0,
  "estimate": "PED::_SET_CONVERSATION_PED_VOICE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: CPed -> component slot 0x40 (FUN_144ef6280) +0x138 = hash; scripts pick the hash by IS_PED_MALE beside other per-sex setters (0xB565, 0x86D4); voice is a guess; must sort after SET_COMBAT_FLOAT and before 0x0B0E"
+ "estimate_evidence": "Resolves ped, gets its component slot 0x40 (FUN_144ef6280) and writes the hash to +0x138; scripts set it next to SET_AMBIENT_VOICE_NAME and other per-ped audio setters; voice noun is a guess."
 }
 ```

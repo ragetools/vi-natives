@@ -21,6 +21,6 @@ void _SET_SCRIPTED_ENVIRONMENT_MODIFIER_BLEND(float p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_SCRIPTED_ENVIRONMENT_MODIFIER_BLEND",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (float) -> void: 14334ae50 on singleton 0x14856e340 takes the current script's active entry and, for each listed modifier of type 2..4, calls 144343870(hash, 0, value) on the map 0x14ab468c0 beside the weather globals; scripts set it with 0xE9A4 and 0x6705 from one 0..1 progress after 0x9E16(preset hash, 0)"
+ "estimate_evidence": "On the environment singleton SET_SNOW also uses, takes the current script's active entry and applies the value to each listed modifier; scripts feed a 0..1 lerp by distance or fade-out each frame, next to SET_SNOW(value)."
 }
 ```

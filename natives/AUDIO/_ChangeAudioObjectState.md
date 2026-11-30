@@ -1,18 +1,18 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _CHANGE_AUDIO_OBJECT_STATE
 
 ```c
 // 0xF5FA75CD1DB37E7D
-BOOL _CHANGE_AUDIO_OBJECT_STATE(int p0, int p1, BOOL p2);
+BOOL _CHANGE_AUDIO_OBJECT_STATE(int p0, int audioHash, BOOL toggle);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
-* **p2**:
+* **audioHash**:
+* **toggle**:
 
 ## Return value
 
@@ -23,8 +23,6 @@ BOOL _CHANGE_AUDIO_OBJECT_STATE(int p0, int p1, BOOL p2);
  "calls": 1,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "AUDIO::_CHANGE_AUDIO_OBJECT_STATE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash a, hash b, bool) -> bool: FUN_144c0e530 resolves a in audio metadata store 0 (DAT_14764e3a0[0]) and b as game object type 0x36 in store 2, maps b through the audio engine DAT_14ab5cdf8, then posts a message with the bool; one call (gamemodes.story000, 0x3802EB62, 1) when a mapped hash changes; meaning unknown, bracket CANCEL_MUSIC_EVENT < x < CLEAR_CONVERSATION_HISTORY"
+ "evidence": "Resolves arg0 in metadata store 0 and arg1 as an audio game object of type 0x36, builds it through the audio manager and applies it with the bool; returns success; script reapplies it when its value changes. | third blind reading agrees: _CHANGE_AUDIO_OBJECT_STATE"
 }
 ```

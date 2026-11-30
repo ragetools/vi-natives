@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x14F8F79AA4FE3262
-float _GET_PED_DESIRED_HEADING(Entity p0);
+float _GET_PED_DESIRED_HEADING(Ped p0);
 ```
 
 ## Parameters

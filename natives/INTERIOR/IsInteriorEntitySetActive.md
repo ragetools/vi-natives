@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEDA0A7BDCD7EF35D
-BOOL IS_INTERIOR_ENTITY_SET_ACTIVE(int p0, int p1);
+BOOL IS_INTERIOR_ENTITY_SET_ACTIVE(Interior p0, int p1);
 ```
 
 ## Parameters

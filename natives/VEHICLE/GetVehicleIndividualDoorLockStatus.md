@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0xE972168150B97EF6
-int GET_VEHICLE_INDIVIDUAL_DOOR_LOCK_STATUS(Entity p0, int p1);
+int GET_VEHICLE_INDIVIDUAL_DOOR_LOCK_STATUS(Vehicle p0, int p1);
 ```
 
 ## Parameters

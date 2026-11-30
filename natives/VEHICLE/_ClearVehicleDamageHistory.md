@@ -1,12 +1,12 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _CLEAR_VEHICLE_DAMAGE_HISTORY
 
 ```c
 // 0xCF82A1E0E40A9013
-void _CLEAR_VEHICLE_DAMAGE_HISTORY(Entity p0);
+void _CLEAR_VEHICLE_DAMAGE_HISTORY(Vehicle p0);
 ```
 
 ## Parameters
@@ -19,8 +19,6 @@ void _CLEAR_VEHICLE_DAMAGE_HISTORY(Entity p0);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "VEHICLE::_CLEAR_VEHICLE_DAMAGE_HISTORY",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: CVehicle: component 0x15 (FUN_145049640, created on demand) -> 14015f550 frees the list at +0xfc/+0x100 of 0x1830-byte records; script calls it beside SET_VEHICLE_STRONG and CLEAR_ENTITY_LAST_DAMAGE_ENTITY x2; what the records hold is not read"
+ "evidence": "damage component 0x15 (created on demand): frees every 0x1830-byte record in the list +0xfc/+0x100 and zeroes the count; script calls it beside SET_VEHICLE_STRONG and CLEAR_ENTITY_LAST_DAMAGE_ENTITY | blind second reading: _CLEAR_VEHICLE_PENDING_DAMAGE"
 }
 ```

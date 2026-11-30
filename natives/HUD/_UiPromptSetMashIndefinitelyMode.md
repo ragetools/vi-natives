@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xED8D8D8B8499176C
-void _UI_PROMPT_SET_MASH_INDEFINITELY_MODE(int p0);
+void _UI_PROMPT_SET_MASH_INDEFINITELY_MODE(Prompt p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE197A706FB530538
-void TASK_WALK_AWAY(Entity p0, Entity p1);
+void TASK_WALK_AWAY(Ped p0, Entity p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x70B54640DE6D2450
-void _RESET_PED_MELEE_RANGE(Entity p0);
+void _RESET_PED_MELEE_RANGE(Ped p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _RESET_PED_MELEE_RANGE(Entity p0);
  "return_cells": 0,
  "estimate": "PED::_RESET_PED_MELEE_RANGE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: ped -> FUN_144be43b0: component FUN_144eda700 +0x10d9c = 0 and dirty slot 0xb cleared (FUN_140a7c530); setter 0x3C237D14184A9CF6 (ped, float 15/30/50, between _SET_PED_MELEE_ACTION and SET_PED_MIN_MOVE_BLEND_RATIO) writes the same field; the noun is a guess"
+ "estimate_evidence": "(ped) -> 144be43b0: melee component 144eda700 +0x10d9c = 0, dirty slot 0xb cleared; 0x3C237D14184A9CF6 (ped,float 15/30/50) sets it; scripts call it while clearing combat config flags"
 }
 ```

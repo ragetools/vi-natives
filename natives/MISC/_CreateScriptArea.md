@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x3B648C6FCA9BB8DD
-unsigned int _CREATE_SCRIPT_AREA(int p0, Any* p1, BOOL p2);
+Hash _CREATE_SCRIPT_AREA(int p0, Any p1, Any p2);
 ```
 
 ## Parameters

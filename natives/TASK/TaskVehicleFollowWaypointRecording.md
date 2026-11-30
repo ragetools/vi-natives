@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-signature-differs
 
 ```c
 // 0x24E30812CEDC0559
-void TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING(Entity p0, Entity p1, int p2, unsigned int p3, int p4, int p5, int p6, float p7, BOOL p8, float p9, BOOL p10, int p11, float p12, int p13, Entity p14, Any p15, int p16, float p17, BOOL p18, float p19, float p20);
+void TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING(Entity p0, Entity p1, int p2, Hash p3, int p4, int p5, int p6, float p7, BOOL p8, float p9, BOOL p10, int p11, float p12, int p13, Entity p14, Any* p15, int p16, float p17, BOOL p18, float p19, float p20);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xED257DEECF183E94
-BOOL _IS_WEAPON_THROWABLE(unsigned int p0);
+BOOL _IS_WEAPON_THROWABLE(Hash p0);
 ```
 
 ## Parameters

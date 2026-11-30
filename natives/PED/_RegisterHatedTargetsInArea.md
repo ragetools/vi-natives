@@ -7,7 +7,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x5C7123A3278C9102
-void _REGISTER_HATED_TARGETS_IN_AREA(Entity p0, Vector3 p1, float p2, BOOL p3);
+void _REGISTER_HATED_TARGETS_IN_AREA(Ped p0, Vector3 p1, float p2, BOOL p3);
 ```
 
 ## Parameters

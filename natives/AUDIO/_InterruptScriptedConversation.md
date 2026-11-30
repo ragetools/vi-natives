@@ -1,20 +1,20 @@
 ---
 ns: AUDIO
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _INTERRUPT_SCRIPTED_CONVERSATION
 
 ```c
 // 0xA3A3D0595FE75ED1
-void _INTERRUPT_SCRIPTED_CONVERSATION(int p0, Entity p1, int p2, int p3, int p4, BOOL p5, BOOL p6, BOOL p7);
+void _INTERRUPT_SCRIPTED_CONVERSATION(int conversationId, Ped p1, Hash context, Hash voice, int flags, BOOL p5, BOOL p6, BOOL p7);
 ```
 
 ## Parameters
-* **p0**:
+* **conversationId**:
 * **p1**:
-* **p2**:
-* **p3**:
-* **p4**:
+* **context**:
+* **voice**:
+* **flags**:
 * **p5**:
 * **p6**:
 * **p7**:
@@ -26,8 +26,6 @@ void _INTERRUPT_SCRIPTED_CONVERSATION(int p0, Entity p1, int p2, int p3, int p4,
  "calls": 2,
  "arg_cells": 9,
  "return_cells": 0,
- "estimate": "AUDIO::_INTERRUPT_SCRIPTED_CONVERSATION",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (conv id, ped, hash, hash, int, bool x3): finds the conversation (FUN_142aa6c00), builds an entry (FUN_142aa82d0) with the ped and two hashes and adds it (FUN_140add3d0); GTA V INTERRUPT_CONVERSATION sorts here but takes 3 args; that it interrupts rather than adds is a guess"
+ "evidence": "Finds the conversation (142aa6c00), builds a line entry with the ped, a context hash and a voice (scripts pass Hash(\"mattia\")) and three bools, and inserts it into the running conversation; sorts before IS_AMBIENT_SPEECH_PLAYING | third blind reading agrees: _INTERRUPT_SCRIPTED_CONVERSATION"
 }
 ```

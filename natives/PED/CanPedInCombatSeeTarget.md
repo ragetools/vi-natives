@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9EF2F8DE152BD21C
-BOOL CAN_PED_IN_COMBAT_SEE_TARGET(Entity p0, Entity p1);
+BOOL CAN_PED_IN_COMBAT_SEE_TARGET(Ped p0, Ped p1);
 ```
 
 ## Parameters

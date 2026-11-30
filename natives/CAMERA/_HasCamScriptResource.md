@@ -23,6 +23,6 @@ BOOL _HAS_CAM_SCRIPT_RESOURCE(int p0);
  "return_cells": 1,
  "estimate": "CAMERA::_HAS_CAM_SCRIPT_RESOURCE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (cam) -> bool: 141f67db0(&DAT_14aad5eb0, 0x12, cam, 0) != 0, a script-resource lookup of type 0x12; one site: SET_CAM_ACTIVE(cam,false); if !this { RENDER_SCRIPT_CAMS(false); DESTROY_CAM }; HAS_ keeps it after _GET_YEAR_FROM_SECONDS"
+ "estimate_evidence": "Searches every script handler of the resource manager DAT_14aad5eb0 for a resource of type 0x12 with this id; the one site, after SET_CAM_ACTIVE(cam,false), only RENDER_SCRIPT_CAMS(false)/DESTROY_CAM when this is false."
 }
 ```

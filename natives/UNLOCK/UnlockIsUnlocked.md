@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x49FBF18A3B499F38
-BOOL UNLOCK_IS_UNLOCKED(unsigned int p0, int p1);
+BOOL UNLOCK_IS_UNLOCKED(Hash p0, int p1);
 ```
 
 ## Parameters

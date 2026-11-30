@@ -23,6 +23,6 @@ int _IS_REPLICATED_OBJECT_LOCAL(Any p0);
  "return_cells": 1,
  "estimate": "NETWORK::_IS_REPLICATED_OBJECT_LOCAL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: stub: returns 1, argument unused; called with 0x217B and 0x3B22 on the same script object before replicated writes; between IS_POINT_IN_ANGLED_AREA and NETWORK_ARE_HANDLES_THE_SAME"
+ "estimate_evidence": "Stub: always returns 1, argument unused; called with 0x217B and 0x3B22 on the same script object before replicated writes."
 }
 ```

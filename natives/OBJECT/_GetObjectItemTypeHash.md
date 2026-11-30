@@ -1,6 +1,6 @@
 ---
 ns: OBJECT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_OBJECT_ITEM_TYPE_HASH
 
@@ -21,8 +21,6 @@ int _GET_OBJECT_ITEM_TYPE_HASH(Any* p0);
  "calls": 14,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "OBJECT::_GET_OBJECT_ITEM_TYPE_HASH",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: pointer to an object handle -> 14133bbd0 -> object component 9 (14523b630, entity type 4) +0x10 int; callers compare it with the hash 0xF8B73437; between GET_OBJECT_FRAGMENT_DAMAGE_HEALTH and GET_OBJECT_TINT_INDEX; what the hash classifies is not identified"
+ "evidence": "Pointer to an object handle -> ResolveObjectRef -> object component (shared with ENTITY::_GET_OBJECT_ITEM_HASH users) +0x10 int; scripts pass the result with REQUEST_MODEL/itemset spawning; between GET_OBJECT_FRAGMENT_DAMAGE_HEALTH and GET_OBJECT_TINT_INDEX. | blind second reading: _GET_OBJECT_ITEM_TYPE"
 }
 ```

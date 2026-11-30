@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x613CF8BE307985DC
-BOOL GET_VEHICLE_TRAILER_VEHICLE(Entity p0, Any* p1);
+BOOL GET_VEHICLE_TRAILER_VEHICLE(Vehicle p0, Any* p1);
 ```
 
 ## Parameters

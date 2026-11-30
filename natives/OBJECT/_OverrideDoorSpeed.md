@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xBF05E2EF908F9B47
-void _OVERRIDE_DOOR_SPEED(Any p0, int p1);
+void _OVERRIDE_DOOR_SPEED(Any p0, Any p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _OVERRIDE_DOOR_SPEED(Any p0, int p1);
  "return_cells": 0,
  "estimate": "OBJECT::_OVERRIDE_DOOR_SPEED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (door id, int) -> void: the handler drops the int and only computes the door entity component (142c13020) with no effect, a compiled-out body; scripts call it with 100 right after _SET_DOOR_OPEN_RATIO; name from that call alone"
+ "estimate_evidence": "Stub: drops the int and only resolves the door's entity component with no effect (compiled-out body); scripts call it with 100 right after _SET_DOOR_OPEN_RATIO; name from call shape only"
 }
 ```

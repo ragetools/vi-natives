@@ -22,6 +22,6 @@ void _OVERRIDE_FOCUS_MODE(BOOL p0, int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_OVERRIDE_FOCUS_MODE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool, int) -> void: FUN_142813a60(bool ? value : -1) is a counted push/pop of DAT_146d318a0 (count DAT_1478b1a38) calling vfunc +0x120 of the FUN_1451d1df0 object when its +0x68 == 2, the shape of 0x924B (_OVERRIDE_INTERACTION_MODE, +0x68 == 9) one handler later; scripts call (0,0) right after _UNREGISTER_FOCUS_POINT and SET_PLAYER_FORCED_AIM off; the mode is a guess"
+ "estimate_evidence": "Ref-counted push/pop of a global override (toggle ? mode : -1); on change calls vfunc +0x120 of the local player's active special ability (slot +0x70/+0x78) when its type +0x68 is 2; billionairepickup clears it with (0,0)."
 }
 ```

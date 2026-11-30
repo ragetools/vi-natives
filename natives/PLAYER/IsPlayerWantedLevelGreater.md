@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xDBCDB3C91E3F52B3
-BOOL IS_PLAYER_WANTED_LEVEL_GREATER(Entity p0, int p1);
+BOOL IS_PLAYER_WANTED_LEVEL_GREATER(Ped p0, int p1);
 ```
 
 ## Parameters

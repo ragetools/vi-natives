@@ -22,6 +22,6 @@ void _SET_MISSION_DISPATCH_ENABLED(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "LAW::_SET_MISSION_DISPATCH_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (incident id, bool): FUN_143e95ff0 resolves the incident and, if +0x2b58 == 1, sets bit 43 of the flags +0xb240; meaning unread; after 0x1DE2, before SET_MISSION_FLAG"
+ "estimate_evidence": "143e95ff0 resolves the incident and, on a type-1 incident (+0x2b58), sets bit 43 of flags +0xb240; scripts set it when the player enters a volume and clear it later; meaning unread"
 }
 ```

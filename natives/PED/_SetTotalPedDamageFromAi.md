@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x46EC379F8C4906F8
-void _SET_TOTAL_PED_DAMAGE_FROM_AI(Entity p0, float p1);
+void _SET_TOTAL_PED_DAMAGE_FROM_AI(Ped p0, float p1);
 ```
 
 ## Parameters

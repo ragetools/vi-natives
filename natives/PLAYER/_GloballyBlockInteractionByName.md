@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBB8CF52675D3F118
-void _GLOBALLY_BLOCK_INTERACTION_BY_NAME(unsigned int p0);
+void _GLOBALLY_BLOCK_INTERACTION_BY_NAME(Hash p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x44F20B4EC549384F
-BOOL IS_ENTITY_PLAYING_ANIM_SCENE(Entity p0, int p1, Entity p2);
+BOOL IS_ENTITY_PLAYING_ANIM_SCENE(Entity p0, AnimScene p1, Entity p2);
 ```
 
 ## Parameters

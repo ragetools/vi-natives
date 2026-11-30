@@ -26,6 +26,6 @@ void _SET_PARTICLE_FX_LOOPED_INSTANCE_DATA(int p0, BOOL p1, BOOL p2, Entity p3, 
  "return_cells": 0,
  "estimate": "GRAPHICS::_SET_PARTICLE_FX_LOOPED_INSTANCE_DATA",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (fx handle, BOOL enable, BOOL, optional {Vector3, BOOL set}): FUN_142985710 stores the vector (default 1.0 each) as four halves at +0xc48 of the looped effect instance and bits 19/20 of +0x3bc; bracket SET_PARTICLE_FX_LOOPED_FAR_CLIP_DIST..SET_PARTICLE_FX_LOOPED_OFFSETS; what the vector means is unknown"
+ "estimate_evidence": "Looped ptfx handle resolved like other SET_PARTICLE_FX_LOOPED_*; shared setter with SET_PARTICLE_FX_LOOPED_SCALE stores a half-float vector at +0xc48 and bits 19/20 of +0x3bc; scripts call (fx,1,0,default) after START."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xEE08AEB317290C94
-int _GET_PLAYER_MOBILE_PHONE_MODE(Entity p0);
+int _GET_PLAYER_MOBILE_PHONE_MODE(Ped p0);
 ```
 
 ## Parameters

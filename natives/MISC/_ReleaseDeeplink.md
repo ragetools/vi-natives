@@ -21,6 +21,6 @@ void _RELEASE_DEEPLINK(BOOL p0);
  "return_cells": 0,
  "estimate": "MISC::_RELEASE_DEEPLINK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> void: 141d650f0 frees singleton DAT_147bb4f18 [0] (0x28-byte object), clears *DAT_147bb4f20, clears byte +0x10 when bool, and finishes [8] if set; always called after 0xA9D5 is true; sorts before RELEASE_PED_VISIBILITY_TRACKING"
+ "estimate_evidence": "Frees the current 0x28-byte record of singleton 0x147bb4f18, clears its flag byte when the bool is set and promotes a pending record; scripts call it (1) after 0xA9D50FC8EDC2D109 returns true."
 }
 ```

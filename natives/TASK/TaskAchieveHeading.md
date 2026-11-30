@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6780E0C26C46C5C8
-void TASK_ACHIEVE_HEADING(Entity p0, float p1, int p2);
+void TASK_ACHIEVE_HEADING(Ped p0, float p1, int p2);
 ```
 
 ## Parameters

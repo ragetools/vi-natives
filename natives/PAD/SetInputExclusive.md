@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x11D6124E121B891A
-void SET_INPUT_EXCLUSIVE(int p0, unsigned int p1);
+void SET_INPUT_EXCLUSIVE(int p0, Hash p1);
 ```
 
 ## Parameters

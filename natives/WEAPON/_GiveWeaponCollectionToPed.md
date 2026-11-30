@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x338DA2FB7665FB50
-void _GIVE_WEAPON_COLLECTION_TO_PED(Entity p0, unsigned int p1, unsigned int p2);
+void _GIVE_WEAPON_COLLECTION_TO_PED(Ped p0, Hash p1, Hash p2);
 ```
 
 ## Parameters

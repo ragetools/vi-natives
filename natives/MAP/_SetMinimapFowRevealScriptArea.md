@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD914996C71387FF6
-void _SET_MINIMAP_FOW_REVEAL_SCRIPT_AREA(int p0, unsigned int p1);
+void _SET_MINIMAP_FOW_REVEAL_SCRIPT_AREA(int p0, Hash p1);
 ```
 
 ## Parameters

@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_PROMPT_PROFILE(int p0, Any p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_PROFILE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction, int64) -> FUN_144511180: class 0xD5CBB7E8 object; queues command vtable 0x146625a80 holding the 64-bit value when non-zero; scripts pass 64-bit hashes (0x8B4A24729672815F, 0x0BDC75B18758867D, 0x9F2E84B40706E0B5) after registering ON_TRIGGERED / 0x738C callbacks; must sort between PROMPT_PRIORITY (0xD4F9, 0x45078c0) and PROMPT_PROGRESS (0x45D6, 0x45079b0); noun guessed"
+ "estimate_evidence": "FUN_144511180 queues command 0x146625a80 holding a 64-bit value when nonzero on the class-0xD5CBB7E8 action; scripts pass 64-bit hashes such as 0x8B4A24729672815F"
 }
 ```

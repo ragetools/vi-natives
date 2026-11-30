@@ -21,6 +21,6 @@ void _COMPLETE_POI_VISIT(Any p0);
  "return_cells": 0,
  "estimate": "MAP::_COMPLETE_POI_VISIT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (i64): thunk to 142b391b0 in the POI manager; callers remove a shocking event and a blip around it; bracket COLLECTABLE_INCREMENT_NUM_TURNED_IN..CREATE_"
+ "estimate_evidence": "thunk to 142b391b0: under lock 147bd78e0 finds the 64-bit key in POI map 147bd79a8 and removes/updates its entry; shared.cs calls it on stored POI keys"
 }
 ```

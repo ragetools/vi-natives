@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x42BCC36F0815FE67
-BOOL _TRY_GET_VEHICLE_CONTROL_INPUT_INT(Entity p0, Any p1, Any* p2);
+BOOL _TRY_GET_VEHICLE_CONTROL_INPUT_INT(Vehicle p0, Any p1, Any* p2);
 ```
 
 ## Parameters

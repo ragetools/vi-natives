@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0667F0282335E6E2
-BOOL IS_PED_PERFORMING_MELEE_ACTION(Entity p0, int p1, unsigned int p2);
+BOOL IS_PED_PERFORMING_MELEE_ACTION(Ped p0, int p1, Hash p2);
 ```
 
 ## Parameters

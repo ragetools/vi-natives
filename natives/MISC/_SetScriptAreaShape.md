@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x14CD904C595AE9FD
-BOOL _SET_SCRIPT_AREA_SHAPE(int p0, Any* p1);
+BOOL _SET_SCRIPT_AREA_SHAPE(int p0, Any p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCFF9370180BA74AB
-void _SET_DOOR_FLAGS(Any p0, int p1);
+void _SET_DOOR_FLAGS(Any p0, Any p1);
 ```
 
 ## Parameters

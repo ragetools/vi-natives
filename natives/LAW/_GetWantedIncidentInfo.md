@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0D1C6CB33404B6AE
-BOOL _GET_WANTED_INCIDENT_INFO(int p0, Any* p1, BOOL p2);
+BOOL _GET_WANTED_INCIDENT_INFO(int p0, Any p1, BOOL p2);
 ```
 
 ## Parameters

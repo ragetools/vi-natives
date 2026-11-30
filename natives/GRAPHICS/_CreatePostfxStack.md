@@ -20,6 +20,6 @@ Any _CREATE_POSTFX_STACK();
  "return_cells": 1,
  "estimate": "GRAPHICS::_CREATE_POSTFX_STACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> script object of native class 0xF965879F09E08C90 (143218760, factory pattern); script calls Method_3(obj,bool), Method_11(obj, hash, 1.0), Method_0/1/8/9; earlier estimate GET_LAST_POSTFX_STACK; noun unverified"
+ "estimate_evidence": "Zero-arg factory: 143218750 instantiates native script class 0xF965879F09E08C90 (pool 0x148013120). One gamemodes site stores it and calls Method_2(1), Method_11(hash,1.0); the effect-stack noun is a guess."
 }
 ```

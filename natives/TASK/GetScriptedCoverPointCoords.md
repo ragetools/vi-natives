@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x03D5C17AA6B5EFD7
-Vector3 GET_SCRIPTED_COVER_POINT_COORDS(int p0);
+Vector3 GET_SCRIPTED_COVER_POINT_COORDS(ScrHandle p0);
 ```
 
 ## Parameters

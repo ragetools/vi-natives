@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x67A7D3D6A9244D90
-void _UI_PROMPT_SET_MASH_MANUAL_MODE_PRESSED_GROWTH_SPEED(int p0, float p1);
+void _UI_PROMPT_SET_MASH_MANUAL_MODE_PRESSED_GROWTH_SPEED(Prompt p0, float p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xE645C63385285F13
-void SET_VEHICLE_NEEDS_TO_BE_HOTWIRED(Entity p0, BOOL p1);
+void SET_VEHICLE_NEEDS_TO_BE_HOTWIRED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

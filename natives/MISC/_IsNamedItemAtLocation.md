@@ -24,6 +24,6 @@ BOOL _IS_NAMED_ITEM_AT_LOCATION(int p0, int p1);
  "return_cells": 1,
  "estimate": "MISC::_IS_NAMED_ITEM_AT_LOCATION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location hash, hash) -> location table FUN_142f04fe0 record +8, visitor FUN_144dd1a60 with predicate 0x142efef70: any item whose +0x10 -> +0x18 equals the hash; scripts pass p->f_88 (a location) and literal hashes; must sort after 0xC214 and before 0x2DA7, and IS_LOCATION_* is ruled out by _IS_LOCKED_DOOR"
+ "estimate_evidence": "Content-location record (142f04fe0) +8 visited with predicate 142efef20: any child whose name hash equals the arg; scripts pass a location hash and fixed hashes to classify the location; noun guessed"
 }
 ```

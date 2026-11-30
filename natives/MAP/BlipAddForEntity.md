@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2591839EDC08B3D0
-int BLIP_ADD_FOR_ENTITY(unsigned int p0, Entity p1, unsigned int p2, int p3, Vector3 p4, BOOL p5);
+Blip BLIP_ADD_FOR_ENTITY(Hash p0, Entity p1, Hash p2, int p3, Vector3 p4, BOOL p5);
 ```
 
 ## Parameters

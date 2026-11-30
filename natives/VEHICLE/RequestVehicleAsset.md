@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB9F054C57E5EA7EE
-void REQUEST_VEHICLE_ASSET(unsigned int p0, int p1);
+void REQUEST_VEHICLE_ASSET(Hash p0, int p1);
 ```
 
 ## Parameters

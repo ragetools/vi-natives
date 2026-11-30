@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x8E42F445123DFA25
-BOOL IS_TURRET_SEAT(Entity p0, int p1);
+BOOL IS_TURRET_SEAT(Vehicle p0, int p1);
 ```
 
 ## Parameters

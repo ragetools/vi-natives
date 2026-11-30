@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x0E6ECF1C245613A7
-void ATTACH_VEHICLE_TO_CARGOBOB(Entity p0, Entity p1, int p2, Vector3 p3);
+void ATTACH_VEHICLE_TO_CARGOBOB(Entity p0, Entity p1, Any p2, Vector3 p3);
 ```
 
 ## Parameters

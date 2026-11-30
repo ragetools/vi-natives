@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x89B028FBEAC52BA8
-BOOL DOES_CAM_EXIST(int p0);
+BOOL DOES_CAM_EXIST(Cam p0);
 ```
 
 ## Parameters

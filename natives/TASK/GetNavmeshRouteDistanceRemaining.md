@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x238B29D2390A3F43
-unsigned int GET_NAVMESH_ROUTE_DISTANCE_REMAINING(Entity p0, Any* p1, Any* p2);
+Hash GET_NAVMESH_ROUTE_DISTANCE_REMAINING(Ped p0, Vector3* p1, BOOL* p2);
 ```
 
 ## Parameters

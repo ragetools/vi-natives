@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x7477751D7B7C1671
-unsigned int GET_BEST_PED_WEAPON(Entity p0, BOOL p1, BOOL p2);
+Hash GET_BEST_PED_WEAPON(Ped p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

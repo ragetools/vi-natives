@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x7BF294AA422DDE1A
-Any _COLLECTABLE_CATEGORY_GET_COLLECTABLES(int p0, int p1, unsigned int p2);
+Any _COLLECTABLE_CATEGORY_GET_COLLECTABLES(int p0, int p1, Hash p2);
 ```
 
 ## Parameters

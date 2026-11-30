@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x7D72588C91F2C3C0
-void _ADD_BOUNDS_TO_AGGREGATE_VOLUME(int p0, int p1);
+void _ADD_BOUNDS_TO_AGGREGATE_VOLUME(Volume p0, Volume p1);
 ```
 
 ## Parameters

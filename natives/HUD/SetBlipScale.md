@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x84D05DA82C78BBE9
-BOOL SET_BLIP_SCALE(int p0, float p1);
+BOOL SET_BLIP_SCALE(Blip p0, float p1);
 ```
 
 ## Parameters

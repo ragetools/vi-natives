@@ -18,6 +18,6 @@ void _REENABLE_PLAYER_ACTIONS();
  "return_cells": 0,
  "estimate": "PLAYER::_REENABLE_PLAYER_ACTIONS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> void: FUN_144514840 zeroes DAT_149e24f51, the mask 0xC42B2DC782D405C1 ORs bits into (handler 0x44fe380, DISABLE_PED_A..DISABLE_PLAYER_FIRING); FUN_140ae3570 refuses interactive focus while bit 3 is set or the 0x924B override is active; three calls in clubdeal; noun guessed"
+ "estimate_evidence": "FUN_144514840 zeroes byte 0x149e24f51, the mask a disable-actions native ORs bits into; clubdeal calls it in cleanup after _CLEAR_PLAYER_INTERACTIVE_FOCUS and resetting ped config flags."
 }
 ```

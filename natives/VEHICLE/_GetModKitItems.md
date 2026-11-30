@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x16622DEA083F0D14
-BOOL _GET_MOD_KIT_ITEMS(Entity p0, Any* p1);
+BOOL _GET_MOD_KIT_ITEMS(Vehicle p0, Any* p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _GET_MOD_KIT_ITEMS(Entity p0, Any* p1);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_MOD_KIT_ITEMS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (CVehicle, &int[]) -> bool: vehicle inventory component 0x1E and vehicle item table DAT_14a922f20 (1409672d0), fills an array; shared then calls _GET_CURRENT_VEHICLE_ITEM; noun guessed"
+ "estimate_evidence": "Vehicle inventory component 0x1E and vehicle item table DAT_14a922f20 (1409672d0) fill an array and return success; shared returns when false, then reads _GET_CURRENT_VEHICLE_ITEM. Noun guessed."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB9CC3597CC6ED20C
-void _FREEZE_VEHICLE_WITH_ENGINE_ON(Entity p0, BOOL p1);
+void _FREEZE_VEHICLE_WITH_ENGINE_ON(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _FREEZE_VEHICLE_WITH_ENGINE_ON(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_FREEZE_VEHICLE_WITH_ENGINE_ON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) void: sets bit 18 of +0x10 of component 1408a1820; scripts set it to 1 on a parked vehicle and 0 on cleanup, beside SET_VEHICLE_KEEP_ENGINE_ON_WHEN_ABANDONED; the model's estimate"
+ "estimate_evidence": "Sets bit 18 of +0x10 of the vehicle component shared with TASK_HELI_CHASE; scripts set it to 1 on a parked vehicle next to SET_VEHICLE_KEEP_ENGINE_ON_WHEN_ABANDONED and 0 on cleanup."
 }
 ```

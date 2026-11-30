@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE326BD21AFECAB6A
-void SET_VEHICLE_AUTOMATICALLY_ATTACHES(Entity p0, BOOL p1, BOOL p2);
+void SET_VEHICLE_AUTOMATICALLY_ATTACHES(Vehicle p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

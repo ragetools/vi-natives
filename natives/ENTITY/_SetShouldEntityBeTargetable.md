@@ -22,6 +22,6 @@ void _SET_SHOULD_ENTITY_BE_TARGETABLE(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_SHOULD_ENTITY_BE_TARGETABLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, BOOL) -> 143c23d90: entity component 0x3b (1412b3d10 by +0x9c, created by 14052a0c0 if missing) bit0 of +0x10 set/cleared, then its change callback; called right after SET_OBJECT_TARGETTABLE(..,0) and before _SET_ENTITY_THREAT_TIER, and with 1 on a stolen helicopter; must sort before _SET_SHOULD_ENTITY_GLOW"
+ "estimate_evidence": "targetting component 0x3b (1412b3d10, shared with _SET_ENTITY_TARGETTABLE; created if missing) bit 0 of +0x10 set/cleared, then its change callback"
 }
 ```

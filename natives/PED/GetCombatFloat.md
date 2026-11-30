@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFAF7F6F5AD20075E
-float GET_COMBAT_FLOAT(Entity p0, int p1);
+float GET_COMBAT_FLOAT(Ped p0, int p1);
 ```
 
 ## Parameters

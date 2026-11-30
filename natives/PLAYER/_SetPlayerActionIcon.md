@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xD05CADA973CF184D
-void _SET_PLAYER_ACTION_ICON(int p0, unsigned int p1);
+void _SET_PLAYER_ACTION_ICON(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_ICON(int p0, unsigned int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_ICON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (action,hash) -> FUN_1445119c0: CPlayerAction (FUN_1409e4c30); a nonzero hash queues command vtable 0x146625bd0 {hash, 2} via FUN_14186a560; literals 0xE2E8B6DD/0x35F799B4 after _SET_PLAYER_ACTION_PROMPT_PRESET; field unknown"
+ "estimate_evidence": "FUN_1445119c0 resolves the class-0xD5CBB7E8 action (FUN_1409e4c30) and, for a nonzero hash, queues command vtable 0x146625bd0 {hash, 2}; scripts pass 0xE2E8B6DD/0x35F799B4 as the last setup call on an interaction; noun a guess"
 }
 ```

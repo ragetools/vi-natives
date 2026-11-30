@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xF6411EB9DF5B40F1
-void _CLEAR_ITEMSET(int p0);
+void _CLEAR_ITEMSET(ItemSet p0);
 ```
 
 ## Parameters

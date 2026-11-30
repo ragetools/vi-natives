@@ -23,6 +23,6 @@ void _FORCE_ENTITY_COP_BLIP_ALERT(Any p0, Any p1, BOOL p2);
  "return_cells": 0,
  "estimate": "MISC::_FORCE_ENTITY_COP_BLIP_ALERT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: empty stub in retail (3 unused cells); script calls (entity,1) when blip state==2 for blip_style_cop/blip_style_cop_persistent (0xA0ED772A/0xE793A75A), else (entity,0); pair with D738"
+ "estimate_evidence": "Empty stub in retail (takes the lock, reads nothing). Script calls (entity,1) when the cop-blip state is 2, (entity,0) by default, paired with D738 for state 1."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools layout+scripthook-vi
 
 ```c
 // 0x7EBEF0D1E7E88C8D
-void SET_VEHICLE_TYRE_BURST(Entity p0, int p1, BOOL p2, float p3);
+void SET_VEHICLE_TYRE_BURST(Vehicle p0, int p1, BOOL p2, float p3);
 ```
 
 ## Parameters

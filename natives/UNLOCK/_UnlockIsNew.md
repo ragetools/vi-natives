@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x855B62159BBE9945
-BOOL _UNLOCK_IS_NEW(int p0, unsigned int p1);
+BOOL _UNLOCK_IS_NEW(int p0, Hash p1);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x8A0D044446E8FB87
-float _GET_PED_ARMOUR_ON_BODY_PART(Entity p0, int p1);
+float _GET_PED_ARMOUR_ON_BODY_PART(Ped p0, int p1);
 ```
 
 ## Parameters

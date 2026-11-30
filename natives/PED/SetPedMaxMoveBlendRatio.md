@@ -6,7 +6,7 @@ confidence: rage.tools context+layout+scripthook-vi
 
 ```c
 // 0xBD882D146BFE0D2D
-void SET_PED_MAX_MOVE_BLEND_RATIO(Entity p0, float p1);
+void SET_PED_MAX_MOVE_BLEND_RATIO(Ped p0, float p1);
 ```
 
 ## Parameters

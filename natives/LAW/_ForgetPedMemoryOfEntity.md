@@ -22,6 +22,6 @@ void _FORGET_PED_MEMORY_OF_ENTITY(Entity p0, Entity p1);
  "return_cells": 0,
  "estimate": "LAW::_FORGET_PED_MEMORY_OF_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, ped): ECS component type 6 of the first (141169b70) then 141d45140 with the second; called for each entity 920E collects with the player, and after _EVENT_FLUSH_ALL_EVENT_TRACKERS before CLEAR_PED_TASKS when wanted level is 0"
+ "estimate_evidence": "Resolves two peds, takes the first ped's ECS component and walks its 0x180-byte memory records, clearing those about the second. robberbankjob calls it for every witness 920E collects with the player; another script on the perschar ped when wanted level is 0."
 }
 ```

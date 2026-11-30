@@ -1,12 +1,12 @@
 ---
 ns: HUD
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _UI_PROMPT_GET_ACTIVE_PROMPT_TEXT
 
 ```c
 // 0x3F87DCBC45A6BB22
-Any _UI_PROMPT_GET_ACTIVE_PROMPT_TEXT();
+const char* _UI_PROMPT_GET_ACTIVE_PROMPT_TEXT();
 ```
 
 ## Return value
@@ -18,8 +18,6 @@ Any _UI_PROMPT_GET_ACTIVE_PROMPT_TEXT();
  "calls": 2,
  "arg_cells": 0,
  "return_cells": 1,
- "estimate": "HUD::_UI_PROMPT_GET_ACTIVE_PROMPT_TEXT",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> string: 1422d73a0 returns manager DAT_149e25800 +0xd70 (a string) when +0x200 != 0 and +0xf20 set, else null; gamemodes stores it and tests != 0; after 0x5DD5 and before HAS_HOLD_MODE_COMPLETED; meaning of the string guessed"
+ "evidence": "() -> 1422d73a0 returns manager 149e25800 +0xd70 string when +0x200 and +0xf20 are set, wrapped into a localized text (CreateLocalizedText helper), else null; gamemodes stores it and tests null; sits between prompt EndRegistration and HasHoldModeCompleted | blind second reading: _UI_PROMPT_GET_ACTIVE_CONTEXT"
 }
 ```

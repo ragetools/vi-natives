@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x59791CA11BEAE9E6
-void _SET_PLAYER_FACIAL_MOOD(Entity p0, int p1, int p2);
+void _SET_PLAYER_FACIAL_MOOD(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xBC58A442E1F84703
-void SET_VEHICLE_CAN_ENGINE_MISSFIRE(Entity p0, BOOL p1);
+void SET_VEHICLE_CAN_ENGINE_MISSFIRE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

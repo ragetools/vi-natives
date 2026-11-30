@@ -1,16 +1,16 @@
 ---
 ns: SOCIALCLUB
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SC_INBOX_CLEAR_NEW_MESSAGES
 
 ```c
 // 0xA22ED4904073E43C
-void _SC_INBOX_CLEAR_NEW_MESSAGES(unsigned int p0, BOOL p1);
+void _SC_INBOX_CLEAR_NEW_MESSAGES(Hash feed, BOOL p1);
 ```
 
 ## Parameters
-* **p0**:
+* **feed**:
 * **p1**:
 
 ## Research
@@ -20,8 +20,6 @@ void _SC_INBOX_CLEAR_NEW_MESSAGES(unsigned int p0, BOOL p1);
  "calls": 1,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "SOCIALCLUB::_SC_INBOX_CLEAR_NEW_MESSAGES",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (feed hash, bool) -> 14323e4c0: clears the feed's new flag +0x58 and marks every message with the bool (14323e6a0), then 14323e660; called with (0xF10E895C, 1) on cleanup"
+ "evidence": "Finds the feed record, clears its byte +0x58 (the flag 0x0C0E reads, 0xC324 sets) and resets every message with the bool (14323e6a0), then 14323e660; called (0xF10E895C, 1) on UI cleanup. | blind second reading: _SC_INBOX_CLEAR_MESSAGES"
 }
 ```

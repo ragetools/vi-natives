@@ -1,6 +1,6 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _TAG_CLEANUP_SCOPE_REQUEST_WITH_FILTER
 
@@ -24,8 +24,6 @@ void _TAG_CLEANUP_SCOPE_REQUEST_WITH_FILTER(int p0, int p1, Any p2, Any p3, Any 
  "calls": 1,
  "arg_cells": 6,
  "return_cells": 0,
- "estimate": "SCRIPT::_TAG_CLEANUP_SCOPE_REQUEST_WITH_FILTER",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (scope, 7-byte flags, 4-cell filter) -> 1444788d0: builds the std::function filter (144478460/600/6d0, as 0xF656) and calls 142a19690 with the caller's flags unchanged, without adding the scope to the active list as _TAG_ACTIVATE_SCOPE does; X_WITH_FILTER before X (0x5DC9)"
+ "evidence": "1444788d0: builds the std::function filter as _TAG_ACTIVATE_SCOPE_WITH_FILTER and calls scope job 142a19690 with the caller's flags unchanged (no mode bit added). Filter variant of 0x5DC9. | blind second reading: _TAG_CLEANUP_SCOPE_PEDS_WITH_FILTER"
 }
 ```

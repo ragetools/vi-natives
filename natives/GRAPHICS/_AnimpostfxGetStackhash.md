@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x6E0032647BD3336B
-unsigned int _ANIMPOSTFX_GET_STACKHASH(int p0);
+Hash _ANIMPOSTFX_GET_STACKHASH(int p0);
 ```
 
 ## Parameters

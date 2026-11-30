@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC2873E904FA62842
-BOOL BLIP_REMOVE_MODIFIER(int p0, unsigned int p1);
+BOOL BLIP_REMOVE_MODIFIER(Blip p0, Hash p1);
 ```
 
 ## Parameters

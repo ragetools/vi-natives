@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x609D7D7B5CB1768B
-BOOL DOES_SCRIPT_WITH_NAME_HASH_EXIST(unsigned int p0);
+BOOL DOES_SCRIPT_WITH_NAME_HASH_EXIST(Hash p0);
 ```
 
 ## Parameters

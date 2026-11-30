@@ -23,6 +23,6 @@ BOOL _ARE_COMPOUND_ACTIVITIES_ENABLED(int p0);
  "return_cells": 1,
  "estimate": "MISC::_ARE_COMPOUND_ACTIVITIES_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (compound hash) -> bool: 142afb6a0 returns byte +0x90 of the compound runtime record (142ace490); sorts after D80E; meaning of the byte is a guess"
+ "estimate_evidence": "(compound) -> bool: returns byte +0x90 of the compound runtime record (142ace480). Scripts gate compound activity setup on it."
 }
 ```

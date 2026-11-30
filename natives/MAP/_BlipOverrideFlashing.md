@@ -25,6 +25,6 @@ BOOL _BLIP_OVERRIDE_FLASHING(int p0, BOOL p1, BOOL p2);
  "return_cells": 1,
  "estimate": "MAP::_BLIP_OVERRIDE_FLASHING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (blip, bool enable, bool) -> bool; 1444f8a30 -> 1429e9d50 writes the word override at +0xa8; same set/clear wrapper pair; the property is a guess"
+ "estimate_evidence": "same override path as 0xB812 and _BLIP_OVERRIDE_POSITION; writes {enabled, bool} word at override +0xa8 or clears it; native.cs set/clear wrappers; property guessed"
 }
 ```

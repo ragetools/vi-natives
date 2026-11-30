@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE1E235938071D4EC
-void SET_FORCE_VEHICLE_ENGINE_DAMAGE_BY_BULLET(Entity p0, BOOL p1);
+void SET_FORCE_VEHICLE_ENGINE_DAMAGE_BY_BULLET(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

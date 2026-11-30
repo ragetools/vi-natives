@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0xEBD307C0D2ACD155
-void TASK_FOLLOW_ENTITY_ALONG_WAYPOINT_RECORDING_AT_OFFSET(Entity p0, Entity p1, Entity p2, BOOL p3, int p4, float p5, float p6, int p7);
+void TASK_FOLLOW_ENTITY_ALONG_WAYPOINT_RECORDING_AT_OFFSET(Ped p0, Entity p1, Entity p2, BOOL p3, int p4, float p5, float p6, int p7);
 ```
 
 ## Parameters

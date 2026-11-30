@@ -20,6 +20,6 @@ BOOL _STREAMING_PRESET_ARE_ASSETS_READY();
  "return_cells": 1,
  "estimate": "STREAMING::_STREAMING_PRESET_ARE_ASSETS_READY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 14587b300: preset manager DAT_14875b5a0 has a current preset (+0x58) and its state +0x568 != 8; scripts call it after 0x50A8(0xE5D3FEB6 \"preset_onthefly_render_characters\") and before 0x07F7; prefix STREAMING chosen to sort STOP_ROUTE_IN_GPS_SLOT < x < SUPPRESS_AGITATION_EVENTS_NEXT_FRAME"
+ "estimate_evidence": "14587b2f0: true when preset manager DAT_14875b5a0 has a current preset (+0x58) and its state +0x568 != 8; scripts test it after requesting preset_onthefly_render_characters (0x50A8)"
 }
 ```

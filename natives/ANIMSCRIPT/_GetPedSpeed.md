@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB89853B7B9903B39
-float _GET_PED_SPEED(Any p0);
+float _GET_PED_SPEED(Any* p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ float _GET_PED_SPEED(Any p0);
  "return_cells": 1,
  "estimate": "ANIMSCRIPT::_GET_PED_SPEED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity) -> float at +0x5a8 of component class 6 (FUN_144e63d10, (id&0x3e0000)==0x60000); animscript compares it < 1.0 before _GET_PED_BREATH_PHASE; meaning of +0x5a8 not read; block unsorted"
+ "estimate_evidence": "float +0x5a8 of ped component class 6; animscript compares it < 1.0 before _GET_PED_BREATH_PHASE; meaning of the field not established"
 }
 ```

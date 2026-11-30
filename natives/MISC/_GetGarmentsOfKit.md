@@ -25,6 +25,6 @@ BOOL _GET_GARMENTS_OF_KIT(Any p0, Any* p1, Any* p2);
  "return_cells": 1,
  "estimate": "MISC::_GET_GARMENTS_OF_KIT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (packed kit reference cell, &out, &outArray) -> bool: kit lookup 140065fb0 then 143e49490/142778000 fill the outputs; callers loop over the array; the noun is a guess inside GET_GAME_TIMER..GET_GROUND_Z_AND_MATERIAL_FOR_3D_COORD"
+ "estimate_evidence": "Packed kit reference -> kit lookup 140065fb0, fills an out struct and a HashString[]; native.cs loops IncludedKit[] and concatenates the arrays; gamemodes tests IS_META_PED_USING_COMPONENT on results. Noun guessed."
 }
 ```

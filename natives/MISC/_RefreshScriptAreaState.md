@@ -22,6 +22,6 @@ void _REFRESH_SCRIPT_AREA_STATE(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_REFRESH_SCRIPT_AREA_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (script area id, bool) -> void: FUN_144514810 resolves the area (FUN_144f1f810) and calls FUN_143b45320(DAT_149e256f0, area +0x14 id, bool); two calls in storyhubs; what the manager does is unknown; between 0xB448 and 0x11FC"
+ "estimate_evidence": "Resolves the script area (FUN_144f1f810) and inserts its id (+0x14) with the bool into a hash set on manager 0x149e256f0 once; storyhubs passes _GET_SCRIPT_AREA_FROM_NAME_HASH result and 0."
 }
 ```

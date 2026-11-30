@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD7790B74961E7E88
-BOOL ARE_WITNESSES_ACTIVE(Entity p0);
+BOOL ARE_WITNESSES_ACTIVE(Ped p0);
 ```
 
 ## Parameters

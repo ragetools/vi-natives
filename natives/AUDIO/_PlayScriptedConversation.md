@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x8B8397A4EF56FD70
-unsigned int _PLAY_SCRIPTED_CONVERSATION(int p0);
+Hash _PLAY_SCRIPTED_CONVERSATION(int p0);
 ```
 
 ## Parameters

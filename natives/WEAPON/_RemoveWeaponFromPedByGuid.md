@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x6E7EEB7AAE3C48EA
-int _REMOVE_WEAPON_FROM_PED_BY_GUID(Entity p0, Any* p1, unsigned int p2);
+int _REMOVE_WEAPON_FROM_PED_BY_GUID(Ped p0, Any* p1, Hash p2);
 ```
 
 ## Parameters

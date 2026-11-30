@@ -21,6 +21,6 @@ void _HOLD_INTERACTION(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_HOLD_INTERACTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction handle): sets bit 2 of +0x8C (FUN_145e53e10); 0xD54B3659 (just before) clears it; meaning of bit 2 unknown, verb invented"
+ "estimate_evidence": "(interaction) -> sets bit 2 of +0x8C; 0xD54B (just before) clears it; same call pattern as 0xD54B with func_030EF8. Verb invented."
 }
 ```

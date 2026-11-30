@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCC6FFA99B91E0EFC
-void _SET_PED_DEFENSIVE_AREA_SHAPE(Entity p0, int p1, BOOL p2, BOOL p3);
+void _SET_PED_DEFENSIVE_AREA_SHAPE(Ped p0, int p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

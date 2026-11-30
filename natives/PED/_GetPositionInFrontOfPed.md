@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xEF631C3EEEA7FB66
-Vector3 _GET_POSITION_IN_FRONT_OF_PED(Entity p0, float p1);
+Vector3 _GET_POSITION_IN_FRONT_OF_PED(Ped p0, float p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF0F51573FDBB2B13
-BOOL _TAG_IS_IN_LABEL(int p0, unsigned int p1);
+BOOL _TAG_IS_IN_LABEL(int p0, Hash p1);
 ```
 
 ## Parameters

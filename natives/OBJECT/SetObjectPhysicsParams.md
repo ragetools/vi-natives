@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x218206F00920916F
-void SET_OBJECT_PHYSICS_PARAMS(Entity p0, float p1, float p2, Vector3 p3, Vector3 p4, float p5, float p6, float p7);
+void SET_OBJECT_PHYSICS_PARAMS(Object p0, float p1, float p2, Vector3 p3, Vector3 p4, float p5, float p6, float p7);
 ```
 
 ## Parameters

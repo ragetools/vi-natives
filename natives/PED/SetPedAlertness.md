@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x3A50383585BB93AA
-void SET_PED_ALERTNESS(Entity p0, int p1);
+void SET_PED_ALERTNESS(Ped p0, int p1);
 ```
 
 ## Parameters

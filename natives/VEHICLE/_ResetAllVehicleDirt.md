@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x64F3F1110638A77E
-void _RESET_ALL_VEHICLE_DIRT(Entity p0);
+void _RESET_ALL_VEHICLE_DIRT(Vehicle p0);
 ```
 
 ## Parameters

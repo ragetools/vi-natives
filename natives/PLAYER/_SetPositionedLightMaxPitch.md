@@ -22,6 +22,6 @@ void _SET_POSITIONED_LIGHT_MAX_PITCH(int p0, float p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_POSITIONED_LIGHT_MAX_PITCH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (index, float rad) -> FUN_14450fe70: same 0x90-byte record +0x68 = value*57.2958 (degrees), +0x81 = 1; gamemodes sets it and 0xBC6D to one slider value (pi/2 in mode 3), getter 0xEF7E0783BE5A240B returns it; offsets +0x68 < +0x6c < +0x70 < +0x74 follow the handler order 68AB < BC6D < 83F2 < DCB6; axis words guessed"
+ "estimate_evidence": "same 0x90-byte light record +0x68 = radians*57.2958 (degrees), dirty +0x81; gamemodes sets it with 0xBC6D from one slider (pi/2 in mode 3); which axis is a guess"
 }
 ```

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list-signature-differs
 
 ```c
 // 0xB5D931480F975EE7
-Any CREATE_OBJECT_NO_OFFSET(Any p0, Vector3 p1, BOOL p2, BOOL p3, BOOL p4, BOOL p5, BOOL p6, int p7, Any p8, int p9);
+Any CREATE_OBJECT_NO_OFFSET(Any p0, Vector3 p1, BOOL p2, BOOL p3, Any p4, BOOL p5, BOOL p6, int p7, Any p8, int p9);
 ```
 
 ## Parameters

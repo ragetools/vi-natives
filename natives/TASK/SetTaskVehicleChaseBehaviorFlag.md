@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC9F2CE183399A553
-void SET_TASK_VEHICLE_CHASE_BEHAVIOR_FLAG(Entity p0, int p1, BOOL p2);
+void SET_TASK_VEHICLE_CHASE_BEHAVIOR_FLAG(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

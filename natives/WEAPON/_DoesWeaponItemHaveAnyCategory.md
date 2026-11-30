@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC1250C5A07910E4B
-BOOL _DOES_WEAPON_ITEM_HAVE_ANY_CATEGORY(int p0, Any* p1, int p2);
+BOOL _DOES_WEAPON_ITEM_HAVE_ANY_CATEGORY(int p0, Any p1, int p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _DOES_WEAPON_ITEM_HAVE_ANY_CATEGORY(int p0, Any* p1, int p2);
  "return_cells": 1,
  "estimate": "WEAPON::_DOES_WEAPON_ITEM_HAVE_ANY_CATEGORY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventory id, item key, int flags) -> bool: finds the inventory in DAT_14a922bd8 and the item by key (1410ff7b0 -> 140c59a70), then 144ab6600 tests the item: flag 1 tag 0x18, flag 2 tag 4 or hash 0x6FB18363, flag 4 hash 0x5AF0AE77; scripts pass 4 and 2 near GET_WEAPONTYPE_GROUP; pair of 0x053D, which tests the weapon info instead"
+ "estimate_evidence": "Finds the inventory by id in DAT_14a922bd8, the item by guid (1410ff7b0 -> 140c59a70), then 144ab6600 tests the item against category flags (2, 4); moneykidnap loops items until one passes flag 4 before SET_CURRENT_PED_WEAPON."
 }
 ```

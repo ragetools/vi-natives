@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1DB1E7D1420C2FDB
-Any _TEXT_LABEL_TO_STRING(Any p0, int p1);
+Any _TEXT_LABEL_TO_STRING(Any* p0, Any p1);
 ```
 
 ## Parameters

@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_PED_DAMAGE_MODIFIER_PROFILE
 
 ```c
 // 0x84A34B66F4F04D1E
-void _SET_PED_DAMAGE_MODIFIER_PROFILE(Entity p0, int p1);
+void _SET_PED_DAMAGE_MODIFIER_PROFILE(Ped p0, Hash profile);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **profile**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_PED_DAMAGE_MODIFIER_PROFILE(Entity p0, int p1);
  "calls": 7,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_DAMAGE_MODIFIER_PROFILE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,hash): FUN_144bdd610 -> damage-modifier record +0x44 = hash; scripts pass 0x2971702F or 0 (cleanup with 0x88C1(ped,0)); bracket _SET_CURRENT_DEFENSE_AGAINST_PLAYERS_MODIFIER < x < SET_PED_TO_PLAYER_WEAPON_DAMAGE_MODIFIER; noun a guess"
+ "evidence": "FUN_144bdd610: ped damage-modifier record (shared by 27 damage natives) +0x44 = hash; scripts pass 0x2971702F/0x432559EC when enabling and 0 on cleanup beside 0x88C1; sorts after _SET_CURRENT_DEFENSE_AGAINST_PLAYERS_MODIFIER | third blind reading agrees: _SET_PED_DAMAGE_PROFILE_OVERRIDE"
 }
 ```

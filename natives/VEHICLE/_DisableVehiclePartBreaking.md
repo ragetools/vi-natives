@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF4CDF374E3EB9E69
-void _DISABLE_VEHICLE_PART_BREAKING(Entity p0, int p1);
+void _DISABLE_VEHICLE_PART_BREAKING(Vehicle p0, int p1);
 ```
 
 ## Parameters

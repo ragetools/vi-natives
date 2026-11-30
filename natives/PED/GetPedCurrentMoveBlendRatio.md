@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x2D3AC8F409FE9A1E
-BOOL GET_PED_CURRENT_MOVE_BLEND_RATIO(Entity p0, Any* p1, Any* p2);
+BOOL GET_PED_CURRENT_MOVE_BLEND_RATIO(Ped p0, Vector3* p1, Vector3* p2);
 ```
 
 ## Parameters

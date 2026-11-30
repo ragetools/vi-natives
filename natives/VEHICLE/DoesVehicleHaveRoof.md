@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x1D786AA96BCE2FAF
-BOOL DOES_VEHICLE_HAVE_ROOF(Entity p0);
+BOOL DOES_VEHICLE_HAVE_ROOF(Vehicle p0);
 ```
 
 ## Parameters

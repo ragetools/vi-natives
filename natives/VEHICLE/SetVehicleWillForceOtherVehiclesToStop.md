@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x45EDAF98C943DDED
-void SET_VEHICLE_WILL_FORCE_OTHER_VEHICLES_TO_STOP(Entity p0, BOOL p1);
+void SET_VEHICLE_WILL_FORCE_OTHER_VEHICLES_TO_STOP(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

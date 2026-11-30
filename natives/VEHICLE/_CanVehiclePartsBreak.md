@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xAB22C6F2876507BD
-BOOL _CAN_VEHICLE_PARTS_BREAK(Entity p0);
+BOOL _CAN_VEHICLE_PARTS_BREAK(Vehicle p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _CAN_VEHICLE_PARTS_BREAK(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_CAN_VEHICLE_PARTS_BREAK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: CVehicle -> !(damage component +0x2b0 bit 0); getter of 0x5F3B5E8B3A87F93A (bit 0 = !toggle); scripts: if false -> 5F3B(veh,1); sorts after 7E41 and before CF82/_DISABLE_VEHICLE_PART_BREAKING; meaning of bit 0 is a guess"
+ "estimate_evidence": "returns !(damage component +0x2b0 bit 0), the flag 0x5F3B sets inverted; scripts: if false -> 0x5F3B(veh,true) before damaging a list of body parts (bonnet, bumperf, headlights)"
 }
 ```

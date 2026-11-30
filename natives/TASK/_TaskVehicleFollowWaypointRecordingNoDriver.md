@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1DDE51CFFBE2E856
-void _TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING_NO_DRIVER(Entity p0, int p1, int p2, int p3, int p4, int p5, float p6, BOOL p7, float p8, BOOL p9, int p10, float p11, float p12, Entity p13, Any p14, float p15, float p16, BOOL p17, float p18, float p19, int p20);
+void _TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING_NO_DRIVER(Entity p0, int p1, int p2, int p3, int p4, int p5, float p6, BOOL p7, float p8, BOOL p9, int p10, float p11, float p12, Entity p13, Any* p14, float p15, float p16, BOOL p17, float p18, float p19, int p20);
 ```
 
 ## Parameters

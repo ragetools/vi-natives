@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF7B925104D03C73F
-BOOL _IS_PED_HOLDING_WEAPON_AT_ATTACH_POINT(Entity p0, int p1);
+BOOL _IS_PED_HOLDING_WEAPON_AT_ATTACH_POINT(Ped p0, int p1);
 ```
 
 ## Parameters

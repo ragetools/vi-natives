@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC94D0C0D7C403E07
-void TASK_BARK(Entity p0, Entity p1, BOOL p2);
+void TASK_BARK(Ped p0, Ped p1, BOOL p2);
 ```
 
 ## Parameters

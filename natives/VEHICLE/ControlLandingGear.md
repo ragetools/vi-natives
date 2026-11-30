@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0xEA900015AEBAFFA7
-void CONTROL_LANDING_GEAR(Entity p0, int p1);
+void CONTROL_LANDING_GEAR(Vehicle p0, int p1);
 ```
 
 ## Parameters

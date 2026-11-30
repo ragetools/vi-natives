@@ -18,6 +18,6 @@ void _CLEAR_ACTIVE_DISPATCH();
  "return_cells": 0,
  "estimate": "LAW::_CLEAR_ACTIVE_DISPATCH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): 0x143eb8850 calls 0x145c04870(dispatch manager 0x1498f84c0, 1), which resets its state unless already 1; scripts call it at mission start beside perschar ownership calls; sorts before CLEAR_AREA"
+ "estimate_evidence": "() resets manager 0x1498f84c0: zeroes its state words and clears its two hash sets, clearing bit 0 of +0xc18 of an object when state was 1; called on race timers and before SET_TIME_SCALE"
 }
 ```

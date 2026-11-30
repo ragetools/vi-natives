@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB7AF8A9837B1EC7B
-void SET_VEHICLE_STOP_INSTANTLY_WHEN_PLAYER_INACTIVE(Entity p0, BOOL p1);
+void SET_VEHICLE_STOP_INSTANTLY_WHEN_PLAYER_INACTIVE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

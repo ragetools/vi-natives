@@ -20,6 +20,6 @@ int _POPULATION_GET_PLACED_PERSCHAR_STATE();
  "return_cells": 1,
  "estimate": "POPULATION::_POPULATION_GET_PLACED_PERSCHAR_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> int: stub, writes constant 0 under the 14aad44e0 lock; story000 tests it == 0 before calling 0x1BA2; only the bracket and position (between 0x1BA2 and 0x5079) give the name"
+ "estimate_evidence": "stub: writes constant 0 under the script lock; story000 tests it == 0 before 0x1BA2; name from position only"
 }
 ```

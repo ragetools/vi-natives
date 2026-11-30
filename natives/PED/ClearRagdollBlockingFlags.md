@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x302FF5B42792EFE0
-void CLEAR_RAGDOLL_BLOCKING_FLAGS(Entity p0, unsigned int p1);
+void CLEAR_RAGDOLL_BLOCKING_FLAGS(Ped p0, Hash p1);
 ```
 
 ## Parameters

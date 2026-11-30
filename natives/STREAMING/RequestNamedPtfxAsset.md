@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x43F2B1700D4DCAC4
-void REQUEST_NAMED_PTFX_ASSET(unsigned int p0);
+void REQUEST_NAMED_PTFX_ASSET(Hash p0);
 ```
 
 ## Parameters

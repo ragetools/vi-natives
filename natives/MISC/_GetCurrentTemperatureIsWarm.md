@@ -20,6 +20,6 @@ BOOL _GET_CURRENT_TEMPERATURE_IS_WARM();
  "return_cells": 1,
  "estimate": "MISC::_GET_CURRENT_TEMPERATURE_IS_WARM",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 14179c800: weather float 0x14ab49f68 > 0; script uses it with rain<0.01, snow<0.01, wind<=10 and 08:00-18:00 for warm-weather lines"
+ "estimate_evidence": "Returns weather float 14ab49f68 > 0; siblings 4022 (<0) and 8633 (==0). Scripts pick warm-weather lines on it and only close a convertible roof when it is false."
 }
 ```

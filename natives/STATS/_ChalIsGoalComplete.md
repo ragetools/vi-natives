@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x964F8E147088502A
-BOOL _CHAL_IS_GOAL_COMPLETE(unsigned int p0, unsigned int p1);
+BOOL _CHAL_IS_GOAL_COMPLETE(Hash p0, Hash p1);
 ```
 
 ## Parameters

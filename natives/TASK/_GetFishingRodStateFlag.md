@@ -23,6 +23,6 @@ BOOL _GET_FISHING_ROD_STATE_FLAG(Entity p0);
  "return_cells": 1,
  "estimate": "TASK::_GET_FISHING_ROD_STATE_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (rod entity) -> bool: same rod resolver 144ab2530 and component entry 0xF8C4FCF4 as 0xE0F77EF5F108143D, returns bit 3 of byte +0x29 (144333210); the fishing script enables player action 4 on it"
+ "estimate_evidence": "Same rod resolver 144ab2530 and component entry 0xF8C4FCF4 as 0xE0F77EF5; returns bit 3 of byte +0x29. One fishing story call site."
 }
 ```

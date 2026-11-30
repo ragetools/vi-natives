@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x790A5E6474E3089F
-BOOL _GET_FISHING_REEL_INPUT(Entity p0, Any* p1);
+BOOL _GET_FISHING_REEL_INPUT(Ped p0, Vector3* p1);
 ```
 
 ## Parameters

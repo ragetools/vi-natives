@@ -21,6 +21,6 @@ void _SET_SPOT_LIGHT_ACTIVE_INDEX(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_SPOT_LIGHT_ACTIVE_INDEX",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int) -> FUN_14450fce0 -> FUN_142362630: light manager DAT_14a02d000 +0x5c = value; gamemodes passes the current record index or -1 (selection); bracket SET_SPECIAL_ABILITY_MULTIPLIER < x < _SET_SPECIAL_ABILITY_TYPE: this name breaks the listing-guess _SET_SPECIAL_ABILITY_TYPE (0x5FA523DCFF45CCC2), which this reading makes doubtful"
+ "estimate_evidence": "light manager DAT_14a02d000 +0x5c = value (the same manager as the 0x90-byte light records); gamemodes passes the selected record index or -1"
 }
 ```

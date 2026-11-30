@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCBD0EB0DF539864D
-void GET_CURR_WEATHER_STATE(Any* p0, Any* p1, Any* p2);
+void GET_CURR_WEATHER_STATE(Hash* p0, Hash* p1, Vector3* p2);
 ```
 
 ## Parameters

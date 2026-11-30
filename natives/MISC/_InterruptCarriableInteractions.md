@@ -18,6 +18,6 @@ void _INTERRUPT_CARRIABLE_INTERACTIONS();
  "return_cells": 0,
  "estimate": "MISC::_INTERRUPT_CARRIABLE_INTERACTIONS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> void: under lock 0x149c3b600 walks the entity list 0x149c3b620 (count word +0x28) and zeroes +0x60 of each entry whose byte +0x69 is clear; the list is keyed by entity (14183afc0); callers sit beside TASK_CARRIABLE and SET_LOOTING_FLAG; meaning of +0x60 is a guess"
+ "estimate_evidence": "Under lock 0x149c3b600 walks the entity list at 0x149c3b620 and zeroes +0x60 of each entry whose byte +0x69 is clear; called from mission cleanup code. Noun guessed."
 }
 ```

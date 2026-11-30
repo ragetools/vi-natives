@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x175210AED6D16017
-void SET_VEHICLE_TOW_TRUCK_ARM_POSITION(Entity p0, float p1);
+void SET_VEHICLE_TOW_TRUCK_ARM_POSITION(Vehicle p0, float p1);
 ```
 
 ## Parameters

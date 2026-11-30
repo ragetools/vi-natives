@@ -23,6 +23,6 @@ void _REMOVE_SCRIPTED_SAFE_SPHERE(float p0, float p1, float p2);
  "return_cells": 0,
  "estimate": "MISC::_REMOVE_SCRIPTED_SAFE_SPHERE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (x, y, radius) -> 142feb500: removes the matching entry (position and radius within epsilon) from a 5-slot ring of spheres DAT_147f00c90 (count +0xd38); the add is 0xEB4BDA9D2F48B992 (after ADD_OWNED_EXPLOSION, 142feb480); 1401de0d0 tests entity positions against the spheres; one call with radius 30.0; noun guessed"
+ "estimate_evidence": "(x, y, radius): removes the entry matching within 0.001 from a 5-slot ring of spheres at 0x147f00c90 (count +0xd38) and compacts it; clubscuffle passes a position and 30.0; what the spheres block is unread."
 }
 ```

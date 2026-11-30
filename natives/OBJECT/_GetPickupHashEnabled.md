@@ -24,6 +24,6 @@ BOOL _GET_PICKUP_HASH_ENABLED(int p0, int p1);
  "return_cells": 1,
  "estimate": "OBJECT::_GET_PICKUP_HASH_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, byte) -> bool: 144c1f1c0 -> 14293f770(DAT_14aae3828 map, hash, byte): entry found with +5 == byte; the setter is 0x3A5F (hash array + byte via 14293f820, estimate _SET_OBJECT_TYPES_ENABLED), which gamemodes calls with {hash},1 when this is false; between _GET_OFFSET_FROM_COORD_AND_ROTATION_IN_WORLD_COORDS and GET_PICKUP_OBJECT, so GET_PICKUP_[A-N]; noun a guess"
+ "estimate_evidence": "(hash, byte) -> looks hash up in global map DAT_14aae3828 (0x90-byte groups); true when entry +5 == type and bit0 of +4 set; gamemodes calls it with (id, 1) to gate a method; between GET_OFFSET_FROM_COORD... and GET_PICKUP_OBJECT."
 }
 ```

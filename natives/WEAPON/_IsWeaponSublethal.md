@@ -23,6 +23,6 @@ BOOL _IS_WEAPON_SUBLETHAL(int p0);
  "return_cells": 1,
  "estimate": "WEAPON::_IS_WEAPON_SUBLETHAL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (weaponHash)->bool: 14213ba20 = info+0x362 bit 0x20, the bit 0xFE84 and 0xD1DA require clear; scripts list it with binoculars/0x6B75 as non-weapons; bracket (265C,DC35)"
+ "estimate_evidence": "Weapon info lookup (shared with IS_WEAPON_MELEE_WEAPON/_IS_WEAPON_LAUNCHER) returns info+0x362 bit 0x20; scripts test it beside knife/throwable checks and return !this, treating flagged weapons as non-harmful; exact noun guessed."
 }
 ```

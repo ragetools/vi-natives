@@ -22,6 +22,6 @@ void _SET_SCENARIO_POINT_ACCESSIBLE(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "TASK::_SET_SCENARIO_POINT_ACCESSIBLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (scenario point, bool): 141930a50 finds the point in manager DAT_14ab5d000 and sets bit 25 of +0x50 to !bool; scripts call it with the same value right after _SET_SCENARIO_POINT_ACTIVE, which clears bit 11 of +0x70; bracket _SET_SCENARIO_GROUP_ENABLED_HASH.._SET_SCENARIO_POINT_ACTIVE"
+ "estimate_evidence": "Looks up the scenario point in manager 0x14ab5d000 and stores !toggle in bit 25 of +0x50; scripts pass 0 on newly created points and right beside _SET_SCENARIO_POINT_ACTIVE(point, 0); noun guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x48835B97F38E7FFE
-void _UI_PROMPT_CONTEXT_SET_RADIUS(int p0, float p1);
+void _UI_PROMPT_CONTEXT_SET_RADIUS(Prompt p0, float p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xA0F855F83DB2884B
-BOOL _GET_RANDOM_WATER_NODE(Vector3 p0, float p1, BOOL p2, BOOL p3, BOOL p4, Any* p5, Any* p6);
+BOOL _GET_RANDOM_WATER_NODE(Vector3 p0, float p1, BOOL p2, BOOL p3, BOOL p4, Any p5, Any* p6);
 ```
 
 ## Parameters

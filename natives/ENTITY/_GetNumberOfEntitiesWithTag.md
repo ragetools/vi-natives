@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE692F121AA0A2CCA
-unsigned int _GET_NUMBER_OF_ENTITIES_WITH_TAG(int p0, int p1, Any* p2);
+Hash _GET_NUMBER_OF_ENTITIES_WITH_TAG(int p0, int p1, Any* p2);
 ```
 
 ## Parameters

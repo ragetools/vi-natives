@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x36077FC254CEAAEA
-void SET_VEHICLE_STRONG(Entity p0, BOOL p1);
+void SET_VEHICLE_STRONG(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

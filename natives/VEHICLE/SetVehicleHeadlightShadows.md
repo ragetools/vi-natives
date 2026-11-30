@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x88638E3B8C6873BA
-void SET_VEHICLE_HEADLIGHT_SHADOWS(Entity p0, BOOL p1);
+void SET_VEHICLE_HEADLIGHT_SHADOWS(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

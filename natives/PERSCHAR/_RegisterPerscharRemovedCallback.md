@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB31A695CA55825E5
-void _REGISTER_PERSCHAR_REMOVED_CALLBACK(Any* p0);
+void _REGISTER_PERSCHAR_REMOVED_CALLBACK(Any p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _REGISTER_PERSCHAR_REMOVED_CALLBACK(Any* p0);
  "return_cells": 0,
  "estimate": "PERSCHAR::_REGISTER_PERSCHAR_REMOVED_CALLBACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (System.Delegate) -> void: as 0x0166 but appends to the second queue 0x1478aba30/34 (1459496a0); worldevents registers a handler here; which event is a guess, kept after 0x0166 by address"
+ "estimate_evidence": "twin of 0x0166: delegate appended to the second callback queue 0x1478aba30 of the perschar table (1459496a0); registered in cleanup/Method_8 paths beside _REGISTER_ENTITY_EVENT_HANDLER; which event is a guess"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC5BC713F4A53174D
-void FIND_ALL_ATTACHED_CARRIABLE_ENTITIES(Entity p0, int p1);
+void FIND_ALL_ATTACHED_CARRIABLE_ENTITIES(Ped p0, ItemSet p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0FCD5772D974C514
-BOOL _GET_BLOCKING_OF_NON_TEMPORARY_EVENTS(Entity p0);
+BOOL _GET_BLOCKING_OF_NON_TEMPORARY_EVENTS(Ped p0);
 ```
 
 ## Parameters

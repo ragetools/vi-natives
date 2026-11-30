@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1CE39AED1B36A1F5
-void _SET_PED_GROUND_VEHICLE(Entity p0, Entity p1);
+void _SET_PED_GROUND_VEHICLE(Ped p0, Vehicle p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x2FB102F52A8CC950
-BOOL _TRY_GET_VEHICLE_CONTROL_INPUT_VALUE(Entity p0, Any p1, Any* p2);
+BOOL _TRY_GET_VEHICLE_CONTROL_INPUT_VALUE(Vehicle p0, Any p1, Vector3* p2);
 ```
 
 ## Parameters

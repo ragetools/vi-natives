@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5DFFE3EBA86A0418
-void SET_DISABLE_VEHICLE_PETROL_TANK_DAMAGE(Entity p0, BOOL p1);
+void SET_DISABLE_VEHICLE_PETROL_TANK_DAMAGE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

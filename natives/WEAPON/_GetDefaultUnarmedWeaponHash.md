@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x12D191DEF700EF66
-unsigned int _GET_DEFAULT_UNARMED_WEAPON_HASH(Entity p0);
+Hash _GET_DEFAULT_UNARMED_WEAPON_HASH(Ped p0);
 ```
 
 ## Parameters

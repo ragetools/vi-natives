@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x17CDB10CB8FF5BE9
-int GET_PED_MAX_HEALTH(Entity p0);
+int GET_PED_MAX_HEALTH(Ped p0);
 ```
 
 ## Parameters

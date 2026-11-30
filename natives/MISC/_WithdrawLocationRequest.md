@@ -23,6 +23,6 @@ BOOL _WITHDRAW_LOCATION_REQUEST(int p0);
  "return_cells": 1,
  "estimate": "MISC::_WITHDRAW_LOCATION_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> bool: 0x143cdb0c0 removes (current thread +0x348, hash) from list 0x1492dfb20 (0x143cdb130) and then 0x142f6ce90 erases the hash from set 0x149e25470; inverse of C348 in the same script cleanup; sorts after 7192 and before _WORLD_STATE_IS_REQUESTED_BY_SCRIPT (estimate)"
+ "estimate_evidence": "0x143cdb0c0 removes (current thread, hash) from list 0x1492dfb20 and on success erases hash from set 0x149e25470, returning whether it was found; inverse of 0xC348; shared.cs calls it once when its flag f_3C is set"
 }
 ```

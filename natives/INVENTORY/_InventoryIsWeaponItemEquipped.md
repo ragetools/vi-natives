@@ -1,17 +1,17 @@
 ---
 ns: INVENTORY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _INVENTORY_IS_WEAPON_ITEM_EQUIPPED
 
 ```c
 // 0xDF7F8024FCA558F1
-BOOL _INVENTORY_IS_WEAPON_ITEM_EQUIPPED(int p0, Any* p1);
+BOOL _INVENTORY_IS_WEAPON_ITEM_EQUIPPED(int inventoryId, Any* guid);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **inventoryId**:
+* **guid**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _INVENTORY_IS_WEAPON_ITEM_EQUIPPED(int p0, Any* p1);
  "calls": 75,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "INVENTORY::_INVENTORY_IS_WEAPON_ITEM_EQUIPPED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (inventoryId, &guid) -> bool: item by guid (145416470 on inventory+0x10), its type (vfunc +8) must be 0x4DD307D3, then 1404e2e40 walks the parent chain (+0x30) to the +0x70 root entry of the inventory; namespace votes WEAPON; the type hash is unresolved, so weapon is a guess"
+ "evidence": "(inventoryId, &guid): item by guid (inventory+0x10 lookup), item type 0x4DD307D3 required, then 1404e2e40 walks the parent chain (shared with REQUEST_WEAPON_HIGH_DETAIL_MODEL); scripts skip fishing rods when true | blind second reading: _INVENTORY_IS_WEAPON_ITEM"
 }
 ```

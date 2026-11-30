@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x12BF570B582320B2
-void SET_CAN_ADJUST_GROUND_CLEARANCE(Entity p0, BOOL p1);
+void SET_CAN_ADJUST_GROUND_CLEARANCE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

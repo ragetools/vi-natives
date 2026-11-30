@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1E5C6769E414BD3C
-int _REQUEST_SCENARIO_TYPE_FOR_PED(Entity p0, unsigned int p1, int p2, int p3);
+int _REQUEST_SCENARIO_TYPE_FOR_PED(Ped p0, Hash p1, int p2, int p3);
 ```
 
 ## Parameters

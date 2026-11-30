@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFC28595CA0088AF6
-BOOL _SET_ENTITY_WEAPON_STORAGE(Entity p0, Entity p1, Any* p2);
+BOOL _SET_ENTITY_WEAPON_STORAGE(Entity p0, Entity p1, Any p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ BOOL _SET_ENTITY_WEAPON_STORAGE(Entity p0, Entity p1, Any* p2);
  "return_cells": 1,
  "estimate": "WEAPON::_SET_ENTITY_WEAPON_STORAGE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, entity, array of weapon records {hash f_8, Guid f_C, f_1C, f_20}) -> bool: FUN_1444ef440 requires a ped (type 3) with inventory (FUN_144da28f0, FUN_1450e1520), a non-vehicle target or a vehicle passing FUN_1410f1f00, then walks the records; one call in gamemodes after collecting the player's weapons into the records and SET_CURRENT_PED_WEAPON_BY_GUID; meaning a guess"
+ "estimate_evidence": "Requires a ped with an inventory and a non-vehicle target entity; reads an array of weapon records (hash, guid, two fields) and returns success; reaches REQUEST_WEAPON_HIGH_DETAIL_MODEL helpers; one gamemodes call with playerPed, a stored entity and an array"
 }
 ```

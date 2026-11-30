@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x513A2986E7829A0C
-void _SET_PERSCHAR_SCHEDULE(unsigned int p0, int p1);
+void _SET_PERSCHAR_SCHEDULE(Hash p0, int p1);
 ```
 
 ## Parameters

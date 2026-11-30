@@ -1,17 +1,17 @@
 ---
 ns: GRAPHICS
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_LIGHT_VISIBLE
 
 ```c
 // 0xE998671F8936516F
-void _SET_LIGHT_VISIBLE(int p0, BOOL p1);
+void _SET_LIGHT_VISIBLE(int light, BOOL toggle);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **light**:
+* **toggle**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_LIGHT_VISIBLE(int p0, BOOL p1);
  "calls": 2,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "GRAPHICS::_SET_LIGHT_VISIBLE",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (light,bool) -> FUN_1445122d0: entry byte +0x40, dirty +0x81; set to 1 when the light is created"
+ "evidence": "(light,bool) -> FUN_1445122d0: light entry byte +0x40, dirty +0x81; set to 1 when the light is created; sorts after _SET_LIGHT_TYPE | blind second reading: _SET_LIGHT_VISIBLE"
 }
 ```

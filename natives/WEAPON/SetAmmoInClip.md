@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x29A34B68232D56CB
-BOOL SET_AMMO_IN_CLIP(Entity p0, unsigned int p1, int p2);
+BOOL SET_AMMO_IN_CLIP(Ped p0, Hash p1, int p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3AC92C60BBEA0759
-BOOL IS_CAM_RENDERING(int p0);
+BOOL IS_CAM_RENDERING(Cam p0);
 ```
 
 ## Parameters

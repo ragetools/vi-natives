@@ -1,17 +1,17 @@
 ---
 ns: ENTITY
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _SET_ENTITY_INTERACTION_ENTITY
 
 ```c
 // 0x6FE4EF4D0BD57244
-void _SET_ENTITY_INTERACTION_ENTITY(Entity p0, Entity p1);
+void _SET_ENTITY_INTERACTION_ENTITY(Entity p0, Entity target);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **target**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_ENTITY_INTERACTION_ENTITY(Entity p0, Entity p1);
  "calls": 5,
  "arg_cells": 4,
  "return_cells": 0,
- "estimate": "ENTITY::_SET_ENTITY_INTERACTION_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, entity): FUN_143c26cd0 resolves both, gets component 0x21 of the first (FUN_1450da490) and links the second (FUN_140f98180); keysbosscleanup, with _SET_ENTITY_CARRYING_FLAG; sorts _SET_ENTITY_INTERACTION_ENABLED (BEA3) < it < _FLAGS (D2E2)"
+ "evidence": "(entity, entity): resolves both, gets carriable component 0x21 of the first and stores the second's handle at +0xFD0; keysbosscleanup links a carried object to a vehicle after _SET_ENTITY_CARRYING_FLAG. | blind second reading: _SET_ENTITY_INTERACTION_LINKED_ENTITY"
 }
 ```

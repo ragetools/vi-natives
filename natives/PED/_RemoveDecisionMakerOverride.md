@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xB5420FA979ACD641
-void _REMOVE_DECISION_MAKER_OVERRIDE(Entity p0);
+void _REMOVE_DECISION_MAKER_OVERRIDE(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCB50C32EB2E09E03
-void TASK_START_SCENARIO_AT_POSITION(Entity p0, unsigned int p1, Vector3 p2, float p3, int p4, BOOL p5, BOOL p6, int p7, float p8, BOOL p9);
+void TASK_START_SCENARIO_AT_POSITION(Ped p0, Hash p1, Vector3 p2, float p3, int p4, BOOL p5, BOOL p6, int p7, float p8, BOOL p9);
 ```
 
 ## Parameters

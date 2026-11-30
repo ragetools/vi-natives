@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF594F09F7EFE2CD5
-float GET_CAM_FOV(int p0);
+float GET_CAM_FOV(Cam p0);
 ```
 
 ## Parameters

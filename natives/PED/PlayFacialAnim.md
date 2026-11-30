@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5363FF121E19A357
-void PLAY_FACIAL_ANIM(Entity p0, int p1, int p2);
+void PLAY_FACIAL_ANIM(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAC5CBAA61744C33D
-BOOL REMOVE_SHOCKING_EVENT(int p0);
+BOOL REMOVE_SHOCKING_EVENT(ScrHandle p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x4A9663B789EF56CA
-unsigned int _GET_VEHICLE_SCRIPT_TASK_STATUS(Entity p0, int p1, BOOL p2);
+Hash _GET_VEHICLE_SCRIPT_TASK_STATUS(Vehicle p0, int p1, BOOL p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xF4D6BEFD8B3D4C23
-void _REMOVE_AMBIENT_AVOIDANCE_RESTRICTION(int p0);
+void _REMOVE_AMBIENT_AVOIDANCE_RESTRICTION(Volume p0);
 ```
 
 ## Parameters

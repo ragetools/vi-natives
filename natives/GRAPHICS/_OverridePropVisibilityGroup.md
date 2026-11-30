@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x7CCAEC052B6D8675
-void _OVERRIDE_PROP_VISIBILITY_GROUP(unsigned int p0, BOOL p1);
+void _OVERRIDE_PROP_VISIBILITY_GROUP(Hash p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _OVERRIDE_PROP_VISIBILITY_GROUP(unsigned int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "GRAPHICS::_OVERRIDE_PROP_VISIBILITY_GROUP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (group hash, BOOL): thunk 1457d93e0 -> 141616bc0 group index -> 1418e30f0 writes byte +0x2c of the 0x30-byte record in DAT_147528990 and recurses over its children; set/cleared in pairs by club and finale scripts (0x13A72581, 0x0AC30453, 0x765EA8BA); sorts after the item form 0xB8D9"
+ "estimate_evidence": "141616bc0 group index -> writes byte +0x2c of the 0x30-byte group record in DAT_147528990 and recurses over its children; same tables as 0xB8D9; scripts set groups to 1 in mission cleanup"
 }
 ```

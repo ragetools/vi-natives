@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE85EAEBA0C025659
-void _GET_ENTITY_WORLD_POSITION_OF_DIMENSIONS(Entity p0, Any* p1, Any* p2);
+void _GET_ENTITY_WORLD_POSITION_OF_DIMENSIONS(Vector3 p0, Vector3* p1, Vector3* p2);
 ```
 
 ## Parameters

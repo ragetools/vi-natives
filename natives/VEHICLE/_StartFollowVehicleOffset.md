@@ -34,6 +34,6 @@ void _START_FOLLOW_VEHICLE_OFFSET(Entity p0, Entity p1, float p2, float p3, floa
  "return_cells": 0,
  "estimate": "VEHICLE::_START_FOLLOW_VEHICLE_OFFSET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, other vehicle, 9 floats, 3 bools) -> 144a9aa20: two distinct CVehicles, 144a11ba0 finds the first vehicle's engine task 0x224/0x225/0x226 (by type +0xfa: default / 7..8 / 9..11) in component 144fe39f0, 1449fead0 builds the parameters and 144a11b70 applies them; airportheistfinale passes (7.65, +-7.5, 60, 3.77, 0, 0.15, 0.511, 1, 2, 1,1,1); 0x528B stops it; START_F < START"
+ "estimate_evidence": "Two distinct vehicles; finds the first vehicle's engine task 0x224..0x226 (by vehicle type) and pushes a follow config with the second vehicle, 9 floats and 3 bools; airportheistfinale passes side offset +-7.5; 0x528B ends it."
 }
 ```

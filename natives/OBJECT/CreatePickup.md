@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC22A05A7045F73AF
-Entity CREATE_PICKUP(unsigned int p0, Vector3 p1, unsigned int p2, int p3, BOOL p4, unsigned int p5, int p6, float p7, Entity p8, int p9);
+Pickup CREATE_PICKUP(Hash p0, Vector3 p1, Hash p2, int p3, BOOL p4, Hash p5, int p6, float p7, Entity p8, int p9);
 ```
 
 ## Parameters

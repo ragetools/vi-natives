@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x4393C2F18484220C
-BOOL IS_VEHICLE_A_CONVERTIBLE(Entity p0, BOOL p1);
+BOOL IS_VEHICLE_A_CONVERTIBLE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0xE938BD84E5FBA373
-void CLEAR_PED_TARGET_ACTION_DISABLE_FLAG(Entity p0, int p1);
+void CLEAR_PED_TARGET_ACTION_DISABLE_FLAG(Ped p0, int p1);
 ```
 
 ## Parameters

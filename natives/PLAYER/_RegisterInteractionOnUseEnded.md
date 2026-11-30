@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x5223E33416987939
-void _REGISTER_INTERACTION_ON_USE_ENDED(int p0, Any p1);
+void _REGISTER_INTERACTION_ON_USE_ENDED(int p0, Any* p1);
 ```
 
 ## Parameters

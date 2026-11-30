@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xE5DA754A18F1D809
-void _STAT_HOBBY_CHALLENGE_PROGRESS(unsigned int p0, int p1, int p2, BOOL p3);
+void _STAT_HOBBY_CHALLENGE_PROGRESS(Hash p0, int p1, int p2, BOOL p3);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ void _STAT_HOBBY_CHALLENGE_PROGRESS(unsigned int p0, int p1, int p2, BOOL p3);
  "return_cells": 0,
  "estimate": "STATS::_STAT_HOBBY_CHALLENGE_PROGRESS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (activity hash, challenge hash, int, bool) -> 143334160 posts message 0xce; callers pass func_2562CA(activity), func_4228A6(challenge), count+1 and a flag; also keysbossradarstation"
+ "estimate_evidence": "Posts telemetry message 0xce (4 fields) via 143334160 to the stats event queue; callers pass func_2562CA(activity), func_4228A6(challenge) for treadmill/bike, count+1 and a flag. Noun guessed."
 }
 ```

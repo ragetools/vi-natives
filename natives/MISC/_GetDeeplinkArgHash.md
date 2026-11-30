@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xFF0AA891B3A969D9
-BOOL _GET_DEEPLINK_ARG_HASH(int p0, Any* p1);
+BOOL _GET_DEEPLINK_ARG_HASH(int p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _GET_DEEPLINK_ARG_HASH(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_DEEPLINK_ARG_HASH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key, &out) -> found: same argument store, 142930470 converts through 144fc2180 to a 4-byte value; third of the four typed argument getters"
+ "estimate_evidence": "Same argument store as 0x9887; 142930470 converts the text through 144fc2180 to a 4-byte hash written to *out; returns found. Third of the four typed argument getters tried in one shared.cs chain."
 }
 ```

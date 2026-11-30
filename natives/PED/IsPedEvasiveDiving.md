@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x91EFA767BEB9BE3D
-BOOL IS_PED_EVASIVE_DIVING(Entity p0, Any* p1);
+BOOL IS_PED_EVASIVE_DIVING(Ped p0, Any* p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB0DB962C379802EB
-int GET_VEHICLE_DOOR_LOCK_STATUS(Entity p0);
+int GET_VEHICLE_DOOR_LOCK_STATUS(Vehicle p0);
 ```
 
 ## Parameters

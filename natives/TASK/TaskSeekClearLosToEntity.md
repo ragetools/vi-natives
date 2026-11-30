@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x9773DF5B7280D59C
-void TASK_SEEK_CLEAR_LOS_TO_ENTITY(Entity p0, Entity p1, float p2, float p3, float p4);
+void TASK_SEEK_CLEAR_LOS_TO_ENTITY(Ped p0, Entity p1, float p2, float p3, float p4);
 ```
 
 ## Parameters

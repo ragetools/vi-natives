@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC20997AF2658F6AD
-BOOL _JUNCTION_GET_ENTRANCE_INFO(int p0, int p1, Any* p2);
+BOOL _JUNCTION_GET_ENTRANCE_INFO(int p0, int p1, Any p2);
 ```
 
 ## Parameters

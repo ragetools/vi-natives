@@ -23,6 +23,6 @@ int _GET_ITEM_PARENT_KEY(int p0);
  "return_cells": 1,
  "estimate": "ITEMDATABASE::_GET_ITEM_PARENT_KEY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: item key -> item key: sorted table DAT_14a922f18 (by +0x20), when loaded (+0x19) def +0x10 -> +0xC converted by 140019da0, -1 otherwise; shared passes the result to a 0x30AA1CF3 lookup; between 0x84DF289BC5755C43 and 0x3B68CCEB6494CEB8 (same item-table family)"
+ "estimate_evidence": "Sorted item table DAT_14a922f18 (key +0x20), when loaded returns def+0x10 -> +0xC converted by 140019da0, else -1; shared feeds the result to a 'sell_shop_default' price lookup."
 }
 ```

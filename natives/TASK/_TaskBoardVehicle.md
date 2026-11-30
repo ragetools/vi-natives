@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x7C8340831AC2E852
-void _TASK_BOARD_VEHICLE(Entity p0, Entity p1, int p2, int p3, float p4, int p5);
+void _TASK_BOARD_VEHICLE(Ped p0, Vehicle p1, int p2, int p3, float p4, int p5);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x187C68171888220C
-int GET_NUMBER_OF_VEHICLE_DOORS(Entity p0);
+int GET_NUMBER_OF_VEHICLE_DOORS(Vehicle p0);
 ```
 
 ## Parameters

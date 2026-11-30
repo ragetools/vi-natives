@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF78CE8CD753892EB
-void TASK_WANDER_AND_CONVERSE_WITH_PED(Entity p0, Entity p1, BOOL p2, BOOL p3);
+void TASK_WANDER_AND_CONVERSE_WITH_PED(Ped p0, Ped p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

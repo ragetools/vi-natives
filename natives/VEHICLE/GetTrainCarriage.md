@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB3246CD32F04F6C5
-Entity GET_TRAIN_CARRIAGE(Entity p0, int p1);
+Vehicle GET_TRAIN_CARRIAGE(Vehicle p0, int p1);
 ```
 
 ## Parameters

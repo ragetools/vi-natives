@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xEBCABA7C80DBE5F2
-void TASK_VEHICLE_DRIVE_TO_DESTINATION(Entity p0, Entity p1, Vector3 p2, float p3, unsigned int p4, int p5, float p6, float p7, BOOL p8, BOOL p9);
+void TASK_VEHICLE_DRIVE_TO_DESTINATION(Ped p0, Vehicle p1, Vector3 p2, float p3, Hash p4, int p5, float p6, float p7, BOOL p8, BOOL p9);
 ```
 
 ## Parameters

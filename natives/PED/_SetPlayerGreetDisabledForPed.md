@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xEAC984ABE6E8C3C0
-void _SET_PLAYER_GREET_DISABLED_FOR_PED(Entity p0, int p1, int p2);
+void _SET_PLAYER_GREET_DISABLED_FOR_PED(Ped p0, int p1, int p2);
 ```
 
 ## Parameters

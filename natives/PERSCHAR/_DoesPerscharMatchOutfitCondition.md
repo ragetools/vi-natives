@@ -24,6 +24,6 @@ BOOL _DOES_PERSCHAR_MATCH_OUTFIT_CONDITION(int p0, int p1);
  "return_cells": 1,
  "estimate": "PERSCHAR::_DOES_PERSCHAR_MATCH_OUTFIT_CONDITION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: charHash + hash -> 1427a3dc0: perschar 145168730 -> ped (+0x38 -> +0x1b0 handle), entry in DAT_14ab569e0, 1427a3bc0 checks the ped's appearance against it using the kit table, entry byte +0x1d adds a check of the 0x948 perschar record; perschar twin of 0x96E9"
+ "estimate_evidence": "perschar hash -> its ped, then the same outfit condition table 0x14ab569e0 check (0x1427a3dc0); scripts pass _GET_PLAYER_CHARACTER_HASH / _GET_PARTNER_PLAYER_CHARACTER_HASH with 0x434FA23F, 0x9D84E0AF, 0x57CFC611"
 }
 ```

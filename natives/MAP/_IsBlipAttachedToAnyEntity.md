@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x7072A1E116098987
-BOOL _IS_BLIP_ATTACHED_TO_ANY_ENTITY(int p0);
+BOOL _IS_BLIP_ATTACHED_TO_ANY_ENTITY(Blip p0);
 ```
 
 ## Parameters

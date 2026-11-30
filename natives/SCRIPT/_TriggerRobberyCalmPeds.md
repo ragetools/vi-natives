@@ -21,6 +21,6 @@ void _TRIGGER_ROBBERY_CALM_PEDS(int p0);
  "return_cells": 0,
  "estimate": "SCRIPT::_TRIGGER_ROBBERY_CALM_PEDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 14446ab90 -> 142dfe180: site by hash, applies hash 0x11F803DE to every ped in site +0xf0/+0xf8; called on cleanup and when a counter reaches 0"
+ "estimate_evidence": "site by hash: applies 0x11F803DE to every ped in site +0xf0/+0xf8, sets entry flag 0x2000, site state +0x18c = 1 and notifies; called on cleanup before SET_BLOCKING_OF_NON_TEMPORARY_EVENTS(ped,0)"
 }
 ```

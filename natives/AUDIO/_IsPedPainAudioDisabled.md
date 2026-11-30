@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xC02AB9DC172DC0E7
-BOOL _IS_PED_PAIN_AUDIO_DISABLED(Entity p0);
+BOOL _IS_PED_PAIN_AUDIO_DISABLED(Ped p0);
 ```
 
 ## Parameters

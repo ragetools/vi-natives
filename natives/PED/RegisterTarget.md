@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x05CB045DD0DA2651
-void REGISTER_TARGET(Entity p0, Entity p1, BOOL p2);
+void REGISTER_TARGET(Ped p0, Ped p1, BOOL p2);
 ```
 
 ## Parameters

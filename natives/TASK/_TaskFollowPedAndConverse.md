@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x11DECFABEA00D8D0
-void _TASK_FOLLOW_PED_AND_CONVERSE(Entity p0, Entity p1, int p2, Any p3, Vector3 p4, Any p5, Any p6);
+void _TASK_FOLLOW_PED_AND_CONVERSE(Entity p0, Ped p1, Any p2, Any p3, Any* p4, Any p5, Any p6, Any p7);
 ```
 
 ## Parameters
@@ -18,6 +18,7 @@ void _TASK_FOLLOW_PED_AND_CONVERSE(Entity p0, Entity p1, int p2, Any p3, Vector3
 * **p4**:
 * **p5**:
 * **p6**:
+* **p7**:
 
 ## Research
 ```json

@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0x4E2FDF60E29312C1
-void FORCE_ALL_HEADING_VALUES_TO_ALIGN(Entity p0);
+void FORCE_ALL_HEADING_VALUES_TO_ALIGN(Ped p0);
 ```
 
 ## Parameters

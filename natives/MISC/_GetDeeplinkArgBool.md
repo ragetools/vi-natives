@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9887ABBBBA8F8913
-BOOL _GET_DEEPLINK_ARG_BOOL(int p0, Any* p1);
+BOOL _GET_DEEPLINK_ARG_BOOL(int p0, Any p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _GET_DEEPLINK_ARG_BOOL(int p0, Any* p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_DEEPLINK_ARG_BOOL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key, &out) -> found: manager DAT_147bb4f18 (FUN_14154c9a0, the one 0x5A92 sends \"mode=Story000\"), lookup FUN_141dfa490 then 142930330 parses the text against \"true\"/\"yes\"/\"1\"/\"false\"/\"no\"; scripts try 0x2CA5 (present), 0x3821, 0x9887, 0xE565, 0xFF0A on each key; DEEPLINK is a guess, BOOL is shown"
+ "estimate_evidence": "143ce2eb0: if the launch-argument manager (14154c9a0) holds the key (141dfa490), lower-cases its text and parses true/yes/1 vs false/no/0 into *out; returns found. shared.cs tries it in a chain of typed argument getters."
 }
 ```

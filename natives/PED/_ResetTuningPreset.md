@@ -18,6 +18,6 @@ void _RESET_TUNING_PRESET();
  "return_cells": 0,
  "estimate": "PED::_RESET_TUNING_PRESET",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 141d6c090 points 0x146dd5860 back at the default record 0x14a9e8a40; 0xB51A selects a record by hash from the sorted 0x88-byte table 0x14a9e8a30 into the same pointer, read by ~25 functions (1408d1ce0.., 142e8b9b0 picks random ints in [+0x54,+0x58]); clubs call it on cleanup; what is tuned is unknown"
+ "estimate_evidence": "() -> 141d6c090 points 0x146dd5860 back at the default record 0x14a9e8a40; 0xB51AA43C1C6F19CA selects a record by hash from the sorted 0x88-byte table into the same pointer; called in club script cleanup"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x33D8038EC5429B60
-int _GET_VEHICLE_RADIO_STATION_INDEX(Entity p0);
+int _GET_VEHICLE_RADIO_STATION_INDEX(Vehicle p0);
 ```
 
 ## Parameters

@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_POINT_DIALOGUE_CONTEXT(int p0, int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_POINT_DIALOGUE_CONTEXT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low,order: (interaction group, hash): command vtable 0x146625CF0 writes group +0xC4; hashes from (law, gender) contexts; unsettled"
+ "estimate_evidence": "FUN_144511660: on the interaction group a nonzero hash queues a command (vtable 0x146625cf0); scripts pass hashes built from (\"law\", gender) or the same character hash as 0xA8EB713BC9EADFD5; 529 sites"
 }
 ```

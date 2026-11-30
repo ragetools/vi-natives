@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCCDFF9A55E50E9F7
-int CREATE_ITEMSET(BOOL p0);
+ScrHandle CREATE_ITEMSET(BOOL p0);
 ```
 
 ## Parameters

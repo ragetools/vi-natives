@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xC97EB5637561E5B9
-void _UNREGISTER_LAW_RECORD_CALLBACK(Any* p0);
+void _UNREGISTER_LAW_RECORD_CALLBACK(Any p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _UNREGISTER_LAW_RECORD_CALLBACK(Any* p0);
  "return_cells": 0,
  "estimate": "LAW::_UNREGISTER_LAW_RECORD_CALLBACK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (delegate): 143c1b5f0 -> 142b40870(0, delegate) removes the callback 0xCF65 added to list 0 (same delegate func_02B5A8 in shared.cs); 0x931F is the list-1 twin"
+ "estimate_evidence": "143c1b5f0 finds the delegate in callback map 0x147bdbbb0 (400-byte entries) and removes it from list 0; shared.cs removes the same func_02B5A8 that 0xCF65 registered."
 }
 ```

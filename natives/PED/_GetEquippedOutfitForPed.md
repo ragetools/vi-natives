@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC876053467457493
-int _GET_EQUIPPED_OUTFIT_FOR_PED(Entity p0);
+int _GET_EQUIPPED_OUTFIT_FOR_PED(Ped p0);
 ```
 
 ## Parameters

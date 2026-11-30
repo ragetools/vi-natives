@@ -21,6 +21,6 @@ void _MODIFY_GLOBAL_EFFECT_STRENGTH_TO_ZERO(int p0);
  "return_cells": 0,
  "estimate": "GRAPHICS::_MODIFY_GLOBAL_EFFECT_STRENGTH_TO_ZERO",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int ms): thunk 1425e6a30 = 1425e6a00(0.0, ms): same as 0x54BD with target 0; scripts pass 10000; must sort before 0x54BD"
+ "estimate_evidence": "sets target DAT_147658390 = 0 and rate (0 - current)/ms; the same blend as 0x54BD with target 0; scripts pass 10000"
 }
 ```

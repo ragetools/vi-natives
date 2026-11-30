@@ -23,6 +23,6 @@ BOOL _IS_WEAPON_SPECIAL(int p0);
  "return_cells": 1,
  "estimate": "WEAPON::_IS_WEAPON_SPECIAL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (weaponHash)->bool: tag bit 0x49; always tested together with 0x62B3, _IS_WEAPON_LAUNCHER and 0xDC35 as one class; bracket (SNIPER,THROWABLE) before C76F"
+ "estimate_evidence": "Weapon item tag word +0x7c bit 9; tested with 0xDC35 (class 3), with 0x62B3/_IS_WEAPON_LAUNCHER as one class, and 'gun || launcher || this' as a threat."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0x1CCF9BB8A9653CFA
-BOOL IS_VEHICLE_DOOR_DAMAGED(Entity p0, int p1);
+BOOL IS_VEHICLE_DOOR_DAMAGED(Vehicle p0, int p1);
 ```
 
 ## Parameters

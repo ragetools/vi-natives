@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x17786714AEFDCF83
-BOOL _IS_PED_VISIBILITY_TRACKED(Entity p0);
+BOOL _IS_PED_VISIBILITY_TRACKED(Ped p0);
 ```
 
 ## Parameters

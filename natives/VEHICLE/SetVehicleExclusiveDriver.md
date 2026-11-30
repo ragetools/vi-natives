@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC46B9C49394640ED
-void SET_VEHICLE_EXCLUSIVE_DRIVER(Entity p0, Entity p1, int p2);
+void SET_VEHICLE_EXCLUSIVE_DRIVER(Vehicle p0, Ped p1, int p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x30732038B243CD3B
-Entity _ROPE_CREATE(Any* p0);
+Entity _ROPE_CREATE(Any p0);
 ```
 
 ## Parameters

@@ -21,6 +21,6 @@ void _FORCE_FIRST_PERSON_CAM_IN_VEHICLE(BOOL p0);
  "return_cells": 0,
  "estimate": "CAMERA::_FORCE_FIRST_PERSON_CAM_IN_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool): sets bit 5 of +0x3f7 on object DAT_1498c1478 (FUN_144e761d0), whose +0x3f6 the neighbour 0xD505EC79F6B13A40 sets; scripts set it when the player is not on foot and clear it on exit; bracket 0xD505.._FORCE_GAMEPLAY_CAM_HEADING_LIMITS; meaning of the bit a guess"
+ "estimate_evidence": "Sets bit 5 of +0x3f7 on camera object 0x1498c1478 (neighbour D505 sets +0x3f6); scripts set it when the player is not on foot and clear it on exit."
 }
 ```

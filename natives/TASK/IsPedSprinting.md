@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD3F03E97A81BA832
-BOOL IS_PED_SPRINTING(Entity p0);
+BOOL IS_PED_SPRINTING(Ped p0);
 ```
 
 ## Parameters

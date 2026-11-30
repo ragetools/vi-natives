@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x67D296BAB670D188
-BOOL _GET_PED_BLACKBOARD_BOOL(Entity p0, int p1);
+BOOL _GET_PED_BLACKBOARD_BOOL(Ped p0, int p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8E930071290C4928
-BOOL IS_MODEL_IN_CDIMAGE(unsigned int p0);
+BOOL IS_MODEL_IN_CDIMAGE(Hash p0);
 ```
 
 ## Parameters

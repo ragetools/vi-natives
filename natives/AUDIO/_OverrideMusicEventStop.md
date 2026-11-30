@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x732F3E594FEF9A13
-void _OVERRIDE_MUSIC_EVENT_STOP(unsigned int p0);
+void _OVERRIDE_MUSIC_EVENT_STOP(Hash p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _OVERRIDE_MUSIC_EVENT_STOP(unsigned int p0);
  "return_cells": 0,
  "estimate": "AUDIO::_OVERRIDE_MUSIC_EVENT_STOP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: same body as 002A (144c05d90 -> music manager +0x130 lookup and apply); called once with 0x72370C52 at a cleanup, a hash 002A also receives; the two natives differ only in id; name only sorts after 002A"
+ "estimate_evidence": "same body as 0x002A59EE (144c05d90 music manager +0x130 lookup and apply); one call with 0x72370C52 at a cleanup; the two differ only in id, name only orders them"
 }
 ```

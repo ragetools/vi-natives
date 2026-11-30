@@ -22,6 +22,6 @@ void _BLOCK_ENTITY_DESPAWN(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "ENTITY::_BLOCK_ENTITY_DESPAWN",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, bool) -> FUN_140ae2200(entity, !bool): per entity type flags (object +0x20 bit 52, ped component FUN_144fa1860 +0xe40 bit 8, others +0x180 bit 5) and add/remove in list DAT_14a9e9058 (FUN_1424d1720/1790); scripts pass 1 on compound gang peds; after _ATTACH_VOLUME_TO_ENTITY; meaning guessed"
+ "estimate_evidence": "per entity type sets flags (object +0x20 bit 52, ped component +0xE40 bit 8, entity +0x180 bit 5) and adds/removes the entity in a global list; scripts set 1 on placed compound peds before _TASK_USE_SCHEDULE"
 }
 ```

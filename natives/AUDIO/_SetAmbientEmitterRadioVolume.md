@@ -24,6 +24,6 @@ BOOL _SET_AMBIENT_EMITTER_RADIO_VOLUME(int p0, float p1);
  "return_cells": 1,
  "estimate": "AUDIO::_SET_AMBIENT_EMITTER_RADIO_VOLUME",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (emitter hash, float) -> bool: value clamped to 0..1 -> 14246fe80; scripts pass 0.5 and 0.65 for emitters 0xE9F0570E/0x6F500397 (the ones 0D4C overrides)"
+ "estimate_evidence": "same lookup; value clamped to 0..1 and set on the instances through SET_AMBIENT_ZONE_STATE's setter; scripts pass 0.5/0.65 for emitters right after overriding them with 0x0D4C"
 }
 ```

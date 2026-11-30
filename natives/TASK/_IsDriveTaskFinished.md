@@ -1,12 +1,12 @@
 ---
 ns: TASK
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _IS_DRIVE_TASK_FINISHED
 
 ```c
 // 0xB3B4C0C5D125F2C1
-BOOL _IS_DRIVE_TASK_FINISHED(Entity p0);
+BOOL _IS_DRIVE_TASK_FINISHED(Vehicle p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ BOOL _IS_DRIVE_TASK_FINISHED(Entity p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "TASK::_IS_DRIVE_TASK_FINISHED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f4790(vehicle): vehicle intelligence task 0x1e2 (the task 0xC6FC reads) -> FUN_144a0e2a0, and true when the vehicle has no such task; story ends a boat leg (_CLEAR_VEHICLE_TASKS, callback) when the boat is stopped or this holds; bracket unordered (HAS_STREAMED_TXD_LOADED..BUSYSPINNER_IS_ON), chosen to sort after IS_BLIP_ATTACHED_TO_ANY_ENTITY"
+ "evidence": "FUN_1444f4790: vehicle intelligence task 0x1E2; true when absent, or its state pair (+0x250/+0x254) is a finished state (2,5,6; state 5 also checks boat anchor) or it has no route; story ends a boat leg on it | third blind reading agrees: _IS_AI_DRIVE_TASK_FINISHED"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xAF1B44ADE11A2AB3
-void SET_VEHICLE_ALARM(Entity p0, BOOL p1);
+void SET_VEHICLE_ALARM(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

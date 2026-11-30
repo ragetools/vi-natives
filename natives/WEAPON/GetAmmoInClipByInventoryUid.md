@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x767F0AE99870FF7A
-BOOL GET_AMMO_IN_CLIP_BY_INVENTORY_UID(Entity p0, Any* p1, Any* p2);
+BOOL GET_AMMO_IN_CLIP_BY_INVENTORY_UID(Ped p0, int* p1, Any* p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x38FC5EA0A8D3624D
-Entity _TAG_GET_LIST_ENTRIES(unsigned int p0);
+Entity _TAG_GET_LIST_ENTRIES(Hash p0);
 ```
 
 ## Parameters

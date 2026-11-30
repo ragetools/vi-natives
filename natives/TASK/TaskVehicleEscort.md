@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA0CFDBFFF0591B48
-void TASK_VEHICLE_ESCORT(Entity p0, Entity p1, Entity p2, int p3, float p4, unsigned int p5, float p6);
+void TASK_VEHICLE_ESCORT(Ped p0, Vehicle p1, Vehicle p2, int p3, float p4, Hash p5, float p6);
 ```
 
 ## Parameters

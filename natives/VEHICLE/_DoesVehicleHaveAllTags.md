@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x3FAFC54A40461B2E
-BOOL _DOES_VEHICLE_HAVE_ALL_TAGS(Entity p0, Any* p1);
+BOOL _DOES_VEHICLE_HAVE_ALL_TAGS(Vehicle p0, Any* p1);
 ```
 
 ## Parameters

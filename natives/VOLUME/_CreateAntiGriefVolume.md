@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xEA99CA4EF14873D4
-int _CREATE_ANTI_GRIEF_VOLUME(unsigned int p0, Vector3 p1, Vector3 p2, Vector3 p3, BOOL p4);
+Volume _CREATE_ANTI_GRIEF_VOLUME(Hash p0, Vector3 p1, Vector3 p2, Vector3 p3, BOOL p4);
 ```
 
 ## Parameters

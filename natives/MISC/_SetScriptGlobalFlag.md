@@ -22,6 +22,6 @@ void _SET_SCRIPT_GLOBAL_FLAG(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_SCRIPT_GLOBAL_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (index, bool) -> 144aa0390 sets/clears bit index of the global bitset DAT_14a922eb0, copied into a per-frame condition context by 140410080 (the same module reads the cooldown map 14a922ed0 and the per-script map 14a922d08); indices 3, 10, 13, 16, 29, 31 from story scripts"
+ "estimate_evidence": "(index, bool): sets or clears bit index of the global bitset 14a922eb0 only; 67 calls in gamemodes/shared with small constants (16, 17, 29) next to ACTIVATE_GOAL_CONTEXT; consumer not read"
 }
 ```

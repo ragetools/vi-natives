@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1248DF544D54C642
-BOOL _IS_ENTITY_ATTACHED_TO_VEHICLE(Entity p0, Entity p1);
+BOOL _IS_ENTITY_ATTACHED_TO_VEHICLE(Vehicle p0, Entity p1);
 ```
 
 ## Parameters

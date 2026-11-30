@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x57C5EAAF21E4E6F8
-void _SET_HEALTH_RECHARGE_MULTIPLIER(Entity p0, float p1);
+void _SET_HEALTH_RECHARGE_MULTIPLIER(Ped p0, float p1);
 ```
 
 ## Parameters

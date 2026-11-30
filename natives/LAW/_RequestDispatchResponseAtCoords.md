@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x2E89A454BD6A8373
-int _REQUEST_DISPATCH_RESPONSE_AT_COORDS(Any p0, Any p1, float p2, float p3, float p4, BOOL p5, BOOL p6);
+int _REQUEST_DISPATCH_RESPONSE_AT_COORDS(Any p0, Any p1, Any p2, Any p3, Any p4, BOOL p5, BOOL p6);
 ```
 
 ## Parameters
@@ -29,6 +29,6 @@ int _REQUEST_DISPATCH_RESPONSE_AT_COORDS(Any p0, Any p1, float p2, float p3, flo
  "return_cells": 1,
  "estimate": "LAW::_REQUEST_DISPATCH_RESPONSE_AT_COORDS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 7 cells -> int: the handler ignores every argument and returns -1 (a stub); scripts pass 0/1 literals in cubanvaultrobbery; only the bracket and the earlier estimate support the name"
+ "estimate_evidence": "stub: the handler ignores every argument and returns -1; cubanvaultrobbery passes coords, 600.0, 1.0, 0.5, 1, 1 and stores the result; the name rests only on the bracket and the dispatch neighbours"
 }
 ```

@@ -24,6 +24,6 @@ void _SET_EXTRA_ITEM_FOR_PED(Entity p0, Any* p1, int p2, int p3);
  "return_cells": 0,
  "estimate": "PED::_SET_EXTRA_ITEM_FOR_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (dynamic entity, item-info struct*, int, int): FUN_143c25270 reads an item descriptor (model hash, item key, type hash 0x4A0D7D15, the ITEMDATABASE_FILLOUT_ITEM_INFO struct shape) and applies it through the entity's component (FUN_1450da490, FUN_144fa4cb0); called on the player ped with -1/0; bracket SET_EVENT_TRACKER_FOR_PED..SET_GAMEPLAY_CAM; noun and verb are guesses"
+ "estimate_evidence": "Dynamic entity + item-info struct (model hash, item key, type hash) + two ints; scripts fill the struct then call it on PLAYER_PED_ID and loot peds beside _SET_LOOT_CASH_AMOUNT. Twin of 6DDF."
 }
 ```

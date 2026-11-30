@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA3A703D13AD1F07A
-void SET_ENABLE_BOUND_ANKLES(Entity p0, BOOL p1);
+void SET_ENABLE_BOUND_ANKLES(Ped p0, BOOL p1);
 ```
 
 ## Parameters

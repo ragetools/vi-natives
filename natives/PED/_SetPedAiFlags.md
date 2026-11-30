@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8D4C9CA7B13B15D0
-void _SET_PED_AI_FLAGS(Entity p0, int p1);
+void _SET_PED_AI_FLAGS(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PED_AI_FLAGS(Entity p0, int p1);
  "return_cells": 0,
  "estimate": "PED::_SET_PED_AI_FLAGS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (CPed, int): FUN_143cdd7c0 ORs the int into byte +0x1bd5 of ped component 0x2000f (FUN_1452da260); scripts pass 2,1,4 in a row and 6 (bit flags); no clear counterpart found; bracket _SET_PED_ACCURACY_PROFILE..SET_PED_COMBAT_ABILITY, no list name fits"
+ "estimate_evidence": "ORs the int into byte +0x1bd5 of ped combat component (0x1452da260); scripts pass 1, 2, 4 or 0 right after SET_PED_DEFENSIVE_AREA_VOLUME / defensive sphere setup. Flag set not identified."
 }
 ```

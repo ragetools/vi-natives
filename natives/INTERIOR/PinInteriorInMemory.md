@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4097FE9742C2CC15
-void PIN_INTERIOR_IN_MEMORY(int p0);
+void PIN_INTERIOR_IN_MEMORY(Interior p0);
 ```
 
 ## Parameters

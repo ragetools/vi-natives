@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x9C072E35609D58C4
-void _SET_IS_SCRIPT_CONTROLLED_VEHICLE(Entity p0, BOOL p1);
+void _SET_IS_SCRIPT_CONTROLLED_VEHICLE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_IS_SCRIPT_CONTROLLED_VEHICLE(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_IS_SCRIPT_CONTROLLED_VEHICLE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) component 0x30011 flags +0x14 bit 9, change code 0x29; sorts SET_HELI_RESIST_TO_EXPLOSION..SET_MISSION_TRAIN_AS_NO_LONGER_NEEDED; no new evidence"
+ "estimate_evidence": "(vehicle, bool) -> vehicle AI component 0x30011 (144e24670) flags +0x14 bit9, change notification 0x29; set 1 after TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING and paired with 0xA802; 102 call sites; noun guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE14CCE035AAAB87F
-void TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(Entity p0, Vector3 p1, Vector3 p2, float p3, float p4, int p5, int p6, unsigned int p7);
+void TASK_GO_TO_COORD_AND_AIM_AT_HATED_ENTITIES_NEAR_COORD(Ped p0, Vector3 p1, Vector3 p2, float p3, float p4, int p5, int p6, Hash p7);
 ```
 
 ## Parameters

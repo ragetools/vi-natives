@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE206F7AA8E825DD7
-float _GET_TIME_SINCE_LAST_SEEN_BY_LAW(Entity p0, int p1, BOOL p2);
+float _GET_TIME_SINCE_LAST_SEEN_BY_LAW(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

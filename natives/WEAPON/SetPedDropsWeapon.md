@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x2D1DB6A23A7663B3
-void SET_PED_DROPS_WEAPON(Entity p0);
+void SET_PED_DROPS_WEAPON(Ped p0);
 ```
 
 ## Parameters

@@ -23,6 +23,6 @@ int _GET_ITEM_VARIANT(int p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_ITEM_VARIANT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicleItemKey) -> hash: vehicle item table DAT_14a922f20 (sorted by +0x20), when loaded returns def+0x10 -> +0x14, else -1; fed by 0xDE8970004F3DF5DE; after 0xE3D22B2FE484F784 in the same bracket, so after _GET_ITEM_CATEGORY"
+ "estimate_evidence": "Vehicle item table DAT_14a922f20 (sorted by +0x20), when loaded returns def+0x10 -> +0x14, else -1; scripts call it on _GET_CURRENT_VEHICLE_ITEM(vehicle)."
 }
 ```

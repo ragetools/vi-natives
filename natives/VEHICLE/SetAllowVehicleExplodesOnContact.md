@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x12821C6072CDCF5F
-void SET_ALLOW_VEHICLE_EXPLODES_ON_CONTACT(Entity p0, BOOL p1);
+void SET_ALLOW_VEHICLE_EXPLODES_ON_CONTACT(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

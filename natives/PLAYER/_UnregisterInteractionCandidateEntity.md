@@ -1,6 +1,6 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _UNREGISTER_INTERACTION_CANDIDATE_ENTITY
 
@@ -21,8 +21,6 @@ BOOL _UNREGISTER_INTERACTION_CANDIDATE_ENTITY(Entity p0);
  "calls": 5,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PLAYER::_UNREGISTER_INTERACTION_CANDIDATE_ENTITY",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity CEntity) -> bool via FUN_14450d220: component FUN_145324240(entity), queries DAT_14aad5eb0 (+0x68) on +0xf0 and then FUN_140a54d90, each through vfunc +0xa8 with id 0x3C and the component's +0x6c; called right after _UNREGISTER_INTERACTION_ON_TRIGGERED and _UNREGISTER_STANDALONE_INTERACTION on the interaction's entity; meaning of 0x3C unread"
+ "evidence": "FUN_14450d220: resolves the entity, finds its component (SharedBy6 pool), sends message 0x3C with its id +0x6c to the interaction managers via vfunc +0xa8; scripts call it after _UNREGISTER_STANDALONE_INTERACTION on a ped. | blind second reading: _UNREGISTER_ENTITY_INTERACTION_CONTEXT"
 }
 ```

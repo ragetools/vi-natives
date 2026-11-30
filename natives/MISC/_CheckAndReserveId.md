@@ -20,6 +20,6 @@ int _CHECK_AND_RESERVE_ID();
  "return_cells": 1,
  "estimate": "MISC::_CHECK_AND_RESERVE_ID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> int: 0x143eb8e00 -> 0x1433485e0 on singleton 0x14856e340 (0x1417f9690) returns a value from its table (0x145ec0b10); scripts call it when a stored id is 0 and store the result under key 0xD79087A1; placeholder that keeps CAPTURE_ < x < CHECK_C"
+ "estimate_evidence": "() -> int: looks up an entry in a hashed table of singleton 0x14856e340 and returns its +0x10 id; scripts call it when the stored id for key 0xD79087A1 is 0 and store the result"
 }
 ```

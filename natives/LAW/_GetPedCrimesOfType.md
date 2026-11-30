@@ -26,6 +26,6 @@ int _GET_PED_CRIMES_OF_TYPE(Entity p0, int p1, Entity p2, Any* p3);
  "return_cells": 1,
  "estimate": "LAW::_GET_PED_CRIMES_OF_TYPE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, hash, ped or null, &array) -> count: 145daa150 like 0x5637 but filtered by hash (141abd610/1451ad320) instead of category; script passes (e, p5 hash, e, &ids) and compares record f_1C with p4"
+ "estimate_evidence": "145daa150: like 0x5637 (law record map, script array out, count back) but filters by a hash via 1451ad320 instead of a category; script passes (e, p5, e, &ids) and returns false on an empty array."
 }
 ```

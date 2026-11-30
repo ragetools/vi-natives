@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x09D5557CAEFDE2C9
-unsigned int GET_NEXT_WEATHER_TYPE_HASH_NAME();
+Hash GET_NEXT_WEATHER_TYPE_HASH_NAME();
 ```
 
 ## Return value

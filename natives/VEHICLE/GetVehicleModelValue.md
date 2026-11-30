@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xA81D93C14400F82A
-unsigned int GET_VEHICLE_MODEL_VALUE(int p0);
+Hash GET_VEHICLE_MODEL_VALUE(int p0);
 ```
 
 ## Parameters

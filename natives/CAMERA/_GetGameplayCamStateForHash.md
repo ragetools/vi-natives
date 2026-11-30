@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB701846E24BBE5E4
-unsigned int _GET_GAMEPLAY_CAM_STATE_FOR_HASH(int p0, int p1);
+Hash _GET_GAMEPLAY_CAM_STATE_FOR_HASH(int p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ unsigned int _GET_GAMEPLAY_CAM_STATE_FOR_HASH(int p0, int p1);
  "return_cells": 1,
  "estimate": "CAMERA::_GET_GAMEPLAY_CAM_STATE_FOR_HASH",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, int) -> uint: gameplay camera director FUN_145073c10 +0x238, then 144215b10(+0x1ec, +0x1f0, hash, int); scripts pass 0xCF3F603E and accept 0 or 4; bracket GET_GAMEPLAY_CAM_ROT.._GET_HASH_OF_LOCATION_TYPE"
+ "estimate_evidence": "143ce1fa0: gameplay camera director (145073c10) +0x238, then 144215b10(+0x1ec, +0x1f0, hash, int); scripts pass 0xCF3F603E with 0 and accept 0 or 4. Noun a guess."
 }
 ```

@@ -20,6 +20,6 @@ BOOL _ACKNOWLEDGE_STATE_CHANGES_COMPLETE();
  "return_cells": 1,
  "estimate": "MISC::_ACKNOWLEDGE_STATE_CHANGES_COMPLETE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: FUN_14136bbf0 returns true only when every child in 0x147bc4780 has bit 0 of +0x38 set (the flag 0x503A sets); a script ORs 256 into a not-ready mask when it is false; system unidentified"
+ "estimate_evidence": "FUN_14136bbe0 returns true only when every child in 0x147bc4780 has bit 0 of +0x38 set (the flag 0x503A sets); a script ORs 256 into a not-ready mask when false; system unidentified."
 }
 ```

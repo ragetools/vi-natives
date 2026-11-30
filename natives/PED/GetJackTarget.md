@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6042CBD2AB795862
-Entity GET_JACK_TARGET(Entity p0);
+Ped GET_JACK_TARGET(Ped p0);
 ```
 
 ## Parameters

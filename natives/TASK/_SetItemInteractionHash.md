@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xF658A1A982B7210A
-void _SET_ITEM_INTERACTION_HASH(Entity p0, int p1);
+void _SET_ITEM_INTERACTION_HASH(Ped p0, int p1);
 ```
 
 ## Parameters

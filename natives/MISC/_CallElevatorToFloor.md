@@ -1,17 +1,17 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _CALL_ELEVATOR_TO_FLOOR
 
 ```c
 // 0x7B2271320C996713
-void _CALL_ELEVATOR_TO_FLOOR(int p0, int p1, BOOL p2);
+void _CALL_ELEVATOR_TO_FLOOR(int elevator, int floor, BOOL p2);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **elevator**:
+* **floor**:
 * **p2**:
 
 ## Research
@@ -21,8 +21,6 @@ void _CALL_ELEVATOR_TO_FLOOR(int p0, int p1, BOOL p2);
  "calls": 98,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_CALL_ELEVATOR_TO_FLOOR",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (elevator hash, floor, BOOL): FUN_141979cb0 finds the elevator definition, FUN_142c0ff60 gets the floor record (142c0ffc0) and queues request type 3 (FUN_142bed820); floors 0..5; differs from the existing _SUMMON_ELEVATOR_TO_FLOOR by request type; address run _ATTACH_SCRIPT_AREA_TO_ENTITY.._CLEAR_ALL_SCRIPT_AREA_EVENT_TRIGGERS"
+ "evidence": "Elevator lookup then floor record and request type 3 on the queue writer shared with _SUMMON_ELEVATOR_TO_FLOOR; scripts call it after _IS_ENTITY_IN_ELEVATOR or after SUMMON with floor 2. | third blind reading agrees: _CALL_ELEVATOR_TO_FLOOR"
 }
 ```

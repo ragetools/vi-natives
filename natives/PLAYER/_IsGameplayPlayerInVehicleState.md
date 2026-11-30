@@ -21,7 +21,7 @@ BOOL _IS_GAMEPLAY_PLAYER_IN_VEHICLE_STATE();
  "return_cells": 1,
  "estimate": "PLAYER::_IS_GAMEPLAY_PLAYER_IN_VEHICLE_STATE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: FUN_144515c90 is true when FUN_1452dd650(local player ped id) is 5 or 6 (FUN_1452dd630); scripts call it with GET_VEHICLE_PED_IS_USING and DOES_ENTITY_EXIST; what states 5/6 are is not shown",
+ "estimate_evidence": "local player ped property 0xDD068F98 (same reader as 0x379D) equals 5 or 6; introprologue calls it only after GET_VEHICLE_PED_IS_USING returned an existing vehicle; states 5/6 not identified",
  "scripthook_vi_guess": "IS_PLAYER_BEING_ARRESTED_C7F3",
  "scripthook_vi_confidence": "inferred-medium"
 }

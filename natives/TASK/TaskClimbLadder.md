@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD7A5C7EB49367806
-void TASK_CLIMB_LADDER(Entity p0, float p1, BOOL p2, BOOL p3, float p4, BOOL p5, Vector3 p6);
+void TASK_CLIMB_LADDER(Ped p0, float p1, BOOL p2, BOOL p3, float p4, BOOL p5, Vector3 p6);
 ```
 
 ## Parameters

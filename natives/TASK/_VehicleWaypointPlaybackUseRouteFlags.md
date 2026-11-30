@@ -23,6 +23,6 @@ void _VEHICLE_WAYPOINT_PLAYBACK_USE_ROUTE_FLAGS(Entity p0, BOOL p1, BOOL p2);
  "return_cells": 0,
  "estimate": "TASK::_VEHICLE_WAYPOINT_PLAYBACK_USE_ROUTE_FLAGS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool, bool) -> 144a988a0: vehicle waypoint task 0x1d0 (144a98810, driver task of the vehicle) byte +0x4b0 bit 3 = first bool, bit 2 = second; called (veh, 1, 1) right after TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING variants; bit meanings unread"
+ "estimate_evidence": "Vehicle's waypoint driving task (144a98810, shared with GET_VEHICLE_WAYPOINT_PROGRESS): byte +0x4b0 bit 3 = p1, bit 2 = p2; called (veh,1,1) right after TASK_VEHICLE_FOLLOW_WAYPOINT_RECORDING."
 }
 ```

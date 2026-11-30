@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xE43D4BA6F6C22A5C
-void SET_BLIP_NAME_TO_PLAYER_NAME(int p0, int p1);
+void SET_BLIP_NAME_TO_PLAYER_NAME(Blip p0, int p1);
 ```
 
 ## Parameters

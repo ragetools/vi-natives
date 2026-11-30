@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xBF7F4C4E327D05E8
-BOOL DOES_BLIP_EXIST(int p0);
+BOOL DOES_BLIP_EXIST(Blip p0);
 ```
 
 ## Parameters

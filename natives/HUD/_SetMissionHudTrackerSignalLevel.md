@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_TRACKER_SIGNAL_LEVEL(int p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_TRACKER_SIGNAL_LEVEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int 0..3): gated setter -> FUN_142396290 writes int +0x180 (binding +0x28) and bool +0x18c = value!=0 (binding +0x30); scripts compute a 0..3 level, then 0x59C0(level>0) and 0x878D(value for that level), icon hash 0x32332D59 via 0xBE8B; meaning guessed"
+ "estimate_evidence": "gated mission-HUD model setter on DAT_149e24de0 (only when +0x1bc==1 and +0x1b8==0), writes int +0x188 and bool +0x194 = (value != 0); scripts compute a 0..3 level via a switch, then set meter visible (level > 0) and the number"
 }
 ```

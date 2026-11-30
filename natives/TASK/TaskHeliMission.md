@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x785D414B252FD61E
-void TASK_HELI_MISSION(Entity p0, Entity p1, Entity p2, Entity p3, Vector3 p4, int p5, float p6, float p7, float p8, int p9, float p10, int p11, Vector3 p12, Vector3 p13);
+void TASK_HELI_MISSION(Ped p0, Vehicle p1, Vehicle p2, Ped p3, Vector3 p4, int p5, float p6, float p7, float p8, int p9, float p10, int p11, Vector3 p12, Vector3 p13);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0xC0A55E5736330E13
-Entity GET_ENTITY_ATTACHED_TO_TOW_TRUCK(Entity p0);
+Entity GET_ENTITY_ATTACHED_TO_TOW_TRUCK(Vehicle p0);
 ```
 
 ## Parameters

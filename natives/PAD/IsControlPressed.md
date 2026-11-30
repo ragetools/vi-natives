@@ -6,7 +6,7 @@ confidence: verified-high
 
 ```c
 // 0x6A8DA5B50C5DE432
-BOOL IS_CONTROL_PRESSED(int p0, unsigned int p1);
+BOOL IS_CONTROL_PRESSED(int p0, Hash p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x35D6BF6472FD66B7
-BOOL _ITEMDATABASE_FILLOUT_AWARD_UNLOCK_FLAG(unsigned int p0, int p1, Any* p2, int p3);
+BOOL _ITEMDATABASE_FILLOUT_AWARD_UNLOCK_FLAG(Hash p0, int p1, Any* p2, int p3);
 ```
 
 ## Parameters

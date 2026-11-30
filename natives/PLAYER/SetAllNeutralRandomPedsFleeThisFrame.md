@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8192C08DE98AD255
-void SET_ALL_NEUTRAL_RANDOM_PEDS_FLEE_THIS_FRAME(Entity p0);
+void SET_ALL_NEUTRAL_RANDOM_PEDS_FLEE_THIS_FRAME(Ped p0);
 ```
 
 ## Parameters

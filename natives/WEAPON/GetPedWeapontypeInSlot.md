@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x12BD107A5DF6EB7D
-unsigned int GET_PED_WEAPONTYPE_IN_SLOT(Entity p0, Any* p1);
+Hash GET_PED_WEAPONTYPE_IN_SLOT(Ped p0, Any p1);
 ```
 
 ## Parameters

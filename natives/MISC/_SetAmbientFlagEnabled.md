@@ -22,6 +22,6 @@ void _SET_AMBIENT_FLAG_ENABLED(int p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_AMBIENT_FLAG_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (index 0..6, bool): 145a2e890 gets system 1452005b0(0x37), class check 0xA6D9BAFA, clears bit index of the bitset at +0x98 when true and sets it when false; scripts call (5, 0) on entry and (5, 1) on exit; system unidentified; must sort between 0x0888 and _SET_AREA_DATA_BOOL"
+ "estimate_evidence": "145a2e890: index < 7, system 0x37 (class 0xA6D9BAFA) bitset: clears the bit when true, sets it when false; scripts pass (5, 0) on entry and (5, 1) on exit. Subsystem unknown."
 }
 ```

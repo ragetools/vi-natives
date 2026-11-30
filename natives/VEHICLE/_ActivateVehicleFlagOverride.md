@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xADABD80B915ED8C2
-void _ACTIVATE_VEHICLE_FLAG_OVERRIDE(Entity p0, int p1, BOOL p2);
+void _ACTIVATE_VEHICLE_FLAG_OVERRIDE(Vehicle p0, int p1, BOOL p2);
 ```
 
 ## Parameters

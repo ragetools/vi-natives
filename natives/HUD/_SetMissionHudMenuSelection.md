@@ -21,6 +21,6 @@ void _SET_MISSION_HUD_MENU_SELECTION(int p0);
  "return_cells": 0,
  "estimate": "HUD::_SET_MISSION_HUD_MENU_SELECTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (int): FUN_1444cf2a0 -> FUN_1423ae860 on a different object (DAT_149e24df0 via FUN_1422d33e0): stores int +0 and posts a change through DAT_149e24da8 (FUN_141517f60); scripts pass type_CDE7156C4A6ACE7D.Method_5(list, index) next to 0xBAD6704308D2C74C() and 0x21A883569B05C95E(Method_6); meaning guessed"
+ "estimate_evidence": "stores an int in a separate UI model (via SharedBy16 accessor) and posts change hash 0x18872d8f through DAT_149e24da8; scripts pass an index read from a menu object, then call 0xBAD6/0x21A8"
 }
 ```

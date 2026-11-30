@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x79E95F6C9DC103FC
-BOOL _WORLD_STATE_SCRIPT_CAN_REQUEST(unsigned int p0, int p1);
+BOOL _WORLD_STATE_SCRIPT_CAN_REQUEST(Hash p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _WORLD_STATE_SCRIPT_CAN_REQUEST(unsigned int p0, int p1);
  "return_cells": 1,
  "estimate": "SCRIPT::_WORLD_STATE_SCRIPT_CAN_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, script hash) -> bool: same map lookup, FUN_1438043f0(obj, &script, 5, 0), the check AAFE runs before it writes"
+ "estimate_evidence": "same world state lookup, then 0x1438043f0(state, &script, 5, 0), the priority check 0xAAFE runs before it writes; scripts pair it with _WORLD_STATE_IS_REQUESTED_BY_SCRIPT before releasing"
 }
 ```

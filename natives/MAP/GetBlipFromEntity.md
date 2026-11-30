@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4292902F92D3BE57
-int GET_BLIP_FROM_ENTITY(Entity p0, unsigned int p1);
+Blip GET_BLIP_FROM_ENTITY(Entity p0, Hash p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: inferred-high
 
 ```c
 // 0x7A7FC329F4A12926
-BOOL IS_VEHICLE_STUCK_ON_ROOF(Entity p0);
+BOOL IS_VEHICLE_STUCK_ON_ROOF(Vehicle p0);
 ```
 
 ## Parameters

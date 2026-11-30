@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xC7E1919B2766AE15
-BOOL DECOR_SET_PLAYER_INDEX(Entity p0, int p1, Any p2);
+BOOL DECOR_SET_PLAYER_INDEX(Entity p0, int p1, Any* p2);
 ```
 
 ## Parameters

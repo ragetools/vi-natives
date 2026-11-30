@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5E2192A205C1C357
-void SET_CURR_WEATHER_STATE(unsigned int p0, unsigned int p1, float p2, BOOL p3);
+void SET_CURR_WEATHER_STATE(Hash p0, Hash p1, float p2, BOOL p3);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9CD285459F2C40F9
-void _GET_VEHICLE_DIMENSIONS(Entity p0, Any* p1, Any* p2);
+void _GET_VEHICLE_DIMENSIONS(Vehicle p0, int* p1, int* p2);
 ```
 
 ## Parameters

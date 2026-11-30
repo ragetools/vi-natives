@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0xA6F8F9EADD35F464
-BOOL IS_VEHICLE_STOPPED_AT_TRAFFIC_LIGHTS(Entity p0);
+BOOL IS_VEHICLE_STOPPED_AT_TRAFFIC_LIGHTS(Vehicle p0);
 ```
 
 ## Parameters

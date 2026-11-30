@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xB2C37E9607C2C225
-int _COLLECTABLE_GET_NUM_FOUND(unsigned int p0);
+int _COLLECTABLE_GET_NUM_FOUND(Hash p0);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x69182E8B867EFC85
-void _CUFF_PED(Entity p0);
+void _CUFF_PED(Ped p0);
 ```
 
 ## Parameters

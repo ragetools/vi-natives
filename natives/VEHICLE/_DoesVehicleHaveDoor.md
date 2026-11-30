@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x668E1BDBC2DA5019
-BOOL _DOES_VEHICLE_HAVE_DOOR(Entity p0, int p1);
+BOOL _DOES_VEHICLE_HAVE_DOOR(Vehicle p0, int p1);
 ```
 
 ## Parameters

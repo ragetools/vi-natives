@@ -23,6 +23,6 @@ int _WAS_PLAYER_SPEAKING(Any p0);
  "return_cells": 1,
  "estimate": "PLAYER::_WAS_PLAYER_SPEAKING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (player) -> handler stores 0 and ignores the argument (compiled-out stub); the only caller tests it == 0 with _IS_SWITCH_PARTNER_ACTIVE and IS_ANY_SPEECH_PLAYING before letting the partner talk; must sort between 0xBCAE and WAYPOINT_PLAYBACK_GET_IS_AIMING; name is a guess"
+ "estimate_evidence": "Stub: handler writes 0 and ignores the argument. Only caller tests it with _IS_SWITCH_PARTNER_ACTIVE and IS_ANY_SPEECH_PLAYING before partner dialogue. Name from context and window only."
 }
 ```

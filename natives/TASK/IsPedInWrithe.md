@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD91829BF21492ADE
-BOOL IS_PED_IN_WRITHE(Entity p0);
+BOOL IS_PED_IN_WRITHE(Ped p0);
 ```
 
 ## Parameters

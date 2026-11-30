@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3374F13934AF2850
-BOOL GET_SCREEN_COORD_FROM_WORLD_COORD(Vector3 p0, Any* p1, Any* p2);
+BOOL GET_SCREEN_COORD_FROM_WORLD_COORD(Vector3 p0, float* p1, float* p2);
 ```
 
 ## Parameters

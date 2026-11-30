@@ -23,6 +23,6 @@ BOOL _IS_SUPPRESSED_CONTENT_LOCATION(int p0);
  "return_cells": 1,
  "estimate": "MISC::_IS_SUPPRESSED_CONTENT_LOCATION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (location hash) -> bool: content-location record (142f04fe0) byte +0x10 bit 1; shared.cs only processes locations where it is false; flag meaning not identified"
+ "estimate_evidence": "Content-location record (142f04fe0) byte +0x10 bit 1, i.e. flag 1 of the bitset 0x1F24 tests; shared.cs only processes locations where it is false; flag meaning not identified"
 }
 ```

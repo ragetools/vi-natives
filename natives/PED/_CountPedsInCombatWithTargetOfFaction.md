@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x70B3CB8CB7AB82B1
-int _COUNT_PEDS_IN_COMBAT_WITH_TARGET_OF_FACTION(Entity p0, int p1, unsigned int p2);
+int _COUNT_PEDS_IN_COMBAT_WITH_TARGET_OF_FACTION(Ped p0, int p1, Hash p2);
 ```
 
 ## Parameters

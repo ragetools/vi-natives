@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x64792738A6157FF8
-BOOL ANIMPOSTFX_IS_PRELOADING_BY_STACKHASH(unsigned int p0);
+BOOL ANIMPOSTFX_IS_PRELOADING_BY_STACKHASH(Hash p0);
 ```
 
 ## Parameters

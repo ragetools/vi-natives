@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD62F05CC9AB7E9A5
-void _SET_PED_VEHICLE_CHASE_IDEAL_PURSUIT_DISTANCE(Entity p0, float p1);
+void _SET_PED_VEHICLE_CHASE_IDEAL_PURSUIT_DISTANCE(Ped p0, float p1);
 ```
 
 ## Parameters

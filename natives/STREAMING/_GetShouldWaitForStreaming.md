@@ -20,6 +20,6 @@ BOOL _GET_SHOULD_WAIT_FOR_STREAMING();
  "return_cells": 1,
  "estimate": "STREAMING::_GET_SHOULD_WAIT_FOR_STREAMING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> bool: object DAT_14aad4500 active (+0x20 == 1) and 140638570(obj, 0x457) > 0; one call ORs it into a wait condition; meaning guessed"
+ "estimate_evidence": "()->bool: object 14aad4500 active (+0x20 == 1) and its counter 0x457 (140638570, shared with SET_STREAMING) > 0; the one call ORs it into a wait condition; meaning guessed"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools context+layout+model
 
 ```c
 // 0x2D591A002FDD2F1D
-void RESET_VEHICLE_WHEELS(Entity p0, BOOL p1);
+void RESET_VEHICLE_WHEELS(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

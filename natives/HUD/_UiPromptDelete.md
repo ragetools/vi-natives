@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xB2EC30A6FF121772
-void _UI_PROMPT_DELETE(int p0);
+void _UI_PROMPT_DELETE(Prompt p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xDF8574FFC713A109
-Any _SERIALIZE_SCRIPT_OBJECT(Any p0);
+Any _SERIALIZE_SCRIPT_OBJECT(Any* p0);
 ```
 
 ## Parameters

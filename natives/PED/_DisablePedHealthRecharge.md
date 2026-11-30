@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD23837F020F51507
-void _DISABLE_PED_HEALTH_RECHARGE(Entity p0);
+void _DISABLE_PED_HEALTH_RECHARGE(Ped p0);
 ```
 
 ## Parameters

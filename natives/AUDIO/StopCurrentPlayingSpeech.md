@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x907E26F2862D0F19
-void STOP_CURRENT_PLAYING_SPEECH(Entity p0, int p1);
+void STOP_CURRENT_PLAYING_SPEECH(Ped p0, int p1);
 ```
 
 ## Parameters

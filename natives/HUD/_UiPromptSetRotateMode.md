@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x04C2DA7E85418F6A
-void _UI_PROMPT_SET_ROTATE_MODE(int p0, float p1, int p2);
+void _UI_PROMPT_SET_ROTATE_MODE(Prompt p0, float p1, int p2);
 ```
 
 ## Parameters

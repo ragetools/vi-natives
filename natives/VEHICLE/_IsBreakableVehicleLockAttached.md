@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6740619AD7787698
-BOOL _IS_BREAKABLE_VEHICLE_LOCK_ATTACHED(Entity p0);
+BOOL _IS_BREAKABLE_VEHICLE_LOCK_ATTACHED(Vehicle p0);
 ```
 
 ## Parameters

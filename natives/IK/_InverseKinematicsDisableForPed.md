@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0449C28DF1540E7D
-void _INVERSE_KINEMATICS_DISABLE_FOR_PED(Entity p0, int p1, BOOL p2);
+void _INVERSE_KINEMATICS_DISABLE_FOR_PED(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

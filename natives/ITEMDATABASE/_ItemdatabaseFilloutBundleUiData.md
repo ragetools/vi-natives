@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xC8D72D9C8B3C4EF6
-int _ITEMDATABASE_FILLOUT_BUNDLE_UI_DATA(unsigned int p0, Any* p1, int p2);
+int _ITEMDATABASE_FILLOUT_BUNDLE_UI_DATA(Hash p0, Any* p1, int p2);
 ```
 
 ## Parameters

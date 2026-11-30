@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x4BD623DB3A455BCD
-void REMOVE_FROM_ITEMSET(int p0, int p1);
+void REMOVE_FROM_ITEMSET(ScrHandle p0, ScrHandle p1);
 ```
 
 ## Parameters

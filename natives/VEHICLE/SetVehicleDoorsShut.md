@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA4EE0DA55B00329B
-void SET_VEHICLE_DOORS_SHUT(Entity p0, BOOL p1);
+void SET_VEHICLE_DOORS_SHUT(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

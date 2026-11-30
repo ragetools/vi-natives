@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6F96CA1470CDD36D
-BOOL _REMOVE_WEAPON_OBJECT_COMPONENTS(Entity p0, Any* p1);
+BOOL _REMOVE_WEAPON_OBJECT_COMPONENTS(Object p0, Any p1);
 ```
 
 ## Parameters

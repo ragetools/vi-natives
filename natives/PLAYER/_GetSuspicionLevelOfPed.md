@@ -1,12 +1,12 @@
 ---
 ns: PLAYER
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_SUSPICION_LEVEL_OF_PED
 
 ```c
 // 0x54EB353FB695866D
-float _GET_SUSPICION_LEVEL_OF_PED(Entity p0);
+float _GET_SUSPICION_LEVEL_OF_PED(Ped p0);
 ```
 
 ## Parameters
@@ -21,8 +21,6 @@ float _GET_SUSPICION_LEVEL_OF_PED(Entity p0);
  "calls": 6,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PLAYER::_GET_SUSPICION_LEVEL_OF_PED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped) -> float: FUN_144516250 resolves the ped (class 0x94821659 CPed) and FUN_1440f85f0(ped, 1) reads the local player component +0x10e0 value for that ped (FUN_1440f8670) when the ped is type 3; scripts compare it with 1.0 for two looked-up peds"
+ "evidence": "(ped) -> float 0..1: resolves the ped, reads a per-ped value from the local player component +0x10e0 and remaps it piecewise (0.2/0.5/0.85 knees) to a meter, 1.0 at max; heist scripts act when it reaches 1.0. | blind second reading: _GET_SUSPICION_LEVEL_FOR_PED"
 }
 ```

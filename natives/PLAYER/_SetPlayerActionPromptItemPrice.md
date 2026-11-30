@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_PROMPT_ITEM_PRICE(int p0, float p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_PROMPT_ITEM_PRICE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (action,float) -> FUN_14186a4f0 queues command vtable 0x146625ba0 {float} on the CPlayerAction; storyhubs passes a script price value after _REQUEST_INTERACTION_PRIORITY"
+ "estimate_evidence": "FUN_14186a4f0 queues command 0x146625ba0 {float} on the class-0xD5CBB7E8 action; storyhubs passes a script-computed value after _REQUEST_INTERACTION_PRIORITY; noun a guess"
 }
 ```

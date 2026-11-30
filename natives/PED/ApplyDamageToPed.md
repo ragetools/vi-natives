@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x29C0E72B968EA831
-void APPLY_DAMAGE_TO_PED(Entity p0, int p1, int p2, Entity p3, BOOL p4, unsigned int p5);
+void APPLY_DAMAGE_TO_PED(Ped p0, int p1, int p2, Entity p3, BOOL p4, Hash p5);
 ```
 
 ## Parameters

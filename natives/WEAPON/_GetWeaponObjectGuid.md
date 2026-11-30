@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x9F82522B74A82A30
-void _GET_WEAPON_OBJECT_GUID(Entity p0, Any* p1);
+void _GET_WEAPON_OBJECT_GUID(Object p0, Any p1);
 ```
 
 ## Parameters

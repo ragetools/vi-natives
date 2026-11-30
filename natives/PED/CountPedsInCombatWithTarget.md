@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x72FB8748ABF848D7
-int COUNT_PEDS_IN_COMBAT_WITH_TARGET(Entity p0, unsigned int p1);
+int COUNT_PEDS_IN_COMBAT_WITH_TARGET(Ped p0, Hash p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC3D4FD797BAE1782
-void GET_INTERIOR_LOCATION_AND_NAMEHASH(int p0, Any* p1, Any* p2);
+void GET_INTERIOR_LOCATION_AND_NAMEHASH(Interior p0, Vector3* p1, Hash* p2);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xA95B3C2418E398C3
-unsigned int _GET_NUM_VEHICLE_PROP_SETS(Entity p0);
+Hash _GET_NUM_VEHICLE_PROP_SETS(Vehicle p0);
 ```
 
 ## Parameters

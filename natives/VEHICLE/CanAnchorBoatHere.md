@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x17BBFE4ACBF7D4FB
-BOOL CAN_ANCHOR_BOAT_HERE(Entity p0);
+BOOL CAN_ANCHOR_BOAT_HERE(Vehicle p0);
 ```
 
 ## Parameters

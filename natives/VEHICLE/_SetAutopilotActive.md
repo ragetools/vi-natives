@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBA00E44BE991C666
-void _SET_AUTOPILOT_ACTIVE(Entity p0, BOOL p1);
+void _SET_AUTOPILOT_ACTIVE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

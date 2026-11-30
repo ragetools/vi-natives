@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x03AC94F6EDA40B54
-BOOL IS_POINT_ON_ROAD(Vector3 p0, Entity p1);
+BOOL IS_POINT_ON_ROAD(Vector3 p0, Vehicle p1);
 ```
 
 ## Parameters

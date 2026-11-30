@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x3A50DE2EA1CAA9DD
-Entity _TAG_GET_PERSCHAR_PED(unsigned int p0);
+Entity _TAG_GET_PERSCHAR_PED(Hash p0);
 ```
 
 ## Parameters

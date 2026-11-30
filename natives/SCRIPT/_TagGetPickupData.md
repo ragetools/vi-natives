@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x084EA65F90B3C606
-BOOL _TAG_GET_PICKUP_DATA(int p0, int p1, Any* p2);
+BOOL _TAG_GET_PICKUP_DATA(int p0, int p1, Any p2);
 ```
 
 ## Parameters

@@ -1,16 +1,16 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _GET_VEHICLE_YEAR_FROM_MODEL
 
 ```c
 // 0xE88BDD93351703EB
-int _GET_VEHICLE_YEAR_FROM_MODEL(Any p0);
+int _GET_VEHICLE_YEAR_FROM_MODEL(Hash model);
 ```
 
 ## Parameters
-* **p0**:
+* **model**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ int _GET_VEHICLE_YEAR_FROM_MODEL(Any p0);
  "calls": 2,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_YEAR_FROM_MODEL",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (model key) -> int: model table DAT_14a922f30 info +0x14; shared shows value/10 in a label with one number and joins it with 8EA4's category label (the decade-and-style reading is a guess); only names after GET_VEHICLE_WINDOW_TINT fit"
+ "evidence": "Model table DAT_14a922f30 info +0x14 int; shared.cs requires IS_MODEL_A_VEHICLE, treats <=0 as none, shows value/10 in a numbered label joined with 8EA4's label. | blind second reading: _GET_VEHICLE_YEAR"
 }
 ```

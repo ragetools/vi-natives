@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6C00D67ECAB9054D
-BOOL WOULD_ENTITY_BE_OCCLUDED(unsigned int p0, Vector3 p1, BOOL p2);
+BOOL WOULD_ENTITY_BE_OCCLUDED(Hash p0, Vector3 p1, BOOL p2);
 ```
 
 ## Parameters

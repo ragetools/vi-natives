@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x67096786675FFCB9
-void _SET_VEHICLE_ROLL_BIAS(Entity p0, float p1);
+void _SET_VEHICLE_ROLL_BIAS(Vehicle p0, float p1);
 ```
 
 ## Parameters

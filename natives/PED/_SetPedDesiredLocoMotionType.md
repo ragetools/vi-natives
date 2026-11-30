@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x13334B63760A1852
-void _SET_PED_DESIRED_LOCO_MOTION_TYPE(Entity p0, int p1);
+void _SET_PED_DESIRED_LOCO_MOTION_TYPE(Ped p0, int p1);
 ```
 
 ## Parameters

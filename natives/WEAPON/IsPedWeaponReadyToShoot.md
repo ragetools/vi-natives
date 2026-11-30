@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x0D0D98B647F35D6B
-BOOL IS_PED_WEAPON_READY_TO_SHOOT(Entity p0);
+BOOL IS_PED_WEAPON_READY_TO_SHOOT(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x8A378F979DA488B2
-BOOL IS_PED_RESPONDING_TO_EVENT(Entity p0, unsigned int p1);
+BOOL IS_PED_RESPONDING_TO_EVENT(Ped p0, Hash p1);
 ```
 
 ## Parameters

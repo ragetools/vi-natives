@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0x7753CBBD1F06EB8C
-BOOL _IS_PROJECTILE_TYPE_IN_SCRIPT_AREA(int p0, unsigned int p1, BOOL p2);
+BOOL _IS_PROJECTILE_TYPE_IN_SCRIPT_AREA(int p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

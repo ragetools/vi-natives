@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0xED2A9000E44053EB
-int GET_NUM_BREAKABLE_VEHICLE_LOCK_OBJECTS(Entity p0);
+int GET_NUM_BREAKABLE_VEHICLE_LOCK_OBJECTS(Vehicle p0);
 ```
 
 ## Parameters

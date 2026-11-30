@@ -20,6 +20,6 @@ float _GET_RAIN_PUDDLE_LEVEL();
  "return_cells": 1,
  "estimate": "MISC::_GET_RAIN_PUDDLE_LEVEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: returns float DAT_14ab49510, which the renderer copies into shader globals (14545bfa0 -> 0x14849289c); vehicletip gives dry-road tips at <=0.2 and story checks it with GET_RAIN_LEVEL <=0.05"
+ "estimate_evidence": "returns float global 14ab49510 that the renderer copies into shader globals; vehicletip gives dry-road tips when <= 0.2, story requires both GET_RAIN_LEVEL and it <= 0.05 (ground wetness). GET_RANDOM_EVENT_FLAG does not fit."
 }
 ```

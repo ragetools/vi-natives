@@ -24,6 +24,6 @@ BOOL _IS_ENTITY_AUDIO_EMITTER_ACTIVE(Entity p0, int p1);
  "return_cells": 1,
  "estimate": "AUDIO::_IS_ENTITY_AUDIO_EMITTER_ACTIVE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, hash) -> bool: entity audio (+0x20 present) list from FUN_144e3bfa0/FUN_144e8f430 searched for an entry with +0x18 == hash, then FUN_1448756c0(entry); bracket IS_AUDIO_SCENE_ACTIVE < 0x5729 < x < 0x58F4 < IS_GAME_IN_CONTROL_OF_MUSIC"
+ "estimate_evidence": "Entity audio list (144e3bfa0/144e8f430) searched for an entry whose +0x18 equals the hash, then 1448756c0(entry) decides; sorts after IS_CUTSCENE_PLAYING, before 0x58F4"
 }
 ```

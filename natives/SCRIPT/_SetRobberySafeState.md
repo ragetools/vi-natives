@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCC83D880123F409D
-BOOL _SET_ROBBERY_SAFE_STATE(Entity p0, unsigned int p1);
+BOOL _SET_ROBBERY_SAFE_STATE(Object p0, Hash p1);
 ```
 
 ## Parameters

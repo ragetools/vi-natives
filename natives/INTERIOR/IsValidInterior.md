@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA6086093FE83E4CE
-BOOL IS_VALID_INTERIOR(int p0);
+BOOL IS_VALID_INTERIOR(Interior p0);
 ```
 
 ## Parameters

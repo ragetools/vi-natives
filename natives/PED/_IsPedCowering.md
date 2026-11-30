@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0A8FE2EB4F79373F
-int _IS_PED_COWERING(Entity p0);
+int _IS_PED_COWERING(Ped p0);
 ```
 
 ## Parameters

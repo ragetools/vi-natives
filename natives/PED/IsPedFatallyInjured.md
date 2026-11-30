@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xA912A57F27C6BAF8
-BOOL IS_PED_FATALLY_INJURED(Entity p0);
+BOOL IS_PED_FATALLY_INJURED(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x9AA2150E664D5D1C
-int _SET_BREAKOUT_ARCHETYPE(Entity p0, int p1);
+int _SET_BREAKOUT_ARCHETYPE(Ped p0, int p1);
 ```
 
 ## Parameters

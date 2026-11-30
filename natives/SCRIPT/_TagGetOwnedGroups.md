@@ -1,12 +1,12 @@
 ---
 ns: SCRIPT
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-adjudicated
 ---
 ## _TAG_GET_OWNED_GROUPS
 
 ```c
 // 0xA6519DD076800888
-Entity _TAG_GET_OWNED_GROUPS();
+Any _TAG_GET_OWNED_GROUPS();
 ```
 
 ## Return value
@@ -18,8 +18,6 @@ Entity _TAG_GET_OWNED_GROUPS();
  "calls": 1,
  "arg_cells": 0,
  "return_cells": 2,
- "estimate": "SCRIPT::_TAG_GET_OWNED_GROUPS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: () -> 16-byte span {ptr, count, 4}: 144473910 -> 142a1ddc0 finds the current script's scope record (+0x130f8) and returns its array at +0x60; the one script releases each item with _TAG_RELEASE_GROUP(item, scope), one per frame; between _TAG_GET_OR_ADD_WEAPON_PICKUP and shipped _TAG_GET_PED_DATA"
+ "evidence": "() -> span: 142a1ddc0 finds the current script's record and returns its array {ptr,count}; the one script calls _TAG_RELEASE_GROUP on each entry. Sorts before 0xA7C8 (_TAG_GET_OWNED_SCOPES). | adjudicated (A)"
 }
 ```

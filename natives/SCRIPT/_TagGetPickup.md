@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xDBBC3614D6BAB0FA
-Entity _TAG_GET_PICKUP(unsigned int p0);
+Entity _TAG_GET_PICKUP(Hash p0);
 ```
 
 ## Parameters

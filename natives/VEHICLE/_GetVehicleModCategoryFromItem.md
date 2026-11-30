@@ -1,16 +1,16 @@
 ---
 ns: VEHICLE
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _GET_VEHICLE_MOD_CATEGORY_FROM_ITEM
 
 ```c
 // 0x40A1B1F0CA052032
-int _GET_VEHICLE_MOD_CATEGORY_FROM_ITEM(int p0);
+int _GET_VEHICLE_MOD_CATEGORY_FROM_ITEM(int modItem);
 ```
 
 ## Parameters
-* **p0**:
+* **modItem**:
 
 ## Return value
 
@@ -21,8 +21,6 @@ int _GET_VEHICLE_MOD_CATEGORY_FROM_ITEM(int p0);
  "calls": 1,
  "arg_cells": 1,
  "return_cells": 1,
- "estimate": "VEHICLE::_GET_VEHICLE_MOD_CATEGORY_FROM_ITEM",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (mod item) -> int: mod table DAT_14ab83eb8, enabled +0x19, info +0x10 -> +0x18 resolved by 140019da0, -1 when missing; the caller loops over item lists comparing the result; between MARKET_* and MOD_ITEM_SLOT"
+ "evidence": "Mod table DAT_14ab83eb8, enabled +0x19, info +0x18 value, -1 when missing; the caller loops over an item list and picks the first whose result passes a check. | third blind reading agrees: _GET_VEHICLE_MOD_CATEGORY_FROM_ITEM"
 }
 ```

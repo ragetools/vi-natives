@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFA46D9A65154FBB0
-void SET_BOAT_ANCHOR(Entity p0, BOOL p1);
+void SET_BOAT_ANCHOR(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-medium
 
 ```c
 // 0x4983A0AA5394A213
-BOOL IS_PED_GESTURING(Entity p0);
+BOOL IS_PED_GESTURING(Ped p0);
 ```
 
 ## Parameters

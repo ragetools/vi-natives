@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xE15FC0E50D632A34
-void _CLEAR_PED_MIN_MOVE_BLEND_RATIO(Entity p0);
+void _CLEAR_PED_MIN_MOVE_BLEND_RATIO(Ped p0);
 ```
 
 ## Parameters

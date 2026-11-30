@@ -28,6 +28,6 @@ Any _CREATE_ANIM_ITEM_NODE(int p0, float p1, int p2, BOOL p3, BOOL p4, int p5);
  "return_cells": 1,
  "estimate": "TASK::_CREATE_ANIM_ITEM_NODE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (anim item id, float, float, bool, bool, int) -> node: 141d005a0 builds a 0x80-byte node (vtable 14669c498) for the item (blend clamped to 1.0), stores the floats/flags at +0x50..+0x73 and returns it via 14172c990; scripts pass 0.125 blend and set it as a parameter (Method_18)"
+ "estimate_evidence": "(anim item id, float, value, bool, bool, int) -> 141d005a0 builds a 0x80-byte node (vtable 14669c498) for the item with blend clamped to 1.0, values at +0x50..+0x73"
 }
 ```

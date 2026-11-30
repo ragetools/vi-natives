@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x36387E8742391C9B
-BOOL _DOES_ITEM_HAVE_VALID_BASE(int p0);
+BOOL _DOES_ITEM_HAVE_VALID_BASE(ScrHandle p0);
 ```
 
 ## Parameters

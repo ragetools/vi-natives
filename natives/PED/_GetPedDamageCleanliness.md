@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0174F4B57710012A
-int _GET_PED_DAMAGE_CLEANLINESS(Entity p0);
+int _GET_PED_DAMAGE_CLEANLINESS(Ped p0);
 ```
 
 ## Parameters

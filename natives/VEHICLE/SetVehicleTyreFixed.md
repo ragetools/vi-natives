@@ -6,7 +6,7 @@ confidence: rage.tools model-verified
 
 ```c
 // 0xE96DF8FD94B93678
-void SET_VEHICLE_TYRE_FIXED(Entity p0, int p1);
+void SET_VEHICLE_TYRE_FIXED(Vehicle p0, int p1);
 ```
 
 ## Parameters

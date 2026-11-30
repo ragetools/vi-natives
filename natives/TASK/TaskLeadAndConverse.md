@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list-signature-differs
 
 ```c
 // 0xCC398F7355E68EE2
-void TASK_LEAD_AND_CONVERSE(Entity p0, Entity p1, Any p2, Any p3, Any p4, Any p5, int p6, Any p7, Any p8, Any p9, Any p10, Any p11, Any p12, Any p13, Any p14, Any p15, Any p16, Any p17, BOOL p18, float p19, float p20, float p21, float p22, float p23);
+void TASK_LEAD_AND_CONVERSE(Entity p0, Ped p1, Any* p2, Any p3, Any p4, Any p5, Any* p6, Any p7, Any p8, Any p9, Any* p10, Any p11, Any p12, Any p13, Any* p14, Any p15, Any p16, Any p17, BOOL p18, float p19, float p20, float p21, float p22, float p23);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x903113263CD8863E
-void SET_IK_TARGET(Entity p0, int p1, Entity p2, int p3, Vector3 p4, int p5, int p6, int p7);
+void SET_IK_TARGET(Ped p0, int p1, Entity p2, int p3, Vector3 p4, int p5, int p6, int p7);
 ```
 
 ## Parameters

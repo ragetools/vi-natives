@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x4FA3C27CD75EC409
-void _MODIFY_INFINITE_TRAIL_VISION(Entity p0, int p1, BOOL p2);
+void _MODIFY_INFINITE_TRAIL_VISION(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

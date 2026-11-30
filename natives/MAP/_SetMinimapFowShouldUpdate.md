@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x0815AC2C9CD55EF4
-void _SET_MINIMAP_FOW_SHOULD_UPDATE(BOOL p0, unsigned int p1);
+void _SET_MINIMAP_FOW_SHOULD_UPDATE(BOOL p0, Hash p1);
 ```
 
 ## Parameters

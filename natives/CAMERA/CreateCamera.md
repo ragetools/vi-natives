@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x15B993B9A8320786
-int CREATE_CAMERA(unsigned int p0, BOOL p1);
+Cam CREATE_CAMERA(Hash p0, BOOL p1);
 ```
 
 ## Parameters

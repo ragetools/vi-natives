@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x51ABEE187023A594
-Entity _REGISTER_ENTITY_EVENT_HANDLER(Entity p0, int p1, Any* p2);
+Entity _REGISTER_ENTITY_EVENT_HANDLER(Entity p0, int p1, Any p2);
 ```
 
 ## Parameters

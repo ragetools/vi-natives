@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x1991F7DB3CDE4539
-BOOL _GET_IS_PED_INSULTING_PED(Entity p0, Entity p1);
+BOOL _GET_IS_PED_INSULTING_PED(Ped p0, Ped p1);
 ```
 
 ## Parameters

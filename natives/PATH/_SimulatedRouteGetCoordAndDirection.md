@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC192853F65E4A3DC
-void _SIMULATED_ROUTE_GET_COORD_AND_DIRECTION(int p0, float p1, Any* p2, Any* p3);
+void _SIMULATED_ROUTE_GET_COORD_AND_DIRECTION(int p0, float p1, Any p2, Any p3);
 ```
 
 ## Parameters

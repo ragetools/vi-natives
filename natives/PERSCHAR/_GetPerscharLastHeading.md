@@ -23,6 +23,6 @@ float _GET_PERSCHAR_LAST_HEADING(Entity p0);
  "return_cells": 1,
  "estimate": "PERSCHAR::_GET_PERSCHAR_LAST_HEADING",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar handle (FUN_140445600) -> FUN_142858030(+0x38, +0x40): float +0xe0 of the spawned object, else of the stored record; one call stores it right after _CREATE_PERSISTENT_CHARACTER; what the float is is a guess"
+ "estimate_evidence": "Resolves the perschar handle (shared with _DELETE_PERSCHAR) and returns float +0xe0 of its spawned object (+0x38) or stored record (+0x40); the one script stores it after _CREATE_PERSISTENT_CHARACTER. Field meaning a guess."
 }
 ```

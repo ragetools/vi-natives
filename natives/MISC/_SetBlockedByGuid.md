@@ -22,6 +22,6 @@ void _SET_BLOCKED_BY_GUID(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_BLOCKED_BY_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (System.Guid, bool) -> 145258940 keys the guid; if the content map DAT_14a922c08 holds it, bool 1 adds the key to set DAT_14a922ce8, 0 removes it (142b2f7e0); gamemodes / vehicleracing; bracket SET_BIKE_ON_STAND..SET_BOAT_ANCHOR; meaning of the set unknown"
+ "estimate_evidence": "(2-cell guid, bool): hashes the guid (SetRain-shared key fn), if content map 14a922c08 holds it, 1 inserts the key into set 14a922ce8, 0 removes it; gamemodes calls 1 in one task method and 0 in its counterpart."
 }
 ```

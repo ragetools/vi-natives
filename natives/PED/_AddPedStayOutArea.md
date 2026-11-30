@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x439346CDFF90167A
-int _ADD_PED_STAY_OUT_AREA(Entity p0, int p1);
+int _ADD_PED_STAY_OUT_AREA(Ped p0, int p1);
 ```
 
 ## Parameters

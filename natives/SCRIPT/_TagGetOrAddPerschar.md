@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xC7A809F88942CC76
-BOOL _TAG_GET_OR_ADD_PERSCHAR(unsigned int p0, unsigned int p1, int p2);
+BOOL _TAG_GET_OR_ADD_PERSCHAR(Hash p0, Hash p1, int p2);
 ```
 
 ## Parameters

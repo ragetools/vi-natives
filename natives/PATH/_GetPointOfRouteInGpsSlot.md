@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD60E129B40A3CD50
-BOOL _GET_POINT_OF_ROUTE_IN_GPS_SLOT(int p0, Any* p1, Any* p2);
+BOOL _GET_POINT_OF_ROUTE_IN_GPS_SLOT(int p0, Any* p1, Any p2);
 ```
 
 ## Parameters

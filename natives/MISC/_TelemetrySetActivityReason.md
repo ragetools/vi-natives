@@ -21,6 +21,6 @@ void _TELEMETRY_SET_ACTIVITY_REASON(int p0);
  "return_cells": 0,
  "estimate": "MISC::_TELEMETRY_SET_ACTIVITY_REASON",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash) -> 14263a1e0 stores it in DAT_1476d1888 (read only by 140ca4dd0); scripts pass joaat \"forced\" 0xECF3E9E3 as the default; meaning of the value guessed"
+ "estimate_evidence": "1444d4750 just stores the hash in global DAT_1476d1888; scripts pass joaat forced as the default reason when a goal/activity ends; meaning of the value guessed"
 }
 ```

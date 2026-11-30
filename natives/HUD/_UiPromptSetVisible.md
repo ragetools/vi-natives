@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x021F8A118EDEA533
-void _UI_PROMPT_SET_VISIBLE(int p0, BOOL p1);
+void _UI_PROMPT_SET_VISIBLE(Prompt p0, BOOL p1);
 ```
 
 ## Parameters

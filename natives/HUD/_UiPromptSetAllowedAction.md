@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x7C34F150A9A3E31E
-void _UI_PROMPT_SET_ALLOWED_ACTION(int p0, unsigned int p1);
+void _UI_PROMPT_SET_ALLOWED_ACTION(Prompt p0, Hash p1);
 ```
 
 ## Parameters

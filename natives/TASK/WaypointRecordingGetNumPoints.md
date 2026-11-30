@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xFE5F8DCBACBCACD3
-BOOL WAYPOINT_RECORDING_GET_NUM_POINTS(int p0, Any* p1);
+BOOL WAYPOINT_RECORDING_GET_NUM_POINTS(int p0, int* p1);
 ```
 
 ## Parameters

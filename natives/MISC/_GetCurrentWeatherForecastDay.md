@@ -20,6 +20,6 @@ int _GET_CURRENT_WEATHER_FORECAST_DAY();
  "return_cells": 1,
  "estimate": "MISC::_GET_CURRENT_WEATHER_FORECAST_DAY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: returns int DAT_14ab46140 (set by 142371fb0, zeroed by 0xD887F29B); script passes A830()+N to 0x62D6FDFE after checking rain N days ahead with 549A"
+ "estimate_evidence": "Returns int global 14ab46140. Story script passes A830()+N to the cloud/forecast override after checking rain N*24 hours ahead with 549A."
 }
 ```

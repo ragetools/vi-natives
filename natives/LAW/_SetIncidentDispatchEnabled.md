@@ -1,17 +1,17 @@
 ---
 ns: LAW
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_INCIDENT_DISPATCH_ENABLED
 
 ```c
 // 0x37C62CA51CFFFBFF
-void _SET_INCIDENT_DISPATCH_ENABLED(int p0, BOOL p1);
+void _SET_INCIDENT_DISPATCH_ENABLED(int incident, BOOL toggle);
 ```
 
 ## Parameters
-* **p0**:
-* **p1**:
+* **incident**:
+* **toggle**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_INCIDENT_DISPATCH_ENABLED(int p0, BOOL p1);
  "calls": 83,
  "arg_cells": 2,
  "return_cells": 0,
- "estimate": "LAW::_SET_INCIDENT_DISPATCH_ENABLED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (incident id, bool): FUN_143e962c0 resolves the incident (FUN_141397390) and stores !bool in bit 1 of byte +0x2c20; scripts pass the wanted incident beside REPORT_POLICE_SPOTTED_PLAYER and _SET_CUSTOM_LAW_DISPATCH_RESPONSE; what the bit stops is unread; after 0xBCDD, before 0x17F3"
+ "evidence": "143e962c0 resolves the incident (141397390) and stores !toggle in bit 1 of byte +0x2c20; scripts pass _GET_WANTED_INCIDENT_FOR_PED with 1 beside _SET_CUSTOM_LAW_DISPATCH_RESPONSE and 0 in chase states | third blind reading agrees: _SET_INCIDENT_DISPATCH_ENABLED"
 }
 ```

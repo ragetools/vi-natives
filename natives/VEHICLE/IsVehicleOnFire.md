@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0xAC4B03AA1BBE659C
-BOOL IS_VEHICLE_ON_FIRE(Entity p0);
+BOOL IS_VEHICLE_ON_FIRE(Vehicle p0);
 ```
 
 ## Parameters

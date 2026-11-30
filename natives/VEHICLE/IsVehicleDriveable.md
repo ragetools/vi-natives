@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF09D8C864792D64E
-BOOL IS_VEHICLE_DRIVEABLE(Entity p0, BOOL p1, BOOL p2);
+BOOL IS_VEHICLE_DRIVEABLE(Vehicle p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

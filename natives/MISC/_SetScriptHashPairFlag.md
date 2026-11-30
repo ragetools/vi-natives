@@ -1,18 +1,18 @@
 ---
 ns: MISC
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_SCRIPT_HASH_PAIR_FLAG
 
 ```c
 // 0xEEDDB7D504899937
-void _SET_SCRIPT_HASH_PAIR_FLAG(int p0, int p1, BOOL p2);
+void _SET_SCRIPT_HASH_PAIR_FLAG(Hash p0, int id, BOOL toggle);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
-* **p2**:
+* **id**:
+* **toggle**:
 
 ## Research
 ```json
@@ -21,8 +21,6 @@ void _SET_SCRIPT_HASH_PAIR_FLAG(int p0, int p1, BOOL p2);
  "calls": 13,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "MISC::_SET_SCRIPT_HASH_PAIR_FLAG",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hashA, int, bool) -> 64-bit key (a<<32 | b) added to (141f903c0) or removed from (14260c2f0) hash set 14a922eb8; e.g. (0xEF7BAC9E, id, 1/0) with a counter mirrored into 0xB4856771BA4C94BC(3, count>0); meaning unknown"
+ "evidence": "(hash, int, bool): 64-bit key hash<<32|id inserted into (141f903c0) or removed from (14260c2f0) the hash set 14a922eb8; scripts pass (0xDFCCDF1B, id, 1/0) and (0xB31C1BD7, id, 1); meaning of the set unknown | third blind reading agrees: _SET_SCRIPT_HASH_PAIR_ENABLED"
 }
 ```

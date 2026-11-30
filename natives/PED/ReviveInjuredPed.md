@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x773266317275327C
-void REVIVE_INJURED_PED(Entity p0);
+void REVIVE_INJURED_PED(Ped p0);
 ```
 
 ## Parameters

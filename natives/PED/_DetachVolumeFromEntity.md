@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE41AC3D7E6368A47
-void _DETACH_VOLUME_FROM_ENTITY(int p0, Entity p1);
+void _DETACH_VOLUME_FROM_ENTITY(Volume p0, Entity p1);
 ```
 
 ## Parameters

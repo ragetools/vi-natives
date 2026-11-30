@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x92D2F165D48A28BA
-void _SET_RANDOM_VEHICLE_WANDER_ENABLED(Entity p0, BOOL p1);
+void _SET_RANDOM_VEHICLE_WANDER_ENABLED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_RANDOM_VEHICLE_WANDER_ENABLED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_RANDOM_VEHICLE_WANDER_ENABLED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, bool) -> when enabling, adds vehicle component 0x30023 (14052a0c0) if missing, then 14589cde0(comp,bool); callers switchscenes / story000 beside TASK_VEHICLE_DRIVE_WANDER and SET_DRIVE_TASK_DRIVING_STYLE; name placed after SET_RANDOM_VEHICLE_DENSITY_MULTIPLIER_THIS_FRAME, the component was not read"
+ "estimate_evidence": "(vehicle, bool): adds vehicle component 0x30023 when enabling, sets its +0x10 bit0 and driver flags component bit 23 (notify 0x37); scripts set 1 right after TASK_VEHICLE_DRIVE_WANDER and 0 when the driver takes over; noun is a guess"
 }
 ```

@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5B775F9D69A86E56
-void TASK_OPEN_VEHICLE_DOOR(Entity p0, Entity p1, int p2, int p3, float p4);
+void TASK_OPEN_VEHICLE_DOOR(Ped p0, Vehicle p1, int p2, int p3, float p4);
 ```
 
 ## Parameters

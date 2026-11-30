@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x279EBA5C6B88DD2F
-BOOL _GET_ELEMENTS_OF_OUTFIT(int p0, Any* p1, int p2);
+BOOL _GET_ELEMENTS_OF_OUTFIT(int p0, Any p1, int p2);
 ```
 
 ## Parameters

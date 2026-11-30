@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x6B5AE56CDDA2D72A
-void _SET_MIN_FUEL_LEVEL(Entity p0, float p1);
+void _SET_MIN_FUEL_LEVEL(Vehicle p0, float p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_MIN_FUEL_LEVEL(Entity p0, float p1);
  "return_cells": 0,
  "estimate": "VEHICLE::_SET_MIN_FUEL_LEVEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle, float) -> component 0x12 (1450572a0) entries (+0xc4 count, +200 array, 0x14 bytes: capacity, level, fraction): 143d2e540 stores clamp(f,0,1) at +8 and raises level to fraction*capacity; 0x27AF2B2CB362AC7B sets the level fraction 0..1 on the same entries and sorts in SET_PE..SET_PI (petrol-like); values 0.05/0.1/1.0; \"fuel\" inferred"
+ "estimate_evidence": "(vehicle, float) -> fuel component 0x12 entries (+0xc4 count, 0x14-byte capacity/level/fraction): stores clamp(f,0,1) and raises level to at least fraction*capacity; scripts pass 0/0.05 beside 0x27AF"
 }
 ```

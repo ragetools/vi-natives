@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x897996699400483D
-unsigned int _GET_LAST_PLAYED_SPEECH_FOR_PED(Entity p0);
+Hash _GET_LAST_PLAYED_SPEECH_FOR_PED(Ped p0);
 ```
 
 ## Parameters

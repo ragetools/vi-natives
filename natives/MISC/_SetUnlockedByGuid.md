@@ -22,6 +22,6 @@ void _SET_UNLOCKED_BY_GUID(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "MISC::_SET_UNLOCKED_BY_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (System.Guid, bool) -> 145258940 folds the 16-byte GUID to a key, 141d1ea70(key,bool,0) on the GUID-keyed map 14a922c08 (stride 0x110, record +0x18); getter 0x4EF42D5028285F5F; callers pass literal or stored GUIDs beside volume checks; not an entity (scripthook-vi's flow:Entity is wrong); meaning unknown"
+ "estimate_evidence": "(System.Guid 2 cells, bool): folds the GUID to a key (145258940) and sets the bool on the GUID-keyed map 14a922c08 (141d1ea70); getter 0x4EF42D5028285F5F; 93 calls with constant GUIDs, toggled at mission steps"
 }
 ```

@@ -24,6 +24,6 @@ BOOL _GET_DEEPLINK_ID(Any* p0, Any* p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_DEEPLINK_ID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (&a, &b) -> bool: copies the two leading dwords of the manager DAT_147bb4f18 record (a = -1 when none); guarded by 0x4772AFEDF55520CC; sorts after the typed argument getters"
+ "estimate_evidence": "143ce2cf0: when the launch-argument manager (14154c9a0) is active copies the two leading dwords of its record to *a, *b, else *a = -1; returns active. shared.cs guards with 0x4772AFEDF55520CC and rejects a == -1 or b == 0."
 }
 ```

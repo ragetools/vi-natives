@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE6F8F3C623772F98
-BOOL _IS_PED_IN_NAVIGABLE_WATER(Entity p0);
+BOOL _IS_PED_IN_NAVIGABLE_WATER(Ped p0);
 ```
 
 ## Parameters

@@ -6,7 +6,7 @@ confidence: rage.tools listing
 
 ```c
 // 0x9C0D08DD9812A586
-BOOL EVENTS_UI_IS_PENDING(unsigned int p0);
+BOOL EVENTS_UI_IS_PENDING(Hash p0);
 ```
 
 ## Parameters

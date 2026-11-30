@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x14E9193CDDCCA2CF
-BOOL IS_VEHICLE_STOLEN(Entity p0);
+BOOL IS_VEHICLE_STOLEN(Vehicle p0);
 ```
 
 ## Parameters

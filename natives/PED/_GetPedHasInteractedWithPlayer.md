@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xBB4954CB6B81BC0A
-BOOL _GET_PED_HAS_INTERACTED_WITH_PLAYER(Entity p0, int p1, int p2, int p3);
+BOOL _GET_PED_HAS_INTERACTED_WITH_PLAYER(Ped p0, int p1, int p2, int p3);
 ```
 
 ## Parameters

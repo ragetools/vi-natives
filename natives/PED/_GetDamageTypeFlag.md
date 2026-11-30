@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF2068B9D18FB0D3D
-BOOL _GET_DAMAGE_TYPE_FLAG(Entity p0, int p1);
+BOOL _GET_DAMAGE_TYPE_FLAG(Ped p0, int p1);
 ```
 
 ## Parameters
@@ -24,6 +24,6 @@ BOOL _GET_DAMAGE_TYPE_FLAG(Entity p0, int p1);
  "return_cells": 1,
  "estimate": "PED::_GET_DAMAGE_TYPE_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, type) -> bool: same table, FUN_143ba4460 returns bit 2 of +0xe8+type*0xc (the bit 0xBB571B3FB0D89FC1 sets); bit meaning unknown"
+ "estimate_evidence": "ped damage-modifier table (shared with _GET_DAMAGE_MODIFIER_FOR_DAMAGE_TYPE), returns bit 2 of byte +0xe8+type*0xc for type<19; one script tests type 2; bit meaning unknown"
 }
 ```

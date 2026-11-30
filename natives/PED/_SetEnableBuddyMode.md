@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBF113FA5B6CEF325
-void _SET_ENABLE_BUDDY_MODE(Entity p0, BOOL p1);
+void _SET_ENABLE_BUDDY_MODE(Ped p0, BOOL p1);
 ```
 
 ## Parameters

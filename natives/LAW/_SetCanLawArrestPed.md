@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x3F4D07D3293F5738
-void _SET_CAN_LAW_ARREST_PED(Entity p0, BOOL p1);
+void _SET_CAN_LAW_ARREST_PED(Ped p0, BOOL p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_CAN_LAW_ARREST_PED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "LAW::_SET_CAN_LAW_ARREST_PED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped, bool): FUN_143e968e0 stores !bool in bit 5 of ped law component +0x10 (a cannot-flag); scripts clear it beside SET_EVERYONE_IGNORE_PLAYER / SET_POLICE_IGNORE_PLAYER; ARREST is the model's word, not shown; between SET_ANIM_FILTER and SET_CLOUD_SETTINGS_OVERRIDE"
+ "estimate_evidence": "stores !toggle in bit 5 of the ped's law component flags (a cannot-flag); scripts set 1 on the player at cleanup and 0 on peds entering panic locomotion"
 }
 ```

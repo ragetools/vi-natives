@@ -6,7 +6,7 @@ confidence: rage.tools layout
 
 ```c
 // 0xB24186B0315E971B
-BOOL IS_SEAT_WARP_ONLY(Entity p0, int p1);
+BOOL IS_SEAT_WARP_ONLY(Vehicle p0, int p1);
 ```
 
 ## Parameters

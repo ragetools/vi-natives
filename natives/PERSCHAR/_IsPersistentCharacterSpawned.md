@@ -1,6 +1,6 @@
 ---
 ns: PERSCHAR
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _IS_PERSISTENT_CHARACTER_SPAWNED
 
@@ -21,8 +21,6 @@ BOOL _IS_PERSISTENT_CHARACTER_SPAWNED(Entity p0);
  "calls": 7,
  "arg_cells": 2,
  "return_cells": 1,
- "estimate": "PERSCHAR::_IS_PERSISTENT_CHARACTER_SPAWNED",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar handle -> info (+0x50) +0x158 object byte +0x12; called with HAS_ENTITY_CLEAR_LOS_TO_ENTITY and IS_ENTITY_ON_SCREEN; sorts before _IS_PERSISTENT_CHARACTER_VALID"
+ "evidence": "Perschar handle (SharedBy60 perschar resolver) -> info +0x50 -> +0x158 byte +0x12; scripts pass _QUERY_PERSCHAR_INDEX_FROM_HASH(\"peggy\") before HAS_ENTITY_CLEAR_LOS_TO_ENTITY on its ped. Sorts before _IS_PERSISTENT_CHARACTER_VALID. | third blind reading agrees: _IS_PERSISTENT_CHARACTER_SPAWNED"
 }
 ```

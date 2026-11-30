@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x06453B8AE7AE3E39
-int _GET_BALL_FIRST_HIT_IN_POOL_SHOT(int p0, int p1, Any* p2);
+int _GET_BALL_FIRST_HIT_IN_POOL_SHOT(int p0, int p1, Any p2);
 ```
 
 ## Parameters
@@ -25,6 +25,6 @@ int _GET_BALL_FIRST_HIT_IN_POOL_SHOT(int p0, int p1, Any* p2);
  "return_cells": 1,
  "estimate": "MISC::_GET_BALL_FIRST_HIT_IN_POOL_SHOT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 14390b200(table, shot, &pos): first entry != -1 in the shot record (stride 0xbb90, list +0x2a40 stride 0x90, positions +0x1700) and its world position; result passed to 767D"
+ "estimate_evidence": "Pool-table shot record: first ball entry != -1 and its transformed world position via the table matrix (+0xbd020..), else -1; result passed to 767D with the table."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x56C92433B5671DD7
-unsigned int _GET_PLAYING_SPEECH_CONTEXT(Entity p0);
+Hash _GET_PLAYING_SPEECH_CONTEXT(Ped p0);
 ```
 
 ## Parameters

@@ -24,6 +24,6 @@ BOOL _GET_DEEPLINK_ARG_INT(int p0, Any p1);
  "return_cells": 1,
  "estimate": "MISC::_GET_DEEPLINK_ARG_INT",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (key, &out) -> found: same argument store, 142930410 converts through 14221f4c0 to a 4-byte value; scripts try it first after the presence check"
+ "estimate_evidence": "Same argument store as 0x9887; 142930410 converts the text through 14221f4c0 to a 4-byte int written to *out; returns found. shared.cs tries it right after the presence check 0x2CA5AF396475846F."
 }
 ```

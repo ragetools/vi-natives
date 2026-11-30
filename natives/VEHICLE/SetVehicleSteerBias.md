@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1611B03C7B2551EE
-void SET_VEHICLE_STEER_BIAS(Entity p0, float p1);
+void SET_VEHICLE_STEER_BIAS(Vehicle p0, float p1);
 ```
 
 ## Parameters

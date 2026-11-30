@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xBF6EE7295731A94A
-void _TASK_PLANE_TAKE_OFF(Entity p0, Entity p1, Vector3 p2, Vector3 p3, float p4);
+void _TASK_PLANE_TAKE_OFF(Ped p0, Vehicle p1, Vector3 p2, Vector3 p3, float p4);
 ```
 
 ## Parameters

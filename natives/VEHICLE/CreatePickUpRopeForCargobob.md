@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x47C77FC1BD0B5A74
-void CREATE_PICK_UP_ROPE_FOR_CARGOBOB(Entity p0, BOOL p1);
+void CREATE_PICK_UP_ROPE_FOR_CARGOBOB(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

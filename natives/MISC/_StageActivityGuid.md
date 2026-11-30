@@ -22,6 +22,6 @@ void _STAGE_ACTIVITY_GUID(int p0, Entity p1);
  "return_cells": 0,
  "estimate": "MISC::_STAGE_ACTIVITY_GUID",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (activity hash, Guid): 0x142b35930 looks the hash up in map 0x1492dff80/88 and adds the Guid to its set; scripts call it when 0x0D225FE03F489D7F(hash, guid) is false, after 0x0F64 and after 0x28DE; the suffix rule keeps it after BAF8"
+ "estimate_evidence": "(hash, Guid): 0x142b35930 looks the hash up in map 0x1492dff80 and adds the Guid to its set; scripts call it when 0x0D225FE03F489D7F(hash, guid) is false, after 0F64 (start tracking)."
 }
 ```

@@ -22,6 +22,6 @@ void _SET_ENTITY_GHOSTED(Entity p0, BOOL p1);
  "return_cells": 0,
  "estimate": "ENTITY::_SET_ENTITY_GHOSTED",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: unchanged: bit 0x100000 of entity +0x34; bracket _SET_ENTITY_FULLY_LOOTED..SET_ENTITY_HAS_GRAVITY (only list name SET_ENTITY_GHOSTED_FOR_GHOST_PLAYERS, V network); used on props with SET_DISABLE_BREAKING and on peds; meaning not found"
+ "estimate_evidence": "(entity, BOOL): sets/clears bit 0x100000 of entity +0x34; 208 sites set it on mission props, vehicles and peds and clear it on a persistent ped. Window holds SET_ENTITY_GHOSTED_FOR_GHOST_PLAYERS, unconfirmed."
 }
 ```

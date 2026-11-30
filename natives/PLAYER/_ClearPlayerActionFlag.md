@@ -21,6 +21,6 @@ void _CLEAR_PLAYER_ACTION_FLAG(int p0);
  "return_cells": 0,
  "estimate": "PLAYER::_CLEAR_PLAYER_ACTION_FLAG",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: player action (FUN_1409e4c30, class 0xD5CBB7E8 = joaat CPlayerAction): clears bit 3 (0x08) of +0x8C; scripts call it on actions in a script-side mask, beside 0x2BE0 (clear-group bit 1) and 0xEDDAD55304277265; bit meaning unknown, sorts right before CLEAR_PLAYER_INTERACTIVE_FOCUS"
+ "estimate_evidence": "(interaction): CPlayerAction handle (class joaat 0xD5CBB7E8) byte +0x8C &= ~0x08; scripts call it after option flags and before _REGISTER_INTERACTION_ON_TRIGGERED; which flag is bit 3 is unknown"
 }
 ```

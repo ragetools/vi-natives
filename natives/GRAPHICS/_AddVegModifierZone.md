@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xE17466CC42CCDBD7
-int _ADD_VEG_MODIFIER_ZONE(int p0, int p1, int p2, Entity p3);
+int _ADD_VEG_MODIFIER_ZONE(Volume p0, int p1, int p2, Entity p3);
 ```
 
 ## Parameters

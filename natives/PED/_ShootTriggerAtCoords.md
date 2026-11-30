@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xEAAB194FB3A80D82
-Entity _SHOOT_TRIGGER_AT_COORDS(Entity p0, Vector3 p1, BOOL p2, float p3, int p4, float p5);
+Entity _SHOOT_TRIGGER_AT_COORDS(Ped p0, Vector3 p1, BOOL p2, float p3, int p4, float p5);
 ```
 
 ## Parameters

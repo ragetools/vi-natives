@@ -18,6 +18,6 @@ void _UNBLOCK_SCRIPT_REQUEST();
  "return_cells": 0,
  "estimate": "MISC::_UNBLOCK_SCRIPT_REQUEST",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (): 141dc53d0(DAT_14a9ec928, slot 4, current thread, zero vector) adds a per-script request; 0xE682DACD (between RESET_SPAWN_BLOCKING_AREAS and RESET_WANTED_LEVEL_DIFFICULTY) removes slot 4 through 141dc5300; slot 1 is used by many one-argument ped natives; called while the screen is faded out, before SET_TIME_SCALE(5)"
+ "estimate_evidence": "Adds a request for the current script (thread id via 0x14AB7F998) to slot 4 of manager 0x14A9EC928 with a zero vector (141DC53D0, shared by 9 unnamed natives); one call while the screen is faded out, next to SET_TIME_SCALE."
 }
 ```

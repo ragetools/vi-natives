@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x69E55D6C3357A17E
-unsigned int _GET_ELEVATOR_STATE(int p0);
+Hash _GET_ELEVATOR_STATE(int p0);
 ```
 
 ## Parameters

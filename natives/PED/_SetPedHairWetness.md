@@ -1,17 +1,17 @@
 ---
 ns: PED
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus-3
 ---
 ## _SET_PED_HAIR_WETNESS
 
 ```c
 // 0x10128FD6A87EE4A5
-void _SET_PED_HAIR_WETNESS(Entity p0, float p1);
+void _SET_PED_HAIR_WETNESS(Ped p0, float amount);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **amount**:
 
 ## Research
 ```json
@@ -20,8 +20,6 @@ void _SET_PED_HAIR_WETNESS(Entity p0, float p1);
  "calls": 37,
  "arg_cells": 3,
  "return_cells": 0,
- "estimate": "PED::_SET_PED_HAIR_WETNESS",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (ped,float): component FUN_144f12500 (the one 0x93CA writes +0x97c); FUN_145e8ed30 applies the value through FUN_1406cf5d0/FUN_1406cf720, blending +0x970/+0x974; set to 0 after a wash and 0.5 at a mission start; between 0x1CE3 and _SET_PED_HEADSHOT_DAMAGE_MULTIPLIER; hair wetness is the earlier estimate, not shown"
+ "evidence": "(ped,float): FUN_145e8ed30 applies the value through the shader-blend helpers on component FUN_144f12500 (+0x970/+0x974, shared with RESURRECT_PED/APPLY_PED_BLOOD_DAMAGE_BY_ZONE); scripts pair it with SET_PED_SWEAT(1.0) and set 0 beside CLEAR_PED_WETNESS/_CLEAR_PED_SWEAT. Hair noun guessed. | third blind reading agrees: _SET_PED_HAIR_WETNESS"
 }
 ```

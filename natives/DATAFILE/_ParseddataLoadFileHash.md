@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0xA0EA9D0D2682726F
-int _PARSEDDATA_LOAD_FILE_HASH(unsigned int p0);
+int _PARSEDDATA_LOAD_FILE_HASH(Hash p0);
 ```
 
 ## Parameters

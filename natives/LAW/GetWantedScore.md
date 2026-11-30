@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xB7E09B7422A029FE
-int GET_WANTED_SCORE(Entity p0);
+int GET_WANTED_SCORE(Ped p0);
 ```
 
 ## Parameters

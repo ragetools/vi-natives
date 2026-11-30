@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x1FFECEBF04768D45
-void REMOVE_DECALS_FROM_OBJECT(Entity p0);
+void REMOVE_DECALS_FROM_OBJECT(Object p0);
 ```
 
 ## Parameters

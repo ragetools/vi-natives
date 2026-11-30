@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4DA0A53541FEDA8E
-BOOL _INVENTORY_GET_CHILDREN_IN_SLOT_ITEM(int p0, Any* p1, unsigned int p2, int p3, Any* p4);
+BOOL _INVENTORY_GET_CHILDREN_IN_SLOT_ITEM(int p0, Any* p1, Hash p2, int p3, Any* p4);
 ```
 
 ## Parameters

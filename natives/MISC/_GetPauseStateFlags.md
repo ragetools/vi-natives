@@ -20,6 +20,6 @@ BOOL _GET_PAUSE_STATE_FLAGS();
  "return_cells": 1,
  "estimate": "MISC::_GET_PAUSE_STATE_FLAGS",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: 0 args -> byte bitmask built from 14523c910, 14523c900, 144f7b6a0 and 144eec1e0 (bits 1,2,4+,0x80); used by scriptbase near SET_SCRIPT_WITH_NAME_HASH_AS_NO_LONGER_NEEDED"
+ "estimate_evidence": "0 args -> byte bitmask: bit1 from global 14abbe2e0, bits2+ from 14abbe2e1<<2, OR'd with a 54-user bool and 0x80 from 14a02d000 check; scriptbase tests (v & 3) and shared tests >0."
 }
 ```

@@ -24,6 +24,6 @@ int _GET_PACKED_STAT_TYPE_3_CODE(int p0, int p1);
  "return_cells": 1,
  "estimate": "STATS::_GET_PACKED_STAT_TYPE_3_CODE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (hash, character hash) -> hash or -1: 142f74850 finds the group in the third sorted index DAT_1492dfb80 +0x68 and returns the member whose record +0x2c equals the character (scripts pass _GET_PLAYER_CHARACTER_HASH); 0xB33E dispatches 1/2/3 to 0x1AAA/0x89E6/this one, so it is their third sibling; the word TYPE_3 is a placeholder and the siblings' PACKED_STAT names look doubtful (the"
+ "estimate_evidence": "Third sibling of GET_PACKED_STAT_BOOL_CODE/INT_CODE: same search over index DAT_1492dfb80+0x68 returning the member whose record matches the character; shared.cs switch uses BOOL for 1, INT for 2, this for 3."
 }
 ```

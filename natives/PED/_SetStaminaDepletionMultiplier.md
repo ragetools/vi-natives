@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x7A276DB410A5C2DD
-void _SET_STAMINA_DEPLETION_MULTIPLIER(Entity p0, float p1);
+void _SET_STAMINA_DEPLETION_MULTIPLIER(Ped p0, float p1);
 ```
 
 ## Parameters

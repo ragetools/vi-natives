@@ -6,7 +6,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x86D46EAE7127A875
-void SET_AMBIENT_VOICE_NAME(Entity p0, int p1);
+void SET_AMBIENT_VOICE_NAME(Ped p0, int p1);
 ```
 
 ## Parameters

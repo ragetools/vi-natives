@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x039B66B0C22181AA
-void SET_VEHICLE_DOOR_OPEN_FOR_PATHFINDER(Entity p0, int p1, BOOL p2);
+void SET_VEHICLE_DOOR_OPEN_FOR_PATHFINDER(Vehicle p0, int p1, BOOL p2);
 ```
 
 ## Parameters

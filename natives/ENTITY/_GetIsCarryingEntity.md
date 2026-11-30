@@ -23,6 +23,6 @@ BOOL _GET_IS_CARRYING_ENTITY(Entity p0);
  "return_cells": 1,
  "estimate": "ENTITY::_GET_IS_CARRYING_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: bracket tightens to GET_IS_ANIMAL..GET_IS_PREDATOR (model-verified-medium, 3c0b3d0) with 7F09 before and C422, 386E, 78CF, CE42, 5797 after; reads byte +0x134 of the carry component (FUN_144f3f020); meaning of the byte unsettled"
+ "estimate_evidence": "Dynamic entity -> carry component (shared with _HAS_ENTITY_TAG/GET_CARRIABLE_FROM_ENTITY) byte +0x134. Scripts call it on PLAYER_PED_ID after hiding weapons and break when false; on true they build an itemset of carried things."
 }
 ```

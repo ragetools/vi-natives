@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x743FFF14B2F2D1C2
-Entity _GET_PED_REGISTER_PROP(Entity p0, int p1, BOOL p2);
+Entity _GET_PED_REGISTER_PROP(Ped p0, int p1, BOOL p2);
 ```
 
 ## Parameters

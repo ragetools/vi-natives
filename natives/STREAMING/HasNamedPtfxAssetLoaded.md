@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x6EC70A299A448D0D
-BOOL HAS_NAMED_PTFX_ASSET_LOADED(unsigned int p0);
+BOOL HAS_NAMED_PTFX_ASSET_LOADED(Hash p0);
 ```
 
 ## Parameters

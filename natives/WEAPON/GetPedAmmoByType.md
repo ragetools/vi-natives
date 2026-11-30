@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAA86B93EC62DDFCE
-int GET_PED_AMMO_BY_TYPE(Entity p0, unsigned int p1);
+int GET_PED_AMMO_BY_TYPE(Ped p0, Hash p1);
 ```
 
 ## Parameters

@@ -7,7 +7,7 @@ confidence: rage.tools context+layout
 
 ```c
 // 0x4563A26F481C4259
-BOOL ARE_ANY_VEHICLE_WHEELS_DESTROYED(Entity p0);
+BOOL ARE_ANY_VEHICLE_WHEELS_DESTROYED(Vehicle p0);
 ```
 
 ## Parameters

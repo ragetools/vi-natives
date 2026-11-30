@@ -21,6 +21,6 @@ void _PERSCHAR_FREEZE_SCHEDULE(Entity p0);
  "return_cells": 0,
  "estimate": "PERSCHAR::_PERSCHAR_FREEZE_SCHEDULE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: perschar handle -> FUN_14594aff0: resolver FUN_140445600, object +0x28 -> FUN_14594b020: +0x41 = 1 and +0x44 = +0x10 (snapshots the current entry); 0x2C6092785D4E7007 clears +0x41; scripts call it at setup and the clear at cleanup before _RETASK_PERSISTENT_CHARACTER"
+ "estimate_evidence": "perschar index via resolver 140445600; rec+0x28: if +0x48->+0x18 set, +0x41=1 and +0x44=+0x10 (snapshot); 0x2C60 clears +0x41; scripts call it on _TAG_GET_PERSCHAR_INDEX when taking a perschar over"
 }
 ```

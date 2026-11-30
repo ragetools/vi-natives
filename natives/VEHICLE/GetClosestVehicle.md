@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xC9BAE7E4AD0BA2FC
-Entity GET_CLOSEST_VEHICLE(Vector3 p0, float p1, unsigned int p2, int p3);
+Vehicle GET_CLOSEST_VEHICLE(Vector3 p0, float p1, Hash p2, int p3);
 ```
 
 ## Parameters

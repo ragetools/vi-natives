@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x4F3FC8D791D557F4
-BOOL _GET_DOOR_ENTITY_FLAG(unsigned int p0, int p1);
+BOOL _GET_DOOR_ENTITY_FLAG(Hash p0, int p1);
 ```
 
 ## Parameters

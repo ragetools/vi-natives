@@ -7,7 +7,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x9CA33D4D301EDD13
-void TRIGGER_TRAIN_WHISTLE(Entity p0, int p1, BOOL p2, BOOL p3);
+void TRIGGER_TRAIN_WHISTLE(Vehicle p0, int p1, BOOL p2, BOOL p3);
 ```
 
 ## Parameters

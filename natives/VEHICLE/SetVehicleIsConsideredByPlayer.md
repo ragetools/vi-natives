@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x93A7DA1AAB7FF2C7
-void SET_VEHICLE_IS_CONSIDERED_BY_PLAYER(Entity p0, BOOL p1);
+void SET_VEHICLE_IS_CONSIDERED_BY_PLAYER(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

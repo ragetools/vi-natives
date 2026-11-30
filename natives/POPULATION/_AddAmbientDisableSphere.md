@@ -22,6 +22,6 @@ void _ADD_AMBIENT_DISABLE_SPHERE(Vector3 p0, float p1);
  "return_cells": 0,
  "estimate": "POPULATION::_ADD_AMBIENT_DISABLE_SPHERE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (coords, radius): FUN_142d08830 stores (coords, radius) in a ring at 0x149e42260+0x1750 (count 0x149e439a4) and FUN_142d088b0 clears byte +0x74 of every object in the 0x149e42260+0x428 list within the radius; scripts pass an entity's coords and 20.0; sorts before ADD_AMBIENT_SPAWN_RESTRICTION; words guessed"
+ "estimate_evidence": "Stores (coords, radius) in a ring at 0x149e439b0 (count 0x149e439a4) of the population manager 0x149e42260 and clears byte +0x74 on objects inside it (FUN_142d088b0); scripts pass a ped's coords and 20.0."
 }
 ```

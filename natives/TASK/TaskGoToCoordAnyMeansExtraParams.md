@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x3024E436E22BA061
-void TASK_GO_TO_COORD_ANY_MEANS_EXTRA_PARAMS(Entity p0, Vector3 p1, float p2, Entity p3, BOOL p4, unsigned int p5, float p6, float p7, float p8, int p9, float p10);
+void TASK_GO_TO_COORD_ANY_MEANS_EXTRA_PARAMS(Ped p0, Vector3 p1, float p2, Vehicle p3, BOOL p4, Hash p5, float p6, float p7, float p8, int p9, float p10);
 ```
 
 ## Parameters

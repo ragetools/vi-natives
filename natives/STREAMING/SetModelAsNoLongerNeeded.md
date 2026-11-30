@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xD742B065B5269106
-void SET_MODEL_AS_NO_LONGER_NEEDED(unsigned int p0);
+void SET_MODEL_AS_NO_LONGER_NEEDED(Hash p0);
 ```
 
 ## Parameters

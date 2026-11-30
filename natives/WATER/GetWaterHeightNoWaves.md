@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x5D9D3FC0230C96F5
-BOOL GET_WATER_HEIGHT_NO_WAVES(Vector3 p0, Any* p1);
+BOOL GET_WATER_HEIGHT_NO_WAVES(Vector3 p0, Vector3* p1);
 ```
 
 ## Parameters

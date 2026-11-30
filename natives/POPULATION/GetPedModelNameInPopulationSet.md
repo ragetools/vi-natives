@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xCC48EC61C1505E3A
-unsigned int GET_PED_MODEL_NAME_IN_POPULATION_SET(unsigned int p0, int p1);
+Hash GET_PED_MODEL_NAME_IN_POPULATION_SET(Hash p0, int p1);
 ```
 
 ## Parameters

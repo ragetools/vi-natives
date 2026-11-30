@@ -1,17 +1,17 @@
 ---
 ns: WEAPON
-confidence: rage.tools estimate low
+confidence: rage.tools exe-ghidra-consensus
 ---
 ## _HAS_WEAPON_OBJECT_FOR_GUID
 
 ```c
 // 0xB242861C8F623782
-BOOL _HAS_WEAPON_OBJECT_FOR_GUID(Entity p0, Any* p1);
+BOOL _HAS_WEAPON_OBJECT_FOR_GUID(Ped p0, Any weaponGuid);
 ```
 
 ## Parameters
 * **p0**:
-* **p1**:
+* **weaponGuid**:
 
 ## Return value
 
@@ -22,8 +22,6 @@ BOOL _HAS_WEAPON_OBJECT_FOR_GUID(Entity p0, Any* p1);
  "calls": 13,
  "arg_cells": 3,
  "return_cells": 1,
- "estimate": "WEAPON::_HAS_WEAPON_OBJECT_FOR_GUID",
- "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: CPed, &weapon GUID -> ped weapon component 1450ab0d0, item found by GUID (1410ff7b0), weapon info +0x60/+0x68 entry (class 0x4dd307d3) checked by 1452206a0; callers then fetch an object for the GUID; between HAS_VEHICLE_GOT_PROJECTILE_ATTACHED and HIDE_PED_WEAPON_FOR_SCRIPTED_CUTSCENE"
+ "evidence": "CPed weapon component 1450ab0d0, item found by GUID, weapon info +0x60/+0x68 entry checked by 1452206a0; callers pass a GUID from GET_PED_WEAPON_GUID_AT_ATTACH_POINT | blind second reading: _HAS_WEAPON_GUID_ON_PED"
 }
 ```

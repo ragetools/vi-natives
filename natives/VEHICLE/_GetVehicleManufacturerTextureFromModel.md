@@ -23,6 +23,6 @@ Any _GET_VEHICLE_MANUFACTURER_TEXTURE_FROM_MODEL(Any p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_VEHICLE_MANUFACTURER_TEXTURE_FROM_MODEL",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (model key) -> 64-bit: model table DAT_14a922f30 +0xb4 make -> DAT_14a922f38 record +0x28; scripts build (make label, x, this) triples beside C25D; it must sort after F579 (the vehicle form) so it cannot reuse that stem"
+ "estimate_evidence": "Model table -> make record +0x28 (same field F579 reads from a vehicle); scripts build (make name text, x, this) beside _GET_VEHICLE_MAKE_NAME_HASH_FROM_MODEL. Must sort after F579, hence not ..._MAKE_TEXTURE_FROM_MODEL."
 }
 ```

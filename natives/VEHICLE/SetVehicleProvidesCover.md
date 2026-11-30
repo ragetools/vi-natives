@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x70E8DE0B9AD8EDB8
-void SET_VEHICLE_PROVIDES_COVER(Entity p0, BOOL p1, BOOL p2);
+void SET_VEHICLE_PROVIDES_COVER(Vehicle p0, BOOL p1, BOOL p2);
 ```
 
 ## Parameters

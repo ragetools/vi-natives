@@ -23,6 +23,6 @@ Any _GET_WEATHER_DESCRIPTION(int p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_WEATHER_DESCRIPTION",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (weatherTypeHash) -> 64-bit label: 143eaf290 141cd5210(hash) index into weather table DAT_14ab45eb8 (0x38 stride), UI record +0x30 -> +0x18 (64-bit text hash); gamemodes UI binding stores it next to the day/night label; field meaning guessed"
+ "estimate_evidence": "Maps the weather type hash to its index in the weather table (0x38 stride), returns the 64-bit label at UI record +0x30 -> +0x18; gamemodes stores it in a weather UI binding field. Exact noun guessed."
 }
 ```

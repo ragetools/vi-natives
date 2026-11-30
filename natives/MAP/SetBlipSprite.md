@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xF812ADA38B08B2CD
-void SET_BLIP_SPRITE(int p0, unsigned int p1, BOOL p2);
+void SET_BLIP_SPRITE(Blip p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters

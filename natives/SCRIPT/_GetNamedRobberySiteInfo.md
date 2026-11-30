@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x31A680B23ADA811A
-BOOL _GET_NAMED_ROBBERY_SITE_INFO(unsigned int p0, Any* p1);
+BOOL _GET_NAMED_ROBBERY_SITE_INFO(Hash p0, Any p1);
 ```
 
 ## Parameters

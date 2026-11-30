@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x476D759F624BD885
-void _SET_PLAYER_ACTION_POINT_APPEARANCE(int p0, unsigned int p1);
+void _SET_PLAYER_ACTION_POINT_APPEARANCE(int p0, Hash p1);
 ```
 
 ## Parameters
@@ -22,6 +22,6 @@ void _SET_PLAYER_ACTION_POINT_APPEARANCE(int p0, unsigned int p1);
  "return_cells": 0,
  "estimate": "PLAYER::_SET_PLAYER_ACTION_POINT_APPEARANCE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (interaction group, hash): queues command vtable 0x146625CC0 writing the hash to group +0xDC; values \"Invisible\", shopkeeper; sorts after SET_DRIVE_ARTICULATED_JOINT and the partner setter 0xABFD, so SET_INTERACTION_GROUP_* is not excluded but not shown either; unsettled"
+ "estimate_evidence": "FUN_144511820: on the interaction group (resolver shared with GET_PLAYER_GROUP) a nonzero hash queues command 0x146625cc0; called straight after _REGISTER_INTERACTION_GROUP with Hash(\"Invisible\"), 0 or style hashes, 1221 sites"
 }
 ```

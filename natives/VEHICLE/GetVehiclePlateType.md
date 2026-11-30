@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour+list
 
 ```c
 // 0x326D86CE4371B078
-unsigned int GET_VEHICLE_PLATE_TYPE(Entity p0);
+Hash GET_VEHICLE_PLATE_TYPE(Vehicle p0);
 ```
 
 ## Parameters

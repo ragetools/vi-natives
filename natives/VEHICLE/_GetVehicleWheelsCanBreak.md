@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour
 
 ```c
 // 0xB2A7B40FB307E3DD
-BOOL _GET_VEHICLE_WHEELS_CAN_BREAK(Entity p0);
+BOOL _GET_VEHICLE_WHEELS_CAN_BREAK(Vehicle p0);
 ```
 
 ## Parameters

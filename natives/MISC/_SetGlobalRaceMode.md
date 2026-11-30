@@ -21,6 +21,6 @@ void _SET_GLOBAL_RACE_MODE(BOOL p0);
  "return_cells": 0,
  "estimate": "MISC::_SET_GLOBAL_RACE_MODE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (bool) -> 143d52180: byte DAT_1492e155c, float DAT_1492e1514 and the 0x2C29 limit (32 when on, default 24 when off); called next to SET_ENABLE_VEHICLE_SLIPSTREAMING(true); between 0x2C29 and _SET_GLOBAL_WATER_HEIGHT_OFFSET; words guessed"
+ "estimate_evidence": "(bool): on change stores the bool, a scale float (1.0 on / 3.0 off) and calls the 0x2C29 limit setter with 32 or default; race scripts set 1 beside SET_ENABLE_VEHICLE_SLIPSTREAMING(true) and 0 on cleanup."
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x27562CE5E8973564
-BOOL _PARSEDDATA_GET_SUBNODES(int p0, int p1, Any* p2, Any* p3);
+BOOL _PARSEDDATA_GET_SUBNODES(int p0, int p1, Any p2, Any* p3);
 ```
 
 ## Parameters

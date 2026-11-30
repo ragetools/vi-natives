@@ -21,6 +21,6 @@ void _CLEAR_VOLUME_SCRIPT_OWNERSHIP(int p0);
  "return_cells": 0,
  "estimate": "VOLUME::_CLEAR_VOLUME_SCRIPT_OWNERSHIP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (volume) -> 140e49db0 (class 0x2a72c62b) -> 14266dbd0: checks the script handler owning it (144e3bfa0/144e8f430), removes it there (14266d5e0) then 14266dc90; called on a ped's defensive volume just before REMOVE_PED_DEFENSIVE_AREA; DELETE_VOLUME is a different handler"
+ "estimate_evidence": "Resolves a volume (getter shared with GET_VOLUME_COORDS etc.), finds the owning script handler (144e3bfa0/144e8f430), removes the volume from it (14266d5e0), and destroys the handler entry when it is empty."
 }
 ```

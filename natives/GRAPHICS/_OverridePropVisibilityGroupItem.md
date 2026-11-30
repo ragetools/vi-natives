@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB8D9D4CC1D4995AA
-void _OVERRIDE_PROP_VISIBILITY_GROUP_ITEM(unsigned int p0, unsigned int p1, BOOL p2);
+void _OVERRIDE_PROP_VISIBILITY_GROUP_ITEM(Hash p0, Hash p1, BOOL p2);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ void _OVERRIDE_PROP_VISIBILITY_GROUP_ITEM(unsigned int p0, unsigned int p1, BOOL
  "return_cells": 0,
  "estimate": "GRAPHICS::_OVERRIDE_PROP_VISIBILITY_GROUP_ITEM",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (group hash, item hash, BOOL): thunk 1421be660 finds the item in the 0x20-byte table DAT_1475289a0 (+0x10 == hash), the group via 141616bc0 (hash map DAT_1475289f0 over the 0x30-byte tree DAT_147528990) and recurses through the children (1421be6d0); clubtowerblock toggles two items of group 0x0E473B97; 0xC175 resets the same tree; noun guessed"
+ "estimate_evidence": "finds the item in the 0x20-byte table DAT_1475289a0, the group via 141616bc0 in DAT_147528990, and sets bit 0 of byte +0x14 of the group's matching 0x18-byte entries; clubtowerblock toggles two items of one group"
 }
 ```

@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xCF43114C7FD28FEB
-int _FIND_SCRIPT_HANDLER(int p0, Any* p1);
+int _FIND_SCRIPT_HANDLER(int p0, Any p1);
 ```
 
 ## Parameters

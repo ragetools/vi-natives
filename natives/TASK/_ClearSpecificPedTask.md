@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0x8D9A217ED906DA86
-void _CLEAR_SPECIFIC_PED_TASK(Entity p0);
+void _CLEAR_SPECIFIC_PED_TASK(Ped p0);
 ```
 
 ## Parameters
@@ -21,6 +21,6 @@ void _CLEAR_SPECIFIC_PED_TASK(Entity p0);
  "return_cells": 0,
  "estimate": "TASK::_CLEAR_SPECIFIC_PED_TASK",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: FUN_1444f7260(ped): if component flag (+0x11 & 8), finds task type 0x156 in tree +0x650 and aborts it (FUN_140481d80); called with CLEAR_PED_TASKS, CLEAR_PED_SECONDARY_TASK, _HIDE_PED_WEAPONS, before TASK_ENTER_VEHICLE; task 0x156 unidentified; sorts CLEAR_SEQUENCE_TASK < it < CLEAR_VEHICLE_TASKS_*"
+ "estimate_evidence": "if ped component flag +0x11 & 8, finds task type 0x156 in the task tree +0x650 and aborts it (140481d80); called with _CLEAR_PED_TASKS_ADVANCED, CLEAR_PED_SECONDARY_TASK and event tracker flushes"
 }
 ```

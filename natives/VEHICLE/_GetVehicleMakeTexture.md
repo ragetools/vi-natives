@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xF5794C05D9290ABC
-Any _GET_VEHICLE_MAKE_TEXTURE(Entity p0);
+Any _GET_VEHICLE_MAKE_TEXTURE(Vehicle p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ Any _GET_VEHICLE_MAKE_TEXTURE(Entity p0);
  "return_cells": 1,
  "estimate": "VEHICLE::_GET_VEHICLE_MAKE_TEXTURE",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (vehicle) -> 64-bit: a fitted item of inventory component 0x1E (144e68240 / 1432ea8c0) overrides, else archetype model key -> model table +0xb4 make -> make record +0x28; the same field 925C reads from a model; the meaning of +0x28 is unknown; sorts after 9226"
+ "estimate_evidence": "Vehicle: fitted type-0x39 item (make filter) overrides, else archetype model -> make record +0x28 via text/asset helper; scripts pair it with _GET_VEHICLE_MAKE_NAME_HASH text in a UI triple. Vehicle form of 925C."
 }
 ```

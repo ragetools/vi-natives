@@ -7,7 +7,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xAE2EBD5AE0226149
-void _UPDATE_RENDER_FLAGS_ON_ENTITY(Entity p0, int p1, unsigned int p2);
+void _UPDATE_RENDER_FLAGS_ON_ENTITY(Ped p0, int p1, Hash p2);
 ```
 
 ## Parameters
@@ -24,7 +24,7 @@ void _UPDATE_RENDER_FLAGS_ON_ENTITY(Entity p0, int p1, unsigned int p2);
  "return_cells": 0,
  "estimate": "ENTITY::_UPDATE_RENDER_FLAGS_ON_ENTITY",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (entity, int, int) -> 14156adc0 under lock 0x147663cc0: entity record bytes +0x6f/+0x70, then 141a01960, the writer of B385/8322; scripts call (e,0,0) on reset next to B385(e,0,-1); between UPDATE_PARTICLE_FX_LOOPED_SCALE and USE_PARTICLE_FX_ASSET",
+ "estimate_evidence": "Entity extension looked up by index; if flag +0x6d&0x40 sets +0x6f bit7=(value!=-1), +0x70=value, then refresh via the slot writer B385/8322 use; scripts call (e,0,0) on reset beside B385(e,0,-1). Not audio as modpapi guessed.",
  "scripthook_vi_guess": "USE_FOOTSTEP_SCRIPT_SWEETENERS",
  "scripthook_vi_confidence": "inferred-medium"
 }

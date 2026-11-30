@@ -7,7 +7,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x55E0FF6EBE7D3FC8
-void _SET_TRAIN_STOPS_FOR_STATIONS(Entity p0, BOOL p1);
+void _SET_TRAIN_STOPS_FOR_STATIONS(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

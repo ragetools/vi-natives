@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0xAC10A3892CF89A2E
-BOOL IS_ITEMSET_VALID(int p0);
+BOOL IS_ITEMSET_VALID(ScrHandle p0);
 ```
 
 ## Parameters

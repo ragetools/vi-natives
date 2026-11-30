@@ -6,7 +6,7 @@ confidence: corroborated
 
 ```c
 // 0x58E3D977B71B3EC8
-void SET_VEHICLE_ENGINE_CAN_DEGRADE(Entity p0, BOOL p1);
+void SET_VEHICLE_ENGINE_CAN_DEGRADE(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

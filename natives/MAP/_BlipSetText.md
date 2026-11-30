@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x6D506409F43F5177
-void _BLIP_SET_TEXT(int p0, Any* p1);
+void _BLIP_SET_TEXT(int p0, Any p1);
 ```
 
 ## Parameters

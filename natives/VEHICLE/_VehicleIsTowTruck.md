@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xD972C27B2C02FCC7
-BOOL _VEHICLE_IS_TOW_TRUCK(Entity p0);
+BOOL _VEHICLE_IS_TOW_TRUCK(Vehicle p0);
 ```
 
 ## Parameters

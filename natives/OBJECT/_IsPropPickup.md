@@ -6,7 +6,7 @@ confidence: rage.tools estimate low
 
 ```c
 // 0xB462B7D1CCF5FD3E
-BOOL _IS_PROP_PICKUP(Entity p0);
+BOOL _IS_PROP_PICKUP(Object p0);
 ```
 
 ## Parameters
@@ -23,6 +23,6 @@ BOOL _IS_PROP_PICKUP(Entity p0);
  "return_cells": 1,
  "estimate": "OBJECT::_IS_PROP_PICKUP",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (object) -> bool: CObject resolver, then 144f51b50(+0x9C) = object component 5 present with +0x50 set; paired with 0x1FC3 on a colliding object; word guessed"
+ "estimate_evidence": "ResolveObjectRef then object +0x9c pool handle: component slot 5 present with +0x50 set; story000 asks it then 0x1FC3 about an object entity to decide whether it counts; noun guessed"
 }
 ```

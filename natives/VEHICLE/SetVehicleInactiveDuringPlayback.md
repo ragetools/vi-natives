@@ -6,7 +6,7 @@ confidence: rage.tools model-verified-medium
 
 ```c
 // 0x251E01C350C5B397
-void SET_VEHICLE_INACTIVE_DURING_PLAYBACK(Entity p0, BOOL p1);
+void SET_VEHICLE_INACTIVE_DURING_PLAYBACK(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters

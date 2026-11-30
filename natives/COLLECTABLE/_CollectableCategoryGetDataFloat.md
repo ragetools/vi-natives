@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0xE05824820DC40D83
-BOOL _COLLECTABLE_CATEGORY_GET_DATA_FLOAT(int p0, int p1, int p2, Any* p3);
+BOOL _COLLECTABLE_CATEGORY_GET_DATA_FLOAT(int p0, int p1, int p2, Vector3* p3);
 ```
 
 ## Parameters

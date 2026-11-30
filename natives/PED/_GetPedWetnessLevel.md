@@ -6,7 +6,7 @@ confidence: rage.tools exe-behaviour-medium
 
 ```c
 // 0x0D0B08D30A857C71
-float _GET_PED_WETNESS_LEVEL(Entity p0);
+float _GET_PED_WETNESS_LEVEL(Ped p0);
 ```
 
 ## Parameters

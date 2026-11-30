@@ -23,6 +23,6 @@ int _GET_NEXT_SOCIAL_POST_TO_DELIVER(Entity p0);
  "return_cells": 1,
  "estimate": "MISC::_GET_NEXT_SOCIAL_POST_TO_DELIVER",
  "estimate_confidence": "low",
- "estimate_evidence": "confidence:low: (array 2 cells) -> hash: 142f74da0 resumes a global cursor (DAT_1492dfbe0/e4) over the groups at DAT_1492dfb90+0x80, returns the next member not in the given array; same 36..84 h timer pattern as 0xB4AE; noun SOCIAL guessed for the dfb90 store (S sorts it)"
+ "estimate_evidence": "Takes a 2-cell script array; resumes a global cursor over the groups at DAT_1492dfb90+0x80 and returns the next member (resolved via the 0x9407/0xCF39 tables) not in the array, else -1; called in a loop while a timer has passed."
 }
 ```

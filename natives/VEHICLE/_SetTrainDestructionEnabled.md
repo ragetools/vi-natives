@@ -6,7 +6,7 @@ confidence: rage.tools listing-guess
 
 ```c
 // 0x866F7F5FF81D1DE1
-void _SET_TRAIN_DESTRUCTION_ENABLED(Entity p0, BOOL p1);
+void _SET_TRAIN_DESTRUCTION_ENABLED(Vehicle p0, BOOL p1);
 ```
 
 ## Parameters
