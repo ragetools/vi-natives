@@ -1,6 +1,6 @@
 ---
 ns: MAP
-confidence: corroborated
+confidence: verified-medium
 ---
 ## REMOVE_BLIP
 
@@ -9,7 +9,7 @@ confidence: corroborated
 void REMOVE_BLIP(Any* blip);
 ```
 
-Removes a blip and zeroes the variable that held its handle. The argument is a pointer to the handle, not the handle itself.
+Removes a blip and zeroes the 32-bit handle stored at `*blip`. The argument is a pointer to the handle, not the handle itself.
 
 ### How it works (from the game code)
 The handler passes the pointer to 0x145E53300, which reads the handle from it, looks at the current script's context and removes the blip of type 0x10 with that handle: through the script's own blip manager when one exists, or through a separate removal routine when a flag in the script context (byte at +0x39F) is 1. The variable is set to 0 once the removal was issued (always when there is no manager or the context flag is 1; otherwise only when the manager reports success).
@@ -17,18 +17,21 @@ The handler passes the pointer to 0x145E53300, which reads the handle from it, l
 ### Usage in scripts
 Scripts call it as `if DoesBlipExist(blip) then RemoveBlip(blip) end` with the handle passed by reference, so the stored handle becomes 0 afterwards.
 
-### Not tested in the game
-The code reads the current script context without a null check, and vi-scripting scripts have no current game script, so a call from vi-scripting is expected to fault (the same missing context made BLIP_ADD_FOR_COORDS fault). It was therefore not run. The exact meaning of the context flag at +0x39F is unknown, and how the Lua binding passes the by-reference handle was not checked.
+### Tested in the game
+Must be called from a game script context (a console/resource call with no current game script context faults on a null script context). Tested on build 1.0.2.1 inside a script fiber:
+- Passing a pointer to an 8-byte script cell initialized to `0xDEADBEEF00008B01` (valid blip handle `35585` in the low 32 bits) removed the blip and wrote `0xDEADBEEF00000000` back — confirming the native zeroes only the low 32 bits (`int`/`Blip`) and leaves the upper 32 bits untouched.
+- `DOES_BLIP_EXIST(35585)` immediately returned `false` afterwards.
+- Calling `REMOVE_BLIP` with a pointer to `0` completed safely without faulting.
 
 ## Parameters
-* **blip**: Pointer to the blip handle. The handle is read from it and replaced by 0 after the blip is removed.
+* **blip**: Pointer to the blip handle. The low 32-bit handle is read from it and set to 0 after the blip is removed.
 
 ## Examples
 Remove a blip only if it still exists
 
 ```lua
 local blip = GetBlipFromEntity(entity)
-if DoesBlipExist(blip) then
+if blip ~= 0 and DoesBlipExist(blip) then
     RemoveBlip(blip)
 end
 ```

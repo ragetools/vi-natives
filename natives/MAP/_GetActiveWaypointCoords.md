@@ -1,7 +1,7 @@
 ---
 ns: MAP
 aliases: ["_GET_WAYPOINT_COORDS"]
-confidence: rage.tools exe-behaviour-medium
+confidence: verified-medium
 ---
 ## _GET_ACTIVE_WAYPOINT_COORDS
 
@@ -10,7 +10,23 @@ confidence: rage.tools exe-behaviour-medium
 Vector3 _GET_ACTIVE_WAYPOINT_COORDS();
 ```
 
+Returns the world coordinates of the currently active waypoint, or `(0.0, 0.0, 0.0)` when no waypoint is active.
+
+Tested in the game on build 1.0.2.1 from a script fiber:
+- Returned `(0.0, 0.0, 0.0)` when `IS_WAYPOINT_ACTIVE()` was `false`.
+- Immediately returned the exact `(x, y, z)` coordinates passed to `_SET_NEW_WAYPOINT_AT_COORD` (for both `p3 = 0` and `p3 = 1`), and returned `(0.0, 0.0, 0.0)` again immediately after `SET_WAYPOINT_OFF()` or `_CLEAR_ACTIVE_WAYPOINTS(0)`.
+
 ## Return value
+World coordinates of the active waypoint, or `(0.0, 0.0, 0.0)` if none is active.
+
+## Examples
+Read the active waypoint coordinates
+
+```cpp
+if (MAP::IS_WAYPOINT_ACTIVE()) {
+    Vector3 wp = MAP::_GET_ACTIVE_WAYPOINT_COORDS();
+}
+```
 
 ## Research
 ```json

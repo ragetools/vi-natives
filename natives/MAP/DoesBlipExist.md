@@ -1,6 +1,6 @@
 ---
 ns: MAP
-confidence: corroborated
+confidence: verified-medium
 ---
 ## DOES_BLIP_EXIST
 
@@ -17,8 +17,11 @@ Handle 0 returns false immediately, without touching any blip data. For a non-ze
 ### Usage in scripts
 Scripts always guard removal with it: store the handle, and when cleaning up, `if DoesBlipExist(blip) then RemoveBlip(blip) end`. The handle is typically set to 0 afterwards (RemoveBlip zeroes the variable it is given). Handles from GetBlipFromEntity are checked with it before use.
 
-### Not tested in the game
-The blip manager is read from the current game script context. A vi-scripting script (console or resource) has no such context, and in this setup BLIP_ADD_FOR_COORDS faulted with a null-pointer read on the same missing manager. The lookup for a non-zero handle dereferences that manager without a null check (it takes a lock at manager+0x78), so a non-zero handle is expected to fault when called with no game script context. This was concluded from the disassembly only; the call was not repeated because of the earlier fault. Only DoesBlipExist(0) == false is expected to be safe outside a game script.
+### Tested in the game
+Must be called from a game script context (a console/resource call with no current game script context faults on a null blip manager). Tested on build 1.0.2.1 inside a script fiber:
+- `DOES_BLIP_EXIST(0)` returned `false`.
+- `DOES_BLIP_EXIST(0x12345678)` (invalid non-zero handle) safely returned `false` without faulting.
+- `DOES_BLIP_EXIST(blip)` returned `true` for handles created by `BLIP_ADD_FOR_COORDS` (`35331`, `35585`), and returned `false` after `REMOVE_BLIP(&blip)`.
 
 ## Parameters
 * **blip**: Blip handle, as returned by the blip creation natives or GetBlipFromEntity. 0 means no blip and always gives false.
