@@ -1,19 +1,33 @@
 ---
 ns: HUD
 aliases: ["_UI_PROMPT_IS_ENABLED"]
-confidence: rage.tools exe-behaviour-medium
+confidence: verified-medium
 ---
 ## _UI_PROMPT_IS_PROMPT_ENABLED
 
 ```c
 // 0x4A7480D7F2FF1220
-BOOL _UI_PROMPT_IS_PROMPT_ENABLED(Prompt p0);
+BOOL _UI_PROMPT_IS_PROMPT_ENABLED(Prompt prompt);
 ```
 
+Returns true if the given UI prompt is currently enabled via `_UI_PROMPT_SET_ENABLED`.
+
+Tested in the game on build 1.0.2.1 from a script fiber: returned `true` immediately after `_UI_PROMPT_SET_ENABLED(prompt, TRUE)` across all registered prompt variants.
+
 ## Parameters
-* **p0**:
+* **prompt**: Prompt handle returned by `_UI_PROMPT_REGISTER_BEGIN`.
 
 ## Return value
+`true` if the prompt is enabled, `false` otherwise.
+
+## Examples
+Check whether a prompt is enabled
+
+```cpp
+if (HUD::_UI_PROMPT_IS_VALID(prompt) && HUD::_UI_PROMPT_IS_PROMPT_ENABLED(prompt)) {
+    // prompt is active
+}
+```
 
 ## Research
 ```json

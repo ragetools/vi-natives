@@ -1,17 +1,28 @@
 ---
 ns: HUD
-confidence: rage.tools exe-behaviour+list
+confidence: verified-medium
 ---
 ## UI_PROMPT_SET_TEXT
 
 ```c
 // 0x62CFE87AB90C8339
-void UI_PROMPT_SET_TEXT(int p0, int p1);
+void UI_PROMPT_SET_TEXT(int prompt, int labelHash);
 ```
 
+Sets the displayed text of a UI prompt from a localized string label hash.
+
+Tested in the game on build 1.0.2.1 from a script fiber: passing `0xAD12E456` (`"Interphone"`) rendered that label on the bottom-right prompt when paired with `_UI_PROMPT_SET_CONTROL_ACTION(prompt, 0xE6360A8E)` and `_UI_PROMPT_SET_STANDARD_MODE(prompt, 0)`.
+
 ## Parameters
-* **p0**:
-* **p1**:
+* **prompt**: Prompt handle returned by `_UI_PROMPT_REGISTER_BEGIN`.
+* **labelHash**: 32-bit localized text label hash from the game's string table (for example `0xAD12E456`).
+
+## Examples
+Assign a localized label hash to a prompt
+
+```cpp
+HUD::UI_PROMPT_SET_TEXT(prompt, 0xAD12E456);
+```
 
 ## Research
 ```json
