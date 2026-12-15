@@ -24,6 +24,9 @@ return_type, params, description, return_description, examples, research}}}`, on
 
 ## Structs and enums
 
+The [zone rule table](natives/PLAYER/_IsPlayerTransientFlagSet.md#zone-rules) lists the 87 zone rules of enum
+`0xD4B5CA29`, what each one does and how to use them in your own area.
+
 The game's parser structures and enums, keyed by hash, as the
 [rage::par dump](https://cfx.su/ragepar.html?game=gta6&build=1.0.2.1) states them, with every name recovered so
 far. Each game build has its own file, named by its number: [structs/b930.json](structs/b930.json) and
