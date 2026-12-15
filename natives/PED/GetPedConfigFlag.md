@@ -9,40 +9,38 @@ confidence: verified-medium
 BOOL GET_PED_CONFIG_FLAG(Ped ped, int flagId);
 ```
 
-Returns whether a given configuration flag (index 0 to 1115) is set on a ped.
+Checks if a config flag is set on a ped. See [SET_PED_CONFIG_FLAG](SetPedConfigFlag.md#config-flags) for the list of flags.
 
-### Behaviour
-
-The counterpart of `SetPedConfigFlag`: a flag set with the setter is read back immediately, and clearing it makes the getter return `false` again. The handler (Ghidra `0x144BCC150` then `0x142145910`) takes the entity as two cells, then the index, and returns `true` when the bit is set in either of two flag masks of the ped's configuration object.
-
-### Edge cases observed
-
-- Index 1116 or more, a negative index, entity 0, and a vehicle entity all return `false`; none of them faults.
-- On Lucia on foot, indices 0 to 40 returned `true` only for 4, 13, 22, 23 and 31.
-
-### Not measured
-
-The meaning of each index, and the flags of non-player peds, were not documented.
+A change made with `SET_PED_CONFIG_FLAG` can be read back at once. On the player on foot, flags 4, 13, 22, 23 and 31 were on by default among the first 41.
 
 ## Parameters
-* **ped**: The ped whose flag is read.
-* **flagId**: Index of the configuration flag, 0 to 1115; out-of-range values return false.
+* **ped**: The ped to check.
+* **flagId**: Config flag ID, 0 to 1115.
 
 ## Return value
-True if the flag is set on the ped, false if it is clear, the index is out of range, or the entity is not a ped.
+`true` if the flag is set. `false` if it is not, if the ID is out of range or if the entity is not a ped.
 
 ## Examples
-List the configuration flags set on the player among the first 41
+Check if a ped can be talked to
 
-```lua
-local ped = PlayerPedId()
-local standing = GetPedConfigFlag(ped, 4)
-print(standing)
-local set = {}
-for i = 0, 40 do
-    if GetPedConfigFlag(ped, i) then set[#set + 1] = i end
-end
-print(table.concat(set, ','))
+```cpp
+constexpr int PCF_DisableTalkTo = 98;
+
+bool talkBlocked = PED::GET_PED_CONFIG_FLAG(ped, PCF_DisableTalkTo);
+```
+
+List all config flags that are set on the player
+
+```cpp
+constexpr int kConfigFlagCount = 1116;
+
+Ped player = PLAYER::PLAYER_PED_ID();
+std::vector<int> activeFlags;
+for (int flag = 0; flag < kConfigFlagCount; ++flag) {
+    if (PED::GET_PED_CONFIG_FLAG(player, flag)) {
+        activeFlags.push_back(flag);
+    }
+}
 ```
 
 ## Research
